@@ -1,0 +1,5 @@
+Contains modified Copernicus Sentinel data (2026).
+Source: Sentinel-2B MSI Level-2A, 29 August 2026 07:25:14 UTC, S2B_40UCC_20260829_0_L2A.
+Catalogue: https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_40UCC_20260829_0_L2A
+Licence: https://cds.climate.copernicus.eu/licences/ec-sentinel
+The exterior landscape layer uses the 10 m true-colour composite, reprojected to geographic coordinates. Clouds and no-data are masked using the companion SCL raster. Outer edges blend into the underlying scenery. The central aperture preserves the original, higher-resolution airport imagery. A smooth alpha transition blends it into the new landscape.

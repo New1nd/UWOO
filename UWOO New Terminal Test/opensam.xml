@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<scenery name="UWOO Orenburg passenger boarding bridges">
+  <jetways>
+    <jetway name="2A" model_id="" latitude="51.792012505" longitude="55.454938889" heading="305" min_rot1="-90" max_rot1="45" initial_rot1="0" initial_rot2="-35" initial_rot3="-1" initial_extent="0.3" />
+    <jetway name="2B" model_id="" latitude="51.792055648" longitude="55.455271517" heading="358" min_rot1="-90" max_rot1="45" initial_rot1="0" initial_rot2="-88" initial_rot3="-1" initial_extent="0.3" />
+    <jetway name="3A" model_id="" latitude="51.792012508" longitude="55.456218676" heading="305" min_rot1="-90" max_rot1="45" initial_rot1="0" initial_rot2="-35" initial_rot3="-1" initial_extent="0.3" />
+    <jetway name="3B" model_id="" latitude="51.792055468" longitude="55.456442603" heading="358" min_rot1="-90" max_rot1="45" initial_rot1="12" initial_rot2="10" initial_rot3="-1" initial_extent="0.3" />
+  </jetways>
+</scenery>

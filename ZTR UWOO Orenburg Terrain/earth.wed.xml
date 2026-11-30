@@ -18,7 +18,7 @@
                 <child id="66"/>
             </children>
             <hierarchy hidden="0" locked="0" name="RSD_OREN_0x2.png"/>
-            <draped_orthophoto heading="0.0" length="0.00" resource="images\RSD_OREN_0x2.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
+            <draped_orthophoto heading="0.0" length="0.00" resource="images/RSD_OREN_0x2.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
         </object>
         <object class="WED_TextureNode" id="9" parent_id="6">
             <sources/>
@@ -57,7 +57,7 @@
                 <child id="6"/>
             </children>
             <hierarchy hidden="0" locked="0" name="RSD_OREN_0x0.png"/>
-            <draped_orthophoto heading="0.0" length="0.00" resource="images\RSD_OREN_0x0.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
+            <draped_orthophoto heading="0.0" length="0.00" resource="images/RSD_OREN_0x0.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
         </object>
         <object class="WED_Ring" id="6" parent_id="5">
             <sources/>
@@ -101,7 +101,7 @@
                 <child id="12"/>
             </children>
             <hierarchy hidden="0" locked="0" name="RSD_OREN_1x0.png"/>
-            <draped_orthophoto heading="0.0" length="0.00" resource="images\RSD_OREN_1x0.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
+            <draped_orthophoto heading="0.0" length="0.00" resource="images/RSD_OREN_1x0.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
         </object>
         <object class="WED_Ring" id="12" parent_id="11">
             <sources/>
@@ -153,7 +153,7 @@
                 <child id="18"/>
             </children>
             <hierarchy hidden="0" locked="0" name="RSD_OREN_2x0.png"/>
-            <draped_orthophoto heading="0.0" length="0.00" resource="images\RSD_OREN_2x0.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
+            <draped_orthophoto heading="0.0" length="0.00" resource="images/RSD_OREN_2x0.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
         </object>
         <object class="WED_Ring" id="18" parent_id="17">
             <sources/>
@@ -205,7 +205,7 @@
                 <child id="24"/>
             </children>
             <hierarchy hidden="0" locked="0" name="RSD_OREN_3x0.png"/>
-            <draped_orthophoto heading="0.0" length="0.00" resource="images\RSD_OREN_3x0.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
+            <draped_orthophoto heading="0.0" length="0.00" resource="images/RSD_OREN_3x0.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
         </object>
         <object class="WED_Ring" id="24" parent_id="23">
             <sources/>
@@ -257,7 +257,7 @@
                 <child id="30"/>
             </children>
             <hierarchy hidden="0" locked="0" name="RSD_OREN_4x0.png"/>
-            <draped_orthophoto heading="0.0" length="0.00" resource="images\RSD_OREN_4x0.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
+            <draped_orthophoto heading="0.0" length="0.00" resource="images/RSD_OREN_4x0.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
         </object>
         <object class="WED_Ring" id="30" parent_id="29">
             <sources/>
@@ -309,7 +309,7 @@
                 <child id="36"/>
             </children>
             <hierarchy hidden="0" locked="0" name="RSD_OREN_0x1.png"/>
-            <draped_orthophoto heading="0.0" length="0.00" resource="images\RSD_OREN_0x1.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
+            <draped_orthophoto heading="0.0" length="0.00" resource="images/RSD_OREN_0x1.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
         </object>
         <object class="WED_Ring" id="36" parent_id="35">
             <sources/>
@@ -361,7 +361,7 @@
                 <child id="42"/>
             </children>
             <hierarchy hidden="0" locked="0" name="RSD_OREN_1x1.png"/>
-            <draped_orthophoto heading="0.0" length="0.00" resource="images\RSD_OREN_1x1.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
+            <draped_orthophoto heading="0.0" length="0.00" resource="images/RSD_OREN_1x1.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
         </object>
         <object class="WED_Ring" id="42" parent_id="41">
             <sources/>
@@ -413,7 +413,7 @@
                 <child id="48"/>
             </children>
             <hierarchy hidden="0" locked="0" name="RSD_OREN_2x1.png"/>
-            <draped_orthophoto heading="0.0" length="0.00" resource="images\RSD_OREN_2x1.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
+            <draped_orthophoto heading="0.0" length="0.00" resource="images/RSD_OREN_2x1.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
         </object>
         <object class="WED_Ring" id="48" parent_id="47">
             <sources/>
@@ -465,7 +465,7 @@
                 <child id="54"/>
             </children>
             <hierarchy hidden="0" locked="0" name="RSD_OREN_3x1.png"/>
-            <draped_orthophoto heading="0.0" length="0.00" resource="images\RSD_OREN_3x1.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
+            <draped_orthophoto heading="0.0" length="0.00" resource="images/RSD_OREN_3x1.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
         </object>
         <object class="WED_Ring" id="54" parent_id="53">
             <sources/>
@@ -517,7 +517,7 @@
                 <child id="60"/>
             </children>
             <hierarchy hidden="0" locked="0" name="RSD_OREN_4x1.png"/>
-            <draped_orthophoto heading="0.0" length="0.00" resource="images\RSD_OREN_4x1.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
+            <draped_orthophoto heading="0.0" length="0.00" resource="images/RSD_OREN_4x1.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
         </object>
         <object class="WED_Ring" id="60" parent_id="59">
             <sources/>
@@ -612,7 +612,7 @@
                 <child id="72"/>
             </children>
             <hierarchy hidden="0" locked="0" name="RSD_OREN_1x2.png"/>
-            <draped_orthophoto heading="0.0" length="0.00" resource="images\RSD_OREN_1x2.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
+            <draped_orthophoto heading="0.0" length="0.00" resource="images/RSD_OREN_1x2.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
         </object>
         <object class="WED_Ring" id="72" parent_id="71">
             <sources/>
@@ -664,7 +664,7 @@
                 <child id="78"/>
             </children>
             <hierarchy hidden="0" locked="0" name="RSD_OREN_2x2.png"/>
-            <draped_orthophoto heading="0.0" length="0.00" resource="images\RSD_OREN_2x2.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
+            <draped_orthophoto heading="0.0" length="0.00" resource="images/RSD_OREN_2x2.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
         </object>
         <object class="WED_Ring" id="78" parent_id="77">
             <sources/>
@@ -716,7 +716,7 @@
                 <child id="84"/>
             </children>
             <hierarchy hidden="0" locked="0" name="RSD_OREN_3x2.png"/>
-            <draped_orthophoto heading="0.0" length="0.00" resource="images\RSD_OREN_3x2.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
+            <draped_orthophoto heading="0.0" length="0.00" resource="images/RSD_OREN_3x2.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
         </object>
         <object class="WED_Ring" id="84" parent_id="83">
             <sources/>
@@ -768,7 +768,7 @@
                 <child id="90"/>
             </children>
             <hierarchy hidden="0" locked="0" name="RSD_OREN_4x2.png"/>
-            <draped_orthophoto heading="0.0" length="0.00" resource="images\RSD_OREN_4x2.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
+            <draped_orthophoto heading="0.0" length="0.00" resource="images/RSD_OREN_4x2.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
         </object>
         <object class="WED_Ring" id="90" parent_id="89">
             <sources/>
@@ -820,7 +820,7 @@
                 <child id="96"/>
             </children>
             <hierarchy hidden="0" locked="0" name="RSD_OREN_0x3.png"/>
-            <draped_orthophoto heading="0.0" length="0.00" resource="images\RSD_OREN_0x3.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
+            <draped_orthophoto heading="0.0" length="0.00" resource="images/RSD_OREN_0x3.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
         </object>
         <object class="WED_Ring" id="96" parent_id="95">
             <sources/>
@@ -872,7 +872,7 @@
                 <child id="102"/>
             </children>
             <hierarchy hidden="0" locked="0" name="RSD_OREN_1x3.png"/>
-            <draped_orthophoto heading="0.0" length="0.00" resource="images\RSD_OREN_1x3.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
+            <draped_orthophoto heading="0.0" length="0.00" resource="images/RSD_OREN_1x3.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
         </object>
         <object class="WED_Ring" id="102" parent_id="101">
             <sources/>
@@ -924,7 +924,7 @@
                 <child id="108"/>
             </children>
             <hierarchy hidden="0" locked="0" name="RSD_OREN_2x3.png"/>
-            <draped_orthophoto heading="0.0" length="0.00" resource="images\RSD_OREN_2x3.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
+            <draped_orthophoto heading="0.0" length="0.00" resource="images/RSD_OREN_2x3.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
         </object>
         <object class="WED_Ring" id="108" parent_id="107">
             <sources/>
@@ -976,7 +976,7 @@
                 <child id="114"/>
             </children>
             <hierarchy hidden="0" locked="0" name="RSD_OREN_3x3.png"/>
-            <draped_orthophoto heading="0.0" length="0.00" resource="images\RSD_OREN_3x3.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
+            <draped_orthophoto heading="0.0" length="0.00" resource="images/RSD_OREN_3x3.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
         </object>
         <object class="WED_Ring" id="114" parent_id="113">
             <sources/>
@@ -1028,7 +1028,7 @@
                 <child id="120"/>
             </children>
             <hierarchy hidden="0" locked="0" name="RSD_OREN_4x3.png"/>
-            <draped_orthophoto heading="0.0" length="0.00" resource="images\RSD_OREN_4x3.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
+            <draped_orthophoto heading="0.0" length="0.00" resource="images/RSD_OREN_4x3.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
         </object>
         <object class="WED_Ring" id="120" parent_id="119">
             <sources/>
@@ -1080,7 +1080,7 @@
                 <child id="126"/>
             </children>
             <hierarchy hidden="0" locked="0" name="RSD_OREN_0x4.png"/>
-            <draped_orthophoto heading="0.0" length="0.00" resource="images\RSD_OREN_0x4.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
+            <draped_orthophoto heading="0.0" length="0.00" resource="images/RSD_OREN_0x4.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
         </object>
         <object class="WED_Ring" id="126" parent_id="125">
             <sources/>
@@ -1132,7 +1132,7 @@
                 <child id="132"/>
             </children>
             <hierarchy hidden="0" locked="0" name="RSD_OREN_1x4.png"/>
-            <draped_orthophoto heading="0.0" length="0.00" resource="images\RSD_OREN_1x4.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
+            <draped_orthophoto heading="0.0" length="0.00" resource="images/RSD_OREN_1x4.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
         </object>
         <object class="WED_Ring" id="132" parent_id="131">
             <sources/>
@@ -1184,7 +1184,7 @@
                 <child id="138"/>
             </children>
             <hierarchy hidden="0" locked="0" name="RSD_OREN_2x4.png"/>
-            <draped_orthophoto heading="0.0" length="0.00" resource="images\RSD_OREN_2x4.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
+            <draped_orthophoto heading="0.0" length="0.00" resource="images/RSD_OREN_2x4.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
         </object>
         <object class="WED_Ring" id="138" parent_id="137">
             <sources/>
@@ -1236,7 +1236,7 @@
                 <child id="144"/>
             </children>
             <hierarchy hidden="0" locked="0" name="RSD_OREN_3x4.png"/>
-            <draped_orthophoto heading="0.0" length="0.00" resource="images\RSD_OREN_3x4.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
+            <draped_orthophoto heading="0.0" length="0.00" resource="images/RSD_OREN_3x4.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
         </object>
         <object class="WED_Ring" id="144" parent_id="143">
             <sources/>
@@ -1288,7 +1288,7 @@
                 <child id="150"/>
             </children>
             <hierarchy hidden="0" locked="0" name="RSD_OREN_4x4.png"/>
-            <draped_orthophoto heading="0.0" length="0.00" resource="images\RSD_OREN_4x4.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
+            <draped_orthophoto heading="0.0" length="0.00" resource="images/RSD_OREN_4x4.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
         </object>
         <object class="WED_Ring" id="150" parent_id="149">
             <sources/>
@@ -1362,8 +1362,61 @@
                 <child id="17"/>
                 <child id="11"/>
                 <child id="5"/>
+                <child id="400"/>
             </children>
             <hierarchy hidden="0" locked="1" name="Terrain RSDESIGN_ORENBURG"/>
+        </object>
+            <object class="WED_DrapedOrthophoto" id="400" parent_id="155">
+            <sources/>
+            <viewers/>
+            <children>
+                <child id="401"/>
+            </children>
+            <hierarchy hidden="0" locked="0" name="Surroundings - Sentinel-2 2026-08-29"/>
+            <draped_orthophoto heading="0.0" length="0.00" resource="images/UWOO_surroundings_20260829.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
+        </object>
+        <object class="WED_Ring" id="401" parent_id="400">
+            <sources/>
+            <viewers/>
+            <children>
+                <child id="402"/>
+                <child id="403"/>
+                <child id="404"/>
+                <child id="405"/>
+            </children>
+            <hierarchy hidden="0" locked="0" name="ring"/>
+        </object>
+        <object class="WED_TextureNode" id="402" parent_id="401">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 0"/>
+            <point latitude="51.7" longitude="55.31"/>
+            <texture_node s="0.0000" t="0.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="403" parent_id="401">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 1"/>
+            <point latitude="51.7" longitude="55.605"/>
+            <texture_node s="1.0000" t="0.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="404" parent_id="401">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 2"/>
+            <point latitude="51.884" longitude="55.605"/>
+            <texture_node s="1.0000" t="1.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="405" parent_id="401">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 3"/>
+            <point latitude="51.884" longitude="55.31"/>
+            <texture_node s="0.0000" t="1.0000"/>
         </object>
     </objects>
     <prefs>
