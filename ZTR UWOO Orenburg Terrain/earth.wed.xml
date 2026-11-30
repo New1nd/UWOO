@@ -1,0 +1,1466 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<doc>
+    <objects>
+        <object class="WED_Root" id="1" parent_id="0">
+            <sources/>
+            <viewers/>
+            <children>
+                <child id="2"/>
+                <child id="3"/>
+                <child id="4"/>
+            </children>
+            <hierarchy name="root"/>
+        </object>
+        <object class="WED_DrapedOrthophoto" id="65" parent_id="155">
+            <sources/>
+            <viewers/>
+            <children>
+                <child id="66"/>
+            </children>
+            <hierarchy hidden="0" locked="0" name="RSD_OREN_0x2.png"/>
+            <draped_orthophoto heading="0.0" length="0.00" resource="images\RSD_OREN_0x2.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
+        </object>
+        <object class="WED_TextureNode" id="9" parent_id="6">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 2"/>
+            <point latitude="51.823783783" longitude="55.423278809"/>
+            <texture_node s="1.0000" t="1.0000"/>
+        </object>
+        <object class="WED_Select" id="2" parent_id="1">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy name="selection"/>
+            <selection/>
+        </object>
+        <object class="WED_KeyObjects" id="3" parent_id="1">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy name="choices"/>
+            <keys/>
+        </object>
+        <object class="WED_Group" id="4" parent_id="1">
+            <sources/>
+            <viewers/>
+            <children>
+                <child id="155"/>
+            </children>
+            <hierarchy hidden="0" locked="0" name="world"/>
+        </object>
+        <object class="WED_DrapedOrthophoto" id="5" parent_id="155">
+            <sources/>
+            <viewers/>
+            <children>
+                <child id="6"/>
+            </children>
+            <hierarchy hidden="0" locked="0" name="RSD_OREN_0x0.png"/>
+            <draped_orthophoto heading="0.0" length="0.00" resource="images\RSD_OREN_0x0.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
+        </object>
+        <object class="WED_Ring" id="6" parent_id="5">
+            <sources/>
+            <viewers/>
+            <children>
+                <child id="7"/>
+                <child id="8"/>
+                <child id="9"/>
+                <child id="10"/>
+            </children>
+            <hierarchy hidden="0" locked="0" name="ring"/>
+        </object>
+        <object class="WED_TextureNode" id="7" parent_id="6">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 0"/>
+            <point latitude="51.810165842" longitude="55.401306152"/>
+            <texture_node s="0.0000" t="0.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="8" parent_id="6">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 1"/>
+            <point latitude="51.810165842" longitude="55.423278809"/>
+            <texture_node s="1.0000" t="0.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="10" parent_id="6">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 3"/>
+            <point latitude="51.823783783" longitude="55.401306152"/>
+            <texture_node s="0.0000" t="1.0000"/>
+        </object>
+        <object class="WED_DrapedOrthophoto" id="11" parent_id="155">
+            <sources/>
+            <viewers/>
+            <children>
+                <child id="12"/>
+            </children>
+            <hierarchy hidden="0" locked="0" name="RSD_OREN_1x0.png"/>
+            <draped_orthophoto heading="0.0" length="0.00" resource="images\RSD_OREN_1x0.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
+        </object>
+        <object class="WED_Ring" id="12" parent_id="11">
+            <sources/>
+            <viewers/>
+            <children>
+                <child id="13"/>
+                <child id="14"/>
+                <child id="15"/>
+                <child id="16"/>
+            </children>
+            <hierarchy hidden="0" locked="0" name="ring"/>
+        </object>
+        <object class="WED_TextureNode" id="13" parent_id="12">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 0"/>
+            <point latitude="51.796543764" longitude="55.401306152"/>
+            <texture_node s="0.0000" t="0.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="14" parent_id="12">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 1"/>
+            <point latitude="51.796543764" longitude="55.423278809"/>
+            <texture_node s="1.0000" t="0.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="15" parent_id="12">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 2"/>
+            <point latitude="51.810165842" longitude="55.423278809"/>
+            <texture_node s="1.0000" t="1.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="16" parent_id="12">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 3"/>
+            <point latitude="51.810165842" longitude="55.401306152"/>
+            <texture_node s="0.0000" t="1.0000"/>
+        </object>
+        <object class="WED_DrapedOrthophoto" id="17" parent_id="155">
+            <sources/>
+            <viewers/>
+            <children>
+                <child id="18"/>
+            </children>
+            <hierarchy hidden="0" locked="0" name="RSD_OREN_2x0.png"/>
+            <draped_orthophoto heading="0.0" length="0.00" resource="images\RSD_OREN_2x0.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
+        </object>
+        <object class="WED_Ring" id="18" parent_id="17">
+            <sources/>
+            <viewers/>
+            <children>
+                <child id="19"/>
+                <child id="20"/>
+                <child id="21"/>
+                <child id="22"/>
+            </children>
+            <hierarchy hidden="0" locked="0" name="ring"/>
+        </object>
+        <object class="WED_TextureNode" id="19" parent_id="18">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 0"/>
+            <point latitude="51.782917548" longitude="55.401306152"/>
+            <texture_node s="0.0000" t="0.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="20" parent_id="18">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 1"/>
+            <point latitude="51.782917548" longitude="55.423278809"/>
+            <texture_node s="1.0000" t="0.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="21" parent_id="18">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 2"/>
+            <point latitude="51.796543764" longitude="55.423278809"/>
+            <texture_node s="1.0000" t="1.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="22" parent_id="18">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 3"/>
+            <point latitude="51.796543764" longitude="55.401306152"/>
+            <texture_node s="0.0000" t="1.0000"/>
+        </object>
+        <object class="WED_DrapedOrthophoto" id="23" parent_id="155">
+            <sources/>
+            <viewers/>
+            <children>
+                <child id="24"/>
+            </children>
+            <hierarchy hidden="0" locked="0" name="RSD_OREN_3x0.png"/>
+            <draped_orthophoto heading="0.0" length="0.00" resource="images\RSD_OREN_3x0.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
+        </object>
+        <object class="WED_Ring" id="24" parent_id="23">
+            <sources/>
+            <viewers/>
+            <children>
+                <child id="25"/>
+                <child id="26"/>
+                <child id="27"/>
+                <child id="28"/>
+            </children>
+            <hierarchy hidden="0" locked="0" name="ring"/>
+        </object>
+        <object class="WED_TextureNode" id="25" parent_id="24">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 0"/>
+            <point latitude="51.769287195" longitude="55.401306152"/>
+            <texture_node s="0.0000" t="0.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="26" parent_id="24">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 1"/>
+            <point latitude="51.769287195" longitude="55.423278809"/>
+            <texture_node s="1.0000" t="0.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="27" parent_id="24">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 2"/>
+            <point latitude="51.782917548" longitude="55.423278809"/>
+            <texture_node s="1.0000" t="1.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="28" parent_id="24">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 3"/>
+            <point latitude="51.782917548" longitude="55.401306152"/>
+            <texture_node s="0.0000" t="1.0000"/>
+        </object>
+        <object class="WED_DrapedOrthophoto" id="29" parent_id="155">
+            <sources/>
+            <viewers/>
+            <children>
+                <child id="30"/>
+            </children>
+            <hierarchy hidden="0" locked="0" name="RSD_OREN_4x0.png"/>
+            <draped_orthophoto heading="0.0" length="0.00" resource="images\RSD_OREN_4x0.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
+        </object>
+        <object class="WED_Ring" id="30" parent_id="29">
+            <sources/>
+            <viewers/>
+            <children>
+                <child id="31"/>
+                <child id="32"/>
+                <child id="33"/>
+                <child id="34"/>
+            </children>
+            <hierarchy hidden="0" locked="0" name="ring"/>
+        </object>
+        <object class="WED_TextureNode" id="31" parent_id="30">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 0"/>
+            <point latitude="51.755652702" longitude="55.401306152"/>
+            <texture_node s="0.0000" t="0.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="32" parent_id="30">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 1"/>
+            <point latitude="51.755652702" longitude="55.423278809"/>
+            <texture_node s="1.0000" t="0.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="33" parent_id="30">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 2"/>
+            <point latitude="51.769287195" longitude="55.423278809"/>
+            <texture_node s="1.0000" t="1.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="34" parent_id="30">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 3"/>
+            <point latitude="51.769287195" longitude="55.401306152"/>
+            <texture_node s="0.0000" t="1.0000"/>
+        </object>
+        <object class="WED_DrapedOrthophoto" id="35" parent_id="155">
+            <sources/>
+            <viewers/>
+            <children>
+                <child id="36"/>
+            </children>
+            <hierarchy hidden="0" locked="0" name="RSD_OREN_0x1.png"/>
+            <draped_orthophoto heading="0.0" length="0.00" resource="images\RSD_OREN_0x1.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
+        </object>
+        <object class="WED_Ring" id="36" parent_id="35">
+            <sources/>
+            <viewers/>
+            <children>
+                <child id="37"/>
+                <child id="38"/>
+                <child id="39"/>
+                <child id="40"/>
+            </children>
+            <hierarchy hidden="0" locked="0" name="ring"/>
+        </object>
+        <object class="WED_TextureNode" id="37" parent_id="36">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 0"/>
+            <point latitude="51.810165842" longitude="55.423278809"/>
+            <texture_node s="0.0000" t="0.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="38" parent_id="36">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 1"/>
+            <point latitude="51.810165842" longitude="55.445251465"/>
+            <texture_node s="1.0000" t="0.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="39" parent_id="36">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 2"/>
+            <point latitude="51.823783783" longitude="55.445251465"/>
+            <texture_node s="1.0000" t="1.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="40" parent_id="36">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 3"/>
+            <point latitude="51.823783783" longitude="55.423278809"/>
+            <texture_node s="0.0000" t="1.0000"/>
+        </object>
+        <object class="WED_DrapedOrthophoto" id="41" parent_id="155">
+            <sources/>
+            <viewers/>
+            <children>
+                <child id="42"/>
+            </children>
+            <hierarchy hidden="0" locked="0" name="RSD_OREN_1x1.png"/>
+            <draped_orthophoto heading="0.0" length="0.00" resource="images\RSD_OREN_1x1.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
+        </object>
+        <object class="WED_Ring" id="42" parent_id="41">
+            <sources/>
+            <viewers/>
+            <children>
+                <child id="43"/>
+                <child id="44"/>
+                <child id="45"/>
+                <child id="46"/>
+            </children>
+            <hierarchy hidden="0" locked="0" name="ring"/>
+        </object>
+        <object class="WED_TextureNode" id="43" parent_id="42">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 0"/>
+            <point latitude="51.796543764" longitude="55.423278809"/>
+            <texture_node s="0.0000" t="0.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="44" parent_id="42">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 1"/>
+            <point latitude="51.796543764" longitude="55.445251465"/>
+            <texture_node s="1.0000" t="0.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="45" parent_id="42">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 2"/>
+            <point latitude="51.810165842" longitude="55.445251465"/>
+            <texture_node s="1.0000" t="1.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="46" parent_id="42">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 3"/>
+            <point latitude="51.810165842" longitude="55.423278809"/>
+            <texture_node s="0.0000" t="1.0000"/>
+        </object>
+        <object class="WED_DrapedOrthophoto" id="47" parent_id="155">
+            <sources/>
+            <viewers/>
+            <children>
+                <child id="48"/>
+            </children>
+            <hierarchy hidden="0" locked="0" name="RSD_OREN_2x1.png"/>
+            <draped_orthophoto heading="0.0" length="0.00" resource="images\RSD_OREN_2x1.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
+        </object>
+        <object class="WED_Ring" id="48" parent_id="47">
+            <sources/>
+            <viewers/>
+            <children>
+                <child id="49"/>
+                <child id="50"/>
+                <child id="51"/>
+                <child id="52"/>
+            </children>
+            <hierarchy hidden="0" locked="0" name="ring"/>
+        </object>
+        <object class="WED_TextureNode" id="49" parent_id="48">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 0"/>
+            <point latitude="51.782917548" longitude="55.423278809"/>
+            <texture_node s="0.0000" t="0.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="50" parent_id="48">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 1"/>
+            <point latitude="51.782917548" longitude="55.445251465"/>
+            <texture_node s="1.0000" t="0.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="51" parent_id="48">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 2"/>
+            <point latitude="51.796543764" longitude="55.445251465"/>
+            <texture_node s="1.0000" t="1.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="52" parent_id="48">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 3"/>
+            <point latitude="51.796543764" longitude="55.423278809"/>
+            <texture_node s="0.0000" t="1.0000"/>
+        </object>
+        <object class="WED_DrapedOrthophoto" id="53" parent_id="155">
+            <sources/>
+            <viewers/>
+            <children>
+                <child id="54"/>
+            </children>
+            <hierarchy hidden="0" locked="0" name="RSD_OREN_3x1.png"/>
+            <draped_orthophoto heading="0.0" length="0.00" resource="images\RSD_OREN_3x1.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
+        </object>
+        <object class="WED_Ring" id="54" parent_id="53">
+            <sources/>
+            <viewers/>
+            <children>
+                <child id="55"/>
+                <child id="56"/>
+                <child id="57"/>
+                <child id="58"/>
+            </children>
+            <hierarchy hidden="0" locked="0" name="ring"/>
+        </object>
+        <object class="WED_TextureNode" id="55" parent_id="54">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 0"/>
+            <point latitude="51.769287195" longitude="55.423278809"/>
+            <texture_node s="0.0000" t="0.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="56" parent_id="54">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 1"/>
+            <point latitude="51.769287195" longitude="55.445251465"/>
+            <texture_node s="1.0000" t="0.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="57" parent_id="54">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 2"/>
+            <point latitude="51.782917548" longitude="55.445251465"/>
+            <texture_node s="1.0000" t="1.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="58" parent_id="54">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 3"/>
+            <point latitude="51.782917548" longitude="55.423278809"/>
+            <texture_node s="0.0000" t="1.0000"/>
+        </object>
+        <object class="WED_DrapedOrthophoto" id="59" parent_id="155">
+            <sources/>
+            <viewers/>
+            <children>
+                <child id="60"/>
+            </children>
+            <hierarchy hidden="0" locked="0" name="RSD_OREN_4x1.png"/>
+            <draped_orthophoto heading="0.0" length="0.00" resource="images\RSD_OREN_4x1.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
+        </object>
+        <object class="WED_Ring" id="60" parent_id="59">
+            <sources/>
+            <viewers/>
+            <children>
+                <child id="61"/>
+                <child id="62"/>
+                <child id="63"/>
+                <child id="64"/>
+            </children>
+            <hierarchy hidden="0" locked="0" name="ring"/>
+        </object>
+        <object class="WED_TextureNode" id="61" parent_id="60">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 0"/>
+            <point latitude="51.755652702" longitude="55.423278809"/>
+            <texture_node s="0.0000" t="0.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="62" parent_id="60">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 1"/>
+            <point latitude="51.755652702" longitude="55.445251465"/>
+            <texture_node s="1.0000" t="0.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="63" parent_id="60">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 2"/>
+            <point latitude="51.769287195" longitude="55.445251465"/>
+            <texture_node s="1.0000" t="1.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="64" parent_id="60">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 3"/>
+            <point latitude="51.769287195" longitude="55.423278809"/>
+            <texture_node s="0.0000" t="1.0000"/>
+        </object>
+        <object class="WED_Ring" id="66" parent_id="65">
+            <sources/>
+            <viewers/>
+            <children>
+                <child id="67"/>
+                <child id="68"/>
+                <child id="69"/>
+                <child id="70"/>
+            </children>
+            <hierarchy hidden="0" locked="0" name="ring"/>
+        </object>
+        <object class="WED_TextureNode" id="67" parent_id="66">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 0"/>
+            <point latitude="51.810165842" longitude="55.445251465"/>
+            <texture_node s="0.0000" t="0.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="68" parent_id="66">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 1"/>
+            <point latitude="51.810165842" longitude="55.467224121"/>
+            <texture_node s="1.0000" t="0.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="69" parent_id="66">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 2"/>
+            <point latitude="51.823783783" longitude="55.467224121"/>
+            <texture_node s="1.0000" t="1.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="70" parent_id="66">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 3"/>
+            <point latitude="51.823783783" longitude="55.445251465"/>
+            <texture_node s="0.0000" t="1.0000"/>
+        </object>
+        <object class="WED_DrapedOrthophoto" id="71" parent_id="155">
+            <sources/>
+            <viewers/>
+            <children>
+                <child id="72"/>
+            </children>
+            <hierarchy hidden="0" locked="0" name="RSD_OREN_1x2.png"/>
+            <draped_orthophoto heading="0.0" length="0.00" resource="images\RSD_OREN_1x2.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
+        </object>
+        <object class="WED_Ring" id="72" parent_id="71">
+            <sources/>
+            <viewers/>
+            <children>
+                <child id="73"/>
+                <child id="74"/>
+                <child id="75"/>
+                <child id="76"/>
+            </children>
+            <hierarchy hidden="0" locked="0" name="ring"/>
+        </object>
+        <object class="WED_TextureNode" id="73" parent_id="72">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 0"/>
+            <point latitude="51.796543764" longitude="55.445251465"/>
+            <texture_node s="0.0000" t="0.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="74" parent_id="72">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 1"/>
+            <point latitude="51.796543764" longitude="55.467224121"/>
+            <texture_node s="1.0000" t="0.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="75" parent_id="72">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 2"/>
+            <point latitude="51.810165842" longitude="55.467224121"/>
+            <texture_node s="1.0000" t="1.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="76" parent_id="72">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 3"/>
+            <point latitude="51.810165842" longitude="55.445251465"/>
+            <texture_node s="0.0000" t="1.0000"/>
+        </object>
+        <object class="WED_DrapedOrthophoto" id="77" parent_id="155">
+            <sources/>
+            <viewers/>
+            <children>
+                <child id="78"/>
+            </children>
+            <hierarchy hidden="0" locked="0" name="RSD_OREN_2x2.png"/>
+            <draped_orthophoto heading="0.0" length="0.00" resource="images\RSD_OREN_2x2.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
+        </object>
+        <object class="WED_Ring" id="78" parent_id="77">
+            <sources/>
+            <viewers/>
+            <children>
+                <child id="79"/>
+                <child id="80"/>
+                <child id="81"/>
+                <child id="82"/>
+            </children>
+            <hierarchy hidden="0" locked="0" name="ring"/>
+        </object>
+        <object class="WED_TextureNode" id="79" parent_id="78">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 0"/>
+            <point latitude="51.782917548" longitude="55.445251465"/>
+            <texture_node s="0.0000" t="0.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="80" parent_id="78">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 1"/>
+            <point latitude="51.782917548" longitude="55.467224121"/>
+            <texture_node s="1.0000" t="0.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="81" parent_id="78">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 2"/>
+            <point latitude="51.796543764" longitude="55.467224121"/>
+            <texture_node s="1.0000" t="1.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="82" parent_id="78">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 3"/>
+            <point latitude="51.796543764" longitude="55.445251465"/>
+            <texture_node s="0.0000" t="1.0000"/>
+        </object>
+        <object class="WED_DrapedOrthophoto" id="83" parent_id="155">
+            <sources/>
+            <viewers/>
+            <children>
+                <child id="84"/>
+            </children>
+            <hierarchy hidden="0" locked="0" name="RSD_OREN_3x2.png"/>
+            <draped_orthophoto heading="0.0" length="0.00" resource="images\RSD_OREN_3x2.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
+        </object>
+        <object class="WED_Ring" id="84" parent_id="83">
+            <sources/>
+            <viewers/>
+            <children>
+                <child id="85"/>
+                <child id="86"/>
+                <child id="87"/>
+                <child id="88"/>
+            </children>
+            <hierarchy hidden="0" locked="0" name="ring"/>
+        </object>
+        <object class="WED_TextureNode" id="85" parent_id="84">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 0"/>
+            <point latitude="51.769287195" longitude="55.445251465"/>
+            <texture_node s="0.0000" t="0.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="86" parent_id="84">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 1"/>
+            <point latitude="51.769287195" longitude="55.467224121"/>
+            <texture_node s="1.0000" t="0.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="87" parent_id="84">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 2"/>
+            <point latitude="51.782917548" longitude="55.467224121"/>
+            <texture_node s="1.0000" t="1.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="88" parent_id="84">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 3"/>
+            <point latitude="51.782917548" longitude="55.445251465"/>
+            <texture_node s="0.0000" t="1.0000"/>
+        </object>
+        <object class="WED_DrapedOrthophoto" id="89" parent_id="155">
+            <sources/>
+            <viewers/>
+            <children>
+                <child id="90"/>
+            </children>
+            <hierarchy hidden="0" locked="0" name="RSD_OREN_4x2.png"/>
+            <draped_orthophoto heading="0.0" length="0.00" resource="images\RSD_OREN_4x2.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
+        </object>
+        <object class="WED_Ring" id="90" parent_id="89">
+            <sources/>
+            <viewers/>
+            <children>
+                <child id="91"/>
+                <child id="92"/>
+                <child id="93"/>
+                <child id="94"/>
+            </children>
+            <hierarchy hidden="0" locked="0" name="ring"/>
+        </object>
+        <object class="WED_TextureNode" id="91" parent_id="90">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 0"/>
+            <point latitude="51.755652702" longitude="55.445251465"/>
+            <texture_node s="0.0000" t="0.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="92" parent_id="90">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 1"/>
+            <point latitude="51.755652702" longitude="55.467224121"/>
+            <texture_node s="1.0000" t="0.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="93" parent_id="90">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 2"/>
+            <point latitude="51.769287195" longitude="55.467224121"/>
+            <texture_node s="1.0000" t="1.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="94" parent_id="90">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 3"/>
+            <point latitude="51.769287195" longitude="55.445251465"/>
+            <texture_node s="0.0000" t="1.0000"/>
+        </object>
+        <object class="WED_DrapedOrthophoto" id="95" parent_id="155">
+            <sources/>
+            <viewers/>
+            <children>
+                <child id="96"/>
+            </children>
+            <hierarchy hidden="0" locked="0" name="RSD_OREN_0x3.png"/>
+            <draped_orthophoto heading="0.0" length="0.00" resource="images\RSD_OREN_0x3.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
+        </object>
+        <object class="WED_Ring" id="96" parent_id="95">
+            <sources/>
+            <viewers/>
+            <children>
+                <child id="97"/>
+                <child id="98"/>
+                <child id="99"/>
+                <child id="100"/>
+            </children>
+            <hierarchy hidden="0" locked="0" name="ring"/>
+        </object>
+        <object class="WED_TextureNode" id="97" parent_id="96">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 0"/>
+            <point latitude="51.810165842" longitude="55.467224121"/>
+            <texture_node s="0.0000" t="0.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="98" parent_id="96">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 1"/>
+            <point latitude="51.810165842" longitude="55.489196777"/>
+            <texture_node s="1.0000" t="0.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="99" parent_id="96">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 2"/>
+            <point latitude="51.823783783" longitude="55.489196777"/>
+            <texture_node s="1.0000" t="1.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="100" parent_id="96">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 3"/>
+            <point latitude="51.823783783" longitude="55.467224121"/>
+            <texture_node s="0.0000" t="1.0000"/>
+        </object>
+        <object class="WED_DrapedOrthophoto" id="101" parent_id="155">
+            <sources/>
+            <viewers/>
+            <children>
+                <child id="102"/>
+            </children>
+            <hierarchy hidden="0" locked="0" name="RSD_OREN_1x3.png"/>
+            <draped_orthophoto heading="0.0" length="0.00" resource="images\RSD_OREN_1x3.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
+        </object>
+        <object class="WED_Ring" id="102" parent_id="101">
+            <sources/>
+            <viewers/>
+            <children>
+                <child id="103"/>
+                <child id="104"/>
+                <child id="105"/>
+                <child id="106"/>
+            </children>
+            <hierarchy hidden="0" locked="0" name="ring"/>
+        </object>
+        <object class="WED_TextureNode" id="103" parent_id="102">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 0"/>
+            <point latitude="51.796543764" longitude="55.467224121"/>
+            <texture_node s="0.0000" t="0.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="104" parent_id="102">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 1"/>
+            <point latitude="51.796543764" longitude="55.489196777"/>
+            <texture_node s="1.0000" t="0.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="105" parent_id="102">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 2"/>
+            <point latitude="51.810165842" longitude="55.489196777"/>
+            <texture_node s="1.0000" t="1.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="106" parent_id="102">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 3"/>
+            <point latitude="51.810165842" longitude="55.467224121"/>
+            <texture_node s="0.0000" t="1.0000"/>
+        </object>
+        <object class="WED_DrapedOrthophoto" id="107" parent_id="155">
+            <sources/>
+            <viewers/>
+            <children>
+                <child id="108"/>
+            </children>
+            <hierarchy hidden="0" locked="0" name="RSD_OREN_2x3.png"/>
+            <draped_orthophoto heading="0.0" length="0.00" resource="images\RSD_OREN_2x3.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
+        </object>
+        <object class="WED_Ring" id="108" parent_id="107">
+            <sources/>
+            <viewers/>
+            <children>
+                <child id="109"/>
+                <child id="110"/>
+                <child id="111"/>
+                <child id="112"/>
+            </children>
+            <hierarchy hidden="0" locked="0" name="ring"/>
+        </object>
+        <object class="WED_TextureNode" id="109" parent_id="108">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 0"/>
+            <point latitude="51.782917548" longitude="55.467224121"/>
+            <texture_node s="0.0000" t="0.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="110" parent_id="108">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 1"/>
+            <point latitude="51.782917548" longitude="55.489196777"/>
+            <texture_node s="1.0000" t="0.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="111" parent_id="108">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 2"/>
+            <point latitude="51.796543764" longitude="55.489196777"/>
+            <texture_node s="1.0000" t="1.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="112" parent_id="108">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 3"/>
+            <point latitude="51.796543764" longitude="55.467224121"/>
+            <texture_node s="0.0000" t="1.0000"/>
+        </object>
+        <object class="WED_DrapedOrthophoto" id="113" parent_id="155">
+            <sources/>
+            <viewers/>
+            <children>
+                <child id="114"/>
+            </children>
+            <hierarchy hidden="0" locked="0" name="RSD_OREN_3x3.png"/>
+            <draped_orthophoto heading="0.0" length="0.00" resource="images\RSD_OREN_3x3.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
+        </object>
+        <object class="WED_Ring" id="114" parent_id="113">
+            <sources/>
+            <viewers/>
+            <children>
+                <child id="115"/>
+                <child id="116"/>
+                <child id="117"/>
+                <child id="118"/>
+            </children>
+            <hierarchy hidden="0" locked="0" name="ring"/>
+        </object>
+        <object class="WED_TextureNode" id="115" parent_id="114">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 0"/>
+            <point latitude="51.769287195" longitude="55.467224121"/>
+            <texture_node s="0.0000" t="0.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="116" parent_id="114">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 1"/>
+            <point latitude="51.769287195" longitude="55.489196777"/>
+            <texture_node s="1.0000" t="0.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="117" parent_id="114">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 2"/>
+            <point latitude="51.782917548" longitude="55.489196777"/>
+            <texture_node s="1.0000" t="1.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="118" parent_id="114">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 3"/>
+            <point latitude="51.782917548" longitude="55.467224121"/>
+            <texture_node s="0.0000" t="1.0000"/>
+        </object>
+        <object class="WED_DrapedOrthophoto" id="119" parent_id="155">
+            <sources/>
+            <viewers/>
+            <children>
+                <child id="120"/>
+            </children>
+            <hierarchy hidden="0" locked="0" name="RSD_OREN_4x3.png"/>
+            <draped_orthophoto heading="0.0" length="0.00" resource="images\RSD_OREN_4x3.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
+        </object>
+        <object class="WED_Ring" id="120" parent_id="119">
+            <sources/>
+            <viewers/>
+            <children>
+                <child id="121"/>
+                <child id="122"/>
+                <child id="123"/>
+                <child id="124"/>
+            </children>
+            <hierarchy hidden="0" locked="0" name="ring"/>
+        </object>
+        <object class="WED_TextureNode" id="121" parent_id="120">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 0"/>
+            <point latitude="51.755652702" longitude="55.467224121"/>
+            <texture_node s="0.0000" t="0.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="122" parent_id="120">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 1"/>
+            <point latitude="51.755652702" longitude="55.489196777"/>
+            <texture_node s="1.0000" t="0.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="123" parent_id="120">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 2"/>
+            <point latitude="51.769287195" longitude="55.489196777"/>
+            <texture_node s="1.0000" t="1.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="124" parent_id="120">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 3"/>
+            <point latitude="51.769287195" longitude="55.467224121"/>
+            <texture_node s="0.0000" t="1.0000"/>
+        </object>
+        <object class="WED_DrapedOrthophoto" id="125" parent_id="155">
+            <sources/>
+            <viewers/>
+            <children>
+                <child id="126"/>
+            </children>
+            <hierarchy hidden="0" locked="0" name="RSD_OREN_0x4.png"/>
+            <draped_orthophoto heading="0.0" length="0.00" resource="images\RSD_OREN_0x4.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
+        </object>
+        <object class="WED_Ring" id="126" parent_id="125">
+            <sources/>
+            <viewers/>
+            <children>
+                <child id="127"/>
+                <child id="128"/>
+                <child id="129"/>
+                <child id="130"/>
+            </children>
+            <hierarchy hidden="0" locked="0" name="ring"/>
+        </object>
+        <object class="WED_TextureNode" id="127" parent_id="126">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 0"/>
+            <point latitude="51.810165842" longitude="55.489196777"/>
+            <texture_node s="0.0000" t="0.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="128" parent_id="126">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 1"/>
+            <point latitude="51.810165842" longitude="55.511169434"/>
+            <texture_node s="1.0000" t="0.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="129" parent_id="126">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 2"/>
+            <point latitude="51.823783783" longitude="55.511169434"/>
+            <texture_node s="1.0000" t="1.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="130" parent_id="126">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 3"/>
+            <point latitude="51.823783783" longitude="55.489196777"/>
+            <texture_node s="0.0000" t="1.0000"/>
+        </object>
+        <object class="WED_DrapedOrthophoto" id="131" parent_id="155">
+            <sources/>
+            <viewers/>
+            <children>
+                <child id="132"/>
+            </children>
+            <hierarchy hidden="0" locked="0" name="RSD_OREN_1x4.png"/>
+            <draped_orthophoto heading="0.0" length="0.00" resource="images\RSD_OREN_1x4.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
+        </object>
+        <object class="WED_Ring" id="132" parent_id="131">
+            <sources/>
+            <viewers/>
+            <children>
+                <child id="133"/>
+                <child id="134"/>
+                <child id="135"/>
+                <child id="136"/>
+            </children>
+            <hierarchy hidden="0" locked="0" name="ring"/>
+        </object>
+        <object class="WED_TextureNode" id="133" parent_id="132">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 0"/>
+            <point latitude="51.796543764" longitude="55.489196777"/>
+            <texture_node s="0.0000" t="0.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="134" parent_id="132">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 1"/>
+            <point latitude="51.796543764" longitude="55.511169434"/>
+            <texture_node s="1.0000" t="0.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="135" parent_id="132">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 2"/>
+            <point latitude="51.810165842" longitude="55.511169434"/>
+            <texture_node s="1.0000" t="1.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="136" parent_id="132">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 3"/>
+            <point latitude="51.810165842" longitude="55.489196777"/>
+            <texture_node s="0.0000" t="1.0000"/>
+        </object>
+        <object class="WED_DrapedOrthophoto" id="137" parent_id="155">
+            <sources/>
+            <viewers/>
+            <children>
+                <child id="138"/>
+            </children>
+            <hierarchy hidden="0" locked="0" name="RSD_OREN_2x4.png"/>
+            <draped_orthophoto heading="0.0" length="0.00" resource="images\RSD_OREN_2x4.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
+        </object>
+        <object class="WED_Ring" id="138" parent_id="137">
+            <sources/>
+            <viewers/>
+            <children>
+                <child id="139"/>
+                <child id="140"/>
+                <child id="141"/>
+                <child id="142"/>
+            </children>
+            <hierarchy hidden="0" locked="0" name="ring"/>
+        </object>
+        <object class="WED_TextureNode" id="139" parent_id="138">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 0"/>
+            <point latitude="51.782917548" longitude="55.489196777"/>
+            <texture_node s="0.0000" t="0.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="140" parent_id="138">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 1"/>
+            <point latitude="51.782917548" longitude="55.511169434"/>
+            <texture_node s="1.0000" t="0.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="141" parent_id="138">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 2"/>
+            <point latitude="51.796543764" longitude="55.511169434"/>
+            <texture_node s="1.0000" t="1.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="142" parent_id="138">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 3"/>
+            <point latitude="51.796543764" longitude="55.489196777"/>
+            <texture_node s="0.0000" t="1.0000"/>
+        </object>
+        <object class="WED_DrapedOrthophoto" id="143" parent_id="155">
+            <sources/>
+            <viewers/>
+            <children>
+                <child id="144"/>
+            </children>
+            <hierarchy hidden="0" locked="0" name="RSD_OREN_3x4.png"/>
+            <draped_orthophoto heading="0.0" length="0.00" resource="images\RSD_OREN_3x4.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
+        </object>
+        <object class="WED_Ring" id="144" parent_id="143">
+            <sources/>
+            <viewers/>
+            <children>
+                <child id="145"/>
+                <child id="146"/>
+                <child id="147"/>
+                <child id="148"/>
+            </children>
+            <hierarchy hidden="0" locked="0" name="ring"/>
+        </object>
+        <object class="WED_TextureNode" id="145" parent_id="144">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 0"/>
+            <point latitude="51.769287195" longitude="55.489196777"/>
+            <texture_node s="0.0000" t="0.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="146" parent_id="144">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 1"/>
+            <point latitude="51.769287195" longitude="55.511169434"/>
+            <texture_node s="1.0000" t="0.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="147" parent_id="144">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 2"/>
+            <point latitude="51.782917548" longitude="55.511169434"/>
+            <texture_node s="1.0000" t="1.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="148" parent_id="144">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 3"/>
+            <point latitude="51.782917548" longitude="55.489196777"/>
+            <texture_node s="0.0000" t="1.0000"/>
+        </object>
+        <object class="WED_DrapedOrthophoto" id="149" parent_id="155">
+            <sources/>
+            <viewers/>
+            <children>
+                <child id="150"/>
+            </children>
+            <hierarchy hidden="0" locked="0" name="RSD_OREN_4x4.png"/>
+            <draped_orthophoto heading="0.0" length="0.00" resource="images\RSD_OREN_4x4.pol" tex_bottom="0.000" tex_left="0.000" tex_right="0.000" tex_top="0.000" width="0.00"/>
+        </object>
+        <object class="WED_Ring" id="150" parent_id="149">
+            <sources/>
+            <viewers/>
+            <children>
+                <child id="151"/>
+                <child id="152"/>
+                <child id="153"/>
+                <child id="154"/>
+            </children>
+            <hierarchy hidden="0" locked="0" name="ring"/>
+        </object>
+        <object class="WED_TextureNode" id="151" parent_id="150">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 0"/>
+            <point latitude="51.755652702" longitude="55.489196777"/>
+            <texture_node s="0.0000" t="0.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="152" parent_id="150">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 1"/>
+            <point latitude="51.755652702" longitude="55.511169434"/>
+            <texture_node s="1.0000" t="0.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="153" parent_id="150">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 2"/>
+            <point latitude="51.769287195" longitude="55.511169434"/>
+            <texture_node s="1.0000" t="1.0000"/>
+        </object>
+        <object class="WED_TextureNode" id="154" parent_id="150">
+            <sources/>
+            <viewers/>
+            <children/>
+            <hierarchy hidden="0" locked="0" name="Corner 3"/>
+            <point latitude="51.769287195" longitude="55.489196777"/>
+            <texture_node s="0.0000" t="1.0000"/>
+        </object>
+        <object class="WED_Group" id="155" parent_id="4">
+            <sources/>
+            <viewers/>
+            <children>
+                <child id="149"/>
+                <child id="143"/>
+                <child id="137"/>
+                <child id="131"/>
+                <child id="125"/>
+                <child id="119"/>
+                <child id="113"/>
+                <child id="107"/>
+                <child id="101"/>
+                <child id="95"/>
+                <child id="89"/>
+                <child id="83"/>
+                <child id="77"/>
+                <child id="71"/>
+                <child id="65"/>
+                <child id="59"/>
+                <child id="53"/>
+                <child id="47"/>
+                <child id="41"/>
+                <child id="35"/>
+                <child id="29"/>
+                <child id="23"/>
+                <child id="17"/>
+                <child id="11"/>
+                <child id="5"/>
+            </children>
+            <hierarchy hidden="0" locked="1" name="Terrain RSDESIGN_ORENBURG"/>
+        </object>
+    </objects>
+    <prefs>
+        <pref name="PropertyPane0/Closed">
+            <item value="155"/>
+        </pref>
+        <pref name="doc/export_target" value="1"/>
+        <pref name="doc/use_feet" value="0"/>
+        <pref name="map/east" value="55.825609"/>
+        <pref name="map/north" value="51.872422"/>
+        <pref name="map/obj_density" value="6"/>
+        <pref name="map/pavement_alpha" value="4"/>
+        <pref name="map/preview_vis" value="1"/>
+        <pref name="map/real_lines_vis" value="1"/>
+        <pref name="map/south" value="51.608935"/>
+        <pref name="map/vertices_vis" value="1"/>
+        <pref name="map/west" value="55.171126"/>
+        <pref name="map/world_map_vis" value="1"/>
+        <pref name="map_Airport Beacon_Kind" value="69"/>
+        <pref name="map_Boundary_.Markings" value=""/>
+        <pref name="map_Boundary_Lights" value=""/>
+        <pref name="map_Boundary_Markings" value=""/>
+        <pref name="map_Exclusions_Exclusions" value=""/>
+        <pref name="map_Facades_Height" value="10.000000"/>
+        <pref name="map_Facades_Resource" value=""/>
+        <pref name="map_Forests_Density" value="1.000000"/>
+        <pref name="map_Forests_Resource" value=""/>
+        <pref name="map_Helipad_Edge Lights" value="15"/>
+        <pref name="map_Helipad_Markings" value="67"/>
+        <pref name="map_Helipad_Roughness" value="0.000000"/>
+        <pref name="map_Helipad_Shoulder" value="56"/>
+        <pref name="map_Helipad_Surface" value="26"/>
+        <pref name="map_Hole_.Markings" value=""/>
+        <pref name="map_Hole_Lights" value=""/>
+        <pref name="map_Hole_Markings" value=""/>
+        <pref name="map_Light Fixture_Approach Angle" value="3.000000"/>
+        <pref name="map_Light Fixture_Fixture Type" value="35"/>
+        <pref name="map_Lines_Resource" value=""/>
+        <pref name="map_Objects_Object" value="lib/g10/streetlights/AreaFloodHighMast.obj"/>
+        <pref name="map_Objects_Show with" value="564"/>
+        <pref name="map_Polygons_Heading" value="0.000000"/>
+        <pref name="map_Polygons_Resource" value="lib/g10/autogen/ind_high_broken_1.ags"/>
+        <pref name="map_Polygons_Use Texture Map" value="0"/>
+        <pref name="map_Polygons_Use Texture Map - Orthophoto" value="0"/>
+        <pref name="map_Ramp Start_Airlines" value=""/>
+        <pref name="map_Ramp Start_Equipment Type" value=""/>
+        <pref name="map_Ramp Start_Ramp Operation Type" value="530"/>
+        <pref name="map_Ramp Start_Ramp Start Type" value="139"/>
+        <pref name="map_Ramp Start_Size" value="527"/>
+        <pref name="map_Runway_Appch" value="51"/>
+        <pref name="map_Runway_Center" value="1"/>
+        <pref name="map_Runway_Dist" value="1"/>
+        <pref name="map_Runway_Edge" value="7"/>
+        <pref name="map_Runway_Marks" value="62"/>
+        <pref name="map_Runway_REIL" value="10"/>
+        <pref name="map_Runway_Rough" value="0.000000"/>
+        <pref name="map_Runway_Shoulder" value="56"/>
+        <pref name="map_Runway_Surface" value="26"/>
+        <pref name="map_Runway_TDZL" value="0"/>
+        <pref name="map_Sealane_Buoys" value="1"/>
+        <pref name="map_Sign_Size" value="18"/>
+        <pref name="map_Sign_Style" value="23"/>
+        <pref name="map_Sign_Text" value="{@L}A"/>
+        <pref name="map_Sign_Use Clipboard" value="0"/>
+        <pref name="map_Strings_Resource" value="lib/airport/lights/slow/102_edge_twy_B.str"/>
+        <pref name="map_Strings_Spacing" value="5.000000"/>
+        <pref name="map_Taxi Routes_Allowed Vehicles" value="144"/>
+        <pref name="map_Taxi Routes_Arrival" value=""/>
+        <pref name="map_Taxi Routes_Departure" value=""/>
+        <pref name="map_Taxi Routes_ILS" value=""/>
+        <pref name="map_Taxi Routes_Name" value="N"/>
+        <pref name="map_Taxi Routes_Oneway" value="1"/>
+        <pref name="map_Taxi Routes_Runway" value="305"/>
+        <pref name="map_Taxi Routes_Size" value="527"/>
+        <pref name="map_Taxi Routes_Slop" value="10"/>
+        <pref name="map_Taxilines_.Markings" value=""/>
+        <pref name="map_Taxilines_Lights" value=""/>
+        <pref name="map_Taxilines_Markings" value=""/>
+        <pref name="map_Taxiway_.Markings" value=""/>
+        <pref name="map_Taxiway_Heading" value="0.000000"/>
+        <pref name="map_Taxiway_Lights" value=""/>
+        <pref name="map_Taxiway_Markings" value=""/>
+        <pref name="map_Taxiway_Pavement" value="26"/>
+        <pref name="map_Taxiway_Roughness" value="0.000000"/>
+        <pref name="map_Tower Viewpoint_Tower Height" value="25.000000"/>
+        <pref name="map_Truck Destination_Truck Types" value=""/>
+        <pref name="map_Truck Parking_." value="3"/>
+        <pref name="map_Truck Parking_Truck Type" value="154"/>
+        <pref name="map_Vertex_Snap To Vertices" value="0"/>
+        <pref name="map_Windsock_Lit" value="0"/>
+        <pref name="window/height" value="997"/>
+        <pref name="window/main_split" value="0"/>
+        <pref name="window/main_split2" value="1572"/>
+        <pref name="window/prev_split" value="40"/>
+        <pref name="window/prop_split" value="490"/>
+        <pref name="window/width" value="1920"/>
+        <pref name="window/x_loc" value="-8"/>
+        <pref name="window/y_loc" value="-8"/>
+    </prefs>
+</doc>

@@ -1,0 +1,11 @@
+I
+850
+DRAPED_POLYGON
+
+TEXTURE Asphalt_FireStation_1.1.png
+TEXTURE_NORMAL 1.0 Asphalt_FireStation_1.1_NML.png
+SPECULAR 0.5
+BUMP_LEVEL 0.5
+SCALE 6 6
+LAYER_GROUP taxiways -1
+SURFACE asphalt

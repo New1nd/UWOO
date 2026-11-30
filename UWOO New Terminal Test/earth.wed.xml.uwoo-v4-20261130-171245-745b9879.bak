@@ -1,0 +1,1228 @@
+<?xml version='1.0' encoding='utf-8'?>
+<doc>
+  <objects>
+    <object class="WED_Root" id="1" parent_id="0">
+      <children>
+        <child id="2" />
+        <child id="3" />
+        <child id="4" />
+      </children>
+      <hierarchy name="root" />
+    </object>
+    <object class="WED_Select" id="2" parent_id="1">
+      <children />
+      <hierarchy name="selection" />
+      <selection />
+    </object>
+    <object class="WED_KeyObjects" id="3" parent_id="1">
+      <children />
+      <hierarchy name="choices" />
+      <keys />
+    </object>
+    <object class="WED_Group" id="4" parent_id="1">
+      <children>
+        <child id="5" />
+        <child id="8" />
+        <child id="117" />
+        <child id="118" />
+        <child id="119" />
+        <child id="166" />
+      </children>
+      <hierarchy name="world" locked="0" hidden="0" />
+    </object>
+    <object class="WED_Group" id="5" parent_id="4">
+      <children>
+        <child id="6" />
+        <child id="7" />
+      </children>
+      <hierarchy name="UWOO buildings" locked="0" hidden="0" />
+    </object>
+    <object class="WED_ObjPlacement" id="6" parent_id="5">
+      <children />
+      <hierarchy name="New terminal - steel lattice" locked="0" hidden="0" />
+      <point latitude="51.791396852" longitude="55.455823000" heading="0.0" />
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/UWOO/terminal_frame.obj" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="7" parent_id="5">
+      <children />
+      <hierarchy name="New terminal - building and jet bridges" locked="0" hidden="0" />
+      <point latitude="51.791396852" longitude="55.455823000" heading="0.0" />
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/UWOO/terminal_shell.obj" show_level="1 Default" />
+    </object>
+    <object class="WED_Group" id="8" parent_id="4">
+      <children>
+        <child id="9" />
+        <child id="12" />
+        <child id="15" />
+        <child id="18" />
+        <child id="21" />
+        <child id="24" />
+        <child id="27" />
+        <child id="30" />
+        <child id="33" />
+        <child id="36" />
+        <child id="39" />
+        <child id="42" />
+        <child id="45" />
+        <child id="48" />
+        <child id="51" />
+        <child id="54" />
+        <child id="57" />
+        <child id="60" />
+        <child id="63" />
+        <child id="66" />
+        <child id="69" />
+        <child id="72" />
+        <child id="75" />
+        <child id="78" />
+        <child id="81" />
+        <child id="84" />
+        <child id="87" />
+        <child id="90" />
+        <child id="93" />
+        <child id="96" />
+        <child id="99" />
+        <child id="102" />
+        <child id="105" />
+        <child id="108" />
+        <child id="111" />
+        <child id="114" />
+      </children>
+      <hierarchy name="Legacy scenery exclusions" locked="0" hidden="0" />
+    </object>
+    <object class="WED_ExclusionZone" id="9" parent_id="8">
+      <children>
+        <child id="10" />
+        <child id="11" />
+      </children>
+      <hierarchy name="Prop under new building" locked="0" hidden="0" />
+      <excluzions>
+        <exclusion value="Objects" />
+      </excluzions>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="10" parent_id="9">
+      <children />
+      <hierarchy name="Start" locked="0" hidden="0" />
+      <point longitude="55.455278075" latitude="51.791632005" />
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="11" parent_id="9">
+      <children />
+      <hierarchy name="End" locked="0" hidden="0" />
+      <point longitude="55.455295473" latitude="51.791621219" />
+    </object>
+    <object class="WED_ExclusionZone" id="12" parent_id="8">
+      <children>
+        <child id="13" />
+        <child id="14" />
+      </children>
+      <hierarchy name="Prop under new building" locked="0" hidden="0" />
+      <excluzions>
+        <exclusion value="Objects" />
+      </excluzions>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="13" parent_id="12">
+      <children />
+      <hierarchy name="Start" locked="0" hidden="0" />
+      <point longitude="55.455300010" latitude="51.791552372" />
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="14" parent_id="12">
+      <children />
+      <hierarchy name="End" locked="0" hidden="0" />
+      <point longitude="55.455317408" latitude="51.791541586" />
+    </object>
+    <object class="WED_ExclusionZone" id="15" parent_id="8">
+      <children>
+        <child id="16" />
+        <child id="17" />
+      </children>
+      <hierarchy name="Prop under new building" locked="0" hidden="0" />
+      <excluzions>
+        <exclusion value="Objects" />
+      </excluzions>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="16" parent_id="15">
+      <children />
+      <hierarchy name="Start" locked="0" hidden="0" />
+      <point longitude="55.455319084" latitude="51.791615315" />
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="17" parent_id="15">
+      <children />
+      <hierarchy name="End" locked="0" hidden="0" />
+      <point longitude="55.455336482" latitude="51.791604529" />
+    </object>
+    <object class="WED_ExclusionZone" id="18" parent_id="8">
+      <children>
+        <child id="19" />
+        <child id="20" />
+      </children>
+      <hierarchy name="Prop under new building" locked="0" hidden="0" />
+      <excluzions>
+        <exclusion value="Objects" />
+      </excluzions>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="19" parent_id="18">
+      <children />
+      <hierarchy name="Start" locked="0" hidden="0" />
+      <point longitude="55.455382027" latitude="51.791632005" />
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="20" parent_id="18">
+      <children />
+      <hierarchy name="End" locked="0" hidden="0" />
+      <point longitude="55.455399425" latitude="51.791621219" />
+    </object>
+    <object class="WED_ExclusionZone" id="21" parent_id="8">
+      <children>
+        <child id="22" />
+        <child id="23" />
+      </children>
+      <hierarchy name="Former orange building by terminal" locked="0" hidden="0" />
+      <excluzions>
+        <exclusion value="Objects" />
+      </excluzions>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="22" parent_id="21">
+      <children />
+      <hierarchy name="Start" locked="0" hidden="0" />
+      <point longitude="55.455384888" latitude="51.790390302" />
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="23" parent_id="21">
+      <children />
+      <hierarchy name="End" locked="0" hidden="0" />
+      <point longitude="55.455402286" latitude="51.790379516" />
+    </object>
+    <object class="WED_ExclusionZone" id="24" parent_id="8">
+      <children>
+        <child id="25" />
+        <child id="26" />
+      </children>
+      <hierarchy name="Prop under new building" locked="0" hidden="0" />
+      <excluzions>
+        <exclusion value="Objects" />
+      </excluzions>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="25" parent_id="24">
+      <children />
+      <hierarchy name="Start" locked="0" hidden="0" />
+      <point longitude="55.455433527" latitude="51.791595765" />
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="26" parent_id="24">
+      <children />
+      <hierarchy name="End" locked="0" hidden="0" />
+      <point longitude="55.455450925" latitude="51.791584979" />
+    </object>
+    <object class="WED_ExclusionZone" id="27" parent_id="8">
+      <children>
+        <child id="28" />
+        <child id="29" />
+      </children>
+      <hierarchy name="Prop under new building" locked="0" hidden="0" />
+      <excluzions>
+        <exclusion value="Objects" />
+      </excluzions>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="28" parent_id="27">
+      <children />
+      <hierarchy name="Start" locked="0" hidden="0" />
+      <point longitude="55.455533664" latitude="51.791653940" />
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="29" parent_id="27">
+      <children />
+      <hierarchy name="End" locked="0" hidden="0" />
+      <point longitude="55.455551062" latitude="51.791643154" />
+    </object>
+    <object class="WED_ExclusionZone" id="30" parent_id="8">
+      <children>
+        <child id="31" />
+        <child id="32" />
+      </children>
+      <hierarchy name="Prop under new building" locked="0" hidden="0" />
+      <excluzions>
+        <exclusion value="Objects" />
+      </excluzions>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="31" parent_id="30">
+      <children />
+      <hierarchy name="Start" locked="0" hidden="0" />
+      <point longitude="55.455551784" latitude="51.791428392" />
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="32" parent_id="30">
+      <children />
+      <hierarchy name="End" locked="0" hidden="0" />
+      <point longitude="55.455569182" latitude="51.791417606" />
+    </object>
+    <object class="WED_ExclusionZone" id="33" parent_id="8">
+      <children>
+        <child id="34" />
+        <child id="35" />
+      </children>
+      <hierarchy name="Prop under new building" locked="0" hidden="0" />
+      <excluzions>
+        <exclusion value="Objects" />
+      </excluzions>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="34" parent_id="33">
+      <children />
+      <hierarchy name="Start" locked="0" hidden="0" />
+      <point longitude="55.455553214" latitude="51.791354481" />
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="35" parent_id="33">
+      <children />
+      <hierarchy name="End" locked="0" hidden="0" />
+      <point longitude="55.455570612" latitude="51.791343695" />
+    </object>
+    <object class="WED_ExclusionZone" id="36" parent_id="8">
+      <children>
+        <child id="37" />
+        <child id="38" />
+      </children>
+      <hierarchy name="Prop under new building" locked="0" hidden="0" />
+      <excluzions>
+        <exclusion value="Objects" />
+      </excluzions>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="37" parent_id="36">
+      <children />
+      <hierarchy name="Start" locked="0" hidden="0" />
+      <point longitude="55.455563705" latitude="51.791116536" />
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="38" parent_id="36">
+      <children />
+      <hierarchy name="End" locked="0" hidden="0" />
+      <point longitude="55.455581103" latitude="51.791105750" />
+    </object>
+    <object class="WED_ExclusionZone" id="39" parent_id="8">
+      <children>
+        <child id="40" />
+        <child id="41" />
+      </children>
+      <hierarchy name="Old service gate" locked="0" hidden="0" />
+      <excluzions>
+        <exclusion value="Objects" />
+      </excluzions>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="40" parent_id="39">
+      <children />
+      <hierarchy name="Start" locked="0" hidden="0" />
+      <point longitude="55.455587547" latitude="51.791630574" />
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="41" parent_id="39">
+      <children />
+      <hierarchy name="End" locked="0" hidden="0" />
+      <point longitude="55.455604945" latitude="51.791619788" />
+    </object>
+    <object class="WED_ExclusionZone" id="42" parent_id="8">
+      <children>
+        <child id="43" />
+        <child id="44" />
+      </children>
+      <hierarchy name="Prop under new building" locked="0" hidden="0" />
+      <excluzions>
+        <exclusion value="Objects" />
+      </excluzions>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="43" parent_id="42">
+      <children />
+      <hierarchy name="Start" locked="0" hidden="0" />
+      <point longitude="55.455722971" latitude="51.791410749" />
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="44" parent_id="42">
+      <children />
+      <hierarchy name="End" locked="0" hidden="0" />
+      <point longitude="55.455740369" latitude="51.791399963" />
+    </object>
+    <object class="WED_ExclusionZone" id="45" parent_id="8">
+      <children>
+        <child id="46" />
+        <child id="47" />
+      </children>
+      <hierarchy name="Prop under new building" locked="0" hidden="0" />
+      <excluzions>
+        <exclusion value="Objects" />
+      </excluzions>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="46" parent_id="45">
+      <children />
+      <hierarchy name="Start" locked="0" hidden="0" />
+      <point longitude="55.455727263" latitude="51.791327301" />
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="47" parent_id="45">
+      <children />
+      <hierarchy name="End" locked="0" hidden="0" />
+      <point longitude="55.455744661" latitude="51.791316515" />
+    </object>
+    <object class="WED_ExclusionZone" id="48" parent_id="8">
+      <children>
+        <child id="49" />
+        <child id="50" />
+      </children>
+      <hierarchy name="Prop under new building" locked="0" hidden="0" />
+      <excluzions>
+        <exclusion value="Objects" />
+      </excluzions>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="49" parent_id="48">
+      <children />
+      <hierarchy name="Start" locked="0" hidden="0" />
+      <point longitude="55.455743475" latitude="51.791575737" />
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="50" parent_id="48">
+      <children />
+      <hierarchy name="End" locked="0" hidden="0" />
+      <point longitude="55.455760873" latitude="51.791564951" />
+    </object>
+    <object class="WED_ExclusionZone" id="51" parent_id="8">
+      <children>
+        <child id="52" />
+        <child id="53" />
+      </children>
+      <hierarchy name="Prop under new building" locked="0" hidden="0" />
+      <excluzions>
+        <exclusion value="Objects" />
+      </excluzions>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="52" parent_id="51">
+      <children />
+      <hierarchy name="Start" locked="0" hidden="0" />
+      <point longitude="55.455773993" latitude="51.791385476" />
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="53" parent_id="51">
+      <children />
+      <hierarchy name="End" locked="0" hidden="0" />
+      <point longitude="55.455791391" latitude="51.791374690" />
+    </object>
+    <object class="WED_ExclusionZone" id="54" parent_id="8">
+      <children>
+        <child id="55" />
+        <child id="56" />
+      </children>
+      <hierarchy name="Prop under new building" locked="0" hidden="0" />
+      <excluzions>
+        <exclusion value="Objects" />
+      </excluzions>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="55" parent_id="54">
+      <children />
+      <hierarchy name="Start" locked="0" hidden="0" />
+      <point longitude="55.455780192" latitude="51.791442697" />
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="56" parent_id="54">
+      <children />
+      <hierarchy name="End" locked="0" hidden="0" />
+      <point longitude="55.455797590" latitude="51.791431911" />
+    </object>
+    <object class="WED_ExclusionZone" id="57" parent_id="8">
+      <children>
+        <child id="58" />
+        <child id="59" />
+      </children>
+      <hierarchy name="Prop under new building" locked="0" hidden="0" />
+      <excluzions>
+        <exclusion value="Objects" />
+      </excluzions>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="58" parent_id="57">
+      <children />
+      <hierarchy name="Start" locked="0" hidden="0" />
+      <point longitude="55.455806896" latitude="51.791345421" />
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="59" parent_id="57">
+      <children />
+      <hierarchy name="End" locked="0" hidden="0" />
+      <point longitude="55.455824294" latitude="51.791334635" />
+    </object>
+    <object class="WED_ExclusionZone" id="60" parent_id="8">
+      <children>
+        <child id="61" />
+        <child id="62" />
+      </children>
+      <hierarchy name="Prop under new building" locked="0" hidden="0" />
+      <excluzions>
+        <exclusion value="Objects" />
+      </excluzions>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="61" parent_id="60">
+      <children />
+      <hierarchy name="Start" locked="0" hidden="0" />
+      <point longitude="55.455852673" latitude="51.791418378" />
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="62" parent_id="60">
+      <children />
+      <hierarchy name="End" locked="0" hidden="0" />
+      <point longitude="55.455870071" latitude="51.791407592" />
+    </object>
+    <object class="WED_ExclusionZone" id="63" parent_id="8">
+      <children>
+        <child id="64" />
+        <child id="65" />
+      </children>
+      <hierarchy name="Prop under new building" locked="0" hidden="0" />
+      <excluzions>
+        <exclusion value="Objects" />
+      </excluzions>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="64" parent_id="63">
+      <children />
+      <hierarchy name="Start" locked="0" hidden="0" />
+      <point longitude="55.455856011" latitude="51.791518516" />
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="65" parent_id="63">
+      <children />
+      <hierarchy name="End" locked="0" hidden="0" />
+      <point longitude="55.455873409" latitude="51.791507730" />
+    </object>
+    <object class="WED_ExclusionZone" id="66" parent_id="8">
+      <children>
+        <child id="67" />
+        <child id="68" />
+      </children>
+      <hierarchy name="Prop under new building" locked="0" hidden="0" />
+      <excluzions>
+        <exclusion value="Objects" />
+      </excluzions>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="67" parent_id="66">
+      <children />
+      <hierarchy name="Start" locked="0" hidden="0" />
+      <point longitude="55.455866024" latitude="51.791311088" />
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="68" parent_id="66">
+      <children />
+      <hierarchy name="End" locked="0" hidden="0" />
+      <point longitude="55.455883422" latitude="51.791300302" />
+    </object>
+    <object class="WED_ExclusionZone" id="69" parent_id="8">
+      <children>
+        <child id="70" />
+        <child id="71" />
+      </children>
+      <hierarchy name="Prop under new building" locked="0" hidden="0" />
+      <excluzions>
+        <exclusion value="Objects" />
+      </excluzions>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="70" parent_id="69">
+      <children />
+      <hierarchy name="Start" locked="0" hidden="0" />
+      <point longitude="55.455867455" latitude="51.790778453" />
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="71" parent_id="69">
+      <children />
+      <hierarchy name="End" locked="0" hidden="0" />
+      <point longitude="55.455884853" latitude="51.790767667" />
+    </object>
+    <object class="WED_ExclusionZone" id="72" parent_id="8">
+      <children>
+        <child id="73" />
+        <child id="74" />
+      </children>
+      <hierarchy name="Prop under new building" locked="0" hidden="0" />
+      <excluzions>
+        <exclusion value="Objects" />
+      </excluzions>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="73" parent_id="72">
+      <children />
+      <hierarchy name="Start" locked="0" hidden="0" />
+      <point longitude="55.455876992" latitude="51.791369740" />
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="74" parent_id="72">
+      <children />
+      <hierarchy name="End" locked="0" hidden="0" />
+      <point longitude="55.455894390" latitude="51.791358954" />
+    </object>
+    <object class="WED_ExclusionZone" id="75" parent_id="8">
+      <children>
+        <child id="76" />
+        <child id="77" />
+      </children>
+      <hierarchy name="Prop under new building" locked="0" hidden="0" />
+      <excluzions>
+        <exclusion value="Objects" />
+      </excluzions>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="76" parent_id="75">
+      <children />
+      <hierarchy name="Start" locked="0" hidden="0" />
+      <point longitude="55.455890343" latitude="51.790785606" />
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="77" parent_id="75">
+      <children />
+      <hierarchy name="End" locked="0" hidden="0" />
+      <point longitude="55.455907741" latitude="51.790774820" />
+    </object>
+    <object class="WED_ExclusionZone" id="78" parent_id="8">
+      <children>
+        <child id="79" />
+        <child id="80" />
+      </children>
+      <hierarchy name="Prop under new building" locked="0" hidden="0" />
+      <excluzions>
+        <exclusion value="Objects" />
+      </excluzions>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="79" parent_id="78">
+      <children />
+      <hierarchy name="Start" locked="0" hidden="0" />
+      <point longitude="55.455925153" latitude="51.791444605" />
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="80" parent_id="78">
+      <children />
+      <hierarchy name="End" locked="0" hidden="0" />
+      <point longitude="55.455942551" latitude="51.791433819" />
+    </object>
+    <object class="WED_ExclusionZone" id="81" parent_id="8">
+      <children>
+        <child id="82" />
+        <child id="83" />
+      </children>
+      <hierarchy name="Prop under new building" locked="0" hidden="0" />
+      <excluzions>
+        <exclusion value="Objects" />
+      </excluzions>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="82" parent_id="81">
+      <children />
+      <hierarchy name="Start" locked="0" hidden="0" />
+      <point longitude="55.455939935" latitude="51.791329209" />
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="83" parent_id="81">
+      <children />
+      <hierarchy name="End" locked="0" hidden="0" />
+      <point longitude="55.455957333" latitude="51.791318423" />
+    </object>
+    <object class="WED_ExclusionZone" id="84" parent_id="8">
+      <children>
+        <child id="85" />
+        <child id="86" />
+      </children>
+      <hierarchy name="Prop under new building" locked="0" hidden="0" />
+      <excluzions>
+        <exclusion value="Objects" />
+      </excluzions>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="85" parent_id="84">
+      <children />
+      <hierarchy name="Start" locked="0" hidden="0" />
+      <point longitude="55.455941366" latitude="51.791402166" />
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="86" parent_id="84">
+      <children />
+      <hierarchy name="End" locked="0" hidden="0" />
+      <point longitude="55.455958764" latitude="51.791391380" />
+    </object>
+    <object class="WED_ExclusionZone" id="87" parent_id="8">
+      <children>
+        <child id="88" />
+        <child id="89" />
+      </children>
+      <hierarchy name="Prop under new building" locked="0" hidden="0" />
+      <excluzions>
+        <exclusion value="Objects" />
+      </excluzions>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="88" parent_id="87">
+      <children />
+      <hierarchy name="Start" locked="0" hidden="0" />
+      <point longitude="55.455979037" latitude="51.791364495" />
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="89" parent_id="87">
+      <children />
+      <hierarchy name="End" locked="0" hidden="0" />
+      <point longitude="55.455996435" latitude="51.791353709" />
+    </object>
+    <object class="WED_ExclusionZone" id="90" parent_id="8">
+      <children>
+        <child id="91" />
+        <child id="92" />
+      </children>
+      <hierarchy name="Prop under new building" locked="0" hidden="0" />
+      <excluzions>
+        <exclusion value="Objects" />
+      </excluzions>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="91" parent_id="90">
+      <children />
+      <hierarchy name="Start" locked="0" hidden="0" />
+      <point longitude="55.456000971" latitude="51.791311565" />
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="92" parent_id="90">
+      <children />
+      <hierarchy name="End" locked="0" hidden="0" />
+      <point longitude="55.456018369" latitude="51.791300779" />
+    </object>
+    <object class="WED_ExclusionZone" id="93" parent_id="8">
+      <children>
+        <child id="94" />
+        <child id="95" />
+      </children>
+      <hierarchy name="Prop under new building" locked="0" hidden="0" />
+      <excluzions>
+        <exclusion value="Objects" />
+      </excluzions>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="94" parent_id="93">
+      <children />
+      <hierarchy name="Start" locked="0" hidden="0" />
+      <point longitude="55.456017661" latitude="51.791404073" />
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="95" parent_id="93">
+      <children />
+      <hierarchy name="End" locked="0" hidden="0" />
+      <point longitude="55.456035059" latitude="51.791393287" />
+    </object>
+    <object class="WED_ExclusionZone" id="96" parent_id="8">
+      <children>
+        <child id="97" />
+        <child id="98" />
+      </children>
+      <hierarchy name="Prop under new building" locked="0" hidden="0" />
+      <excluzions>
+        <exclusion value="Objects" />
+      </excluzions>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="97" parent_id="96">
+      <children />
+      <hierarchy name="Start" locked="0" hidden="0" />
+      <point longitude="55.456156900" latitude="51.790884790" />
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="98" parent_id="96">
+      <children />
+      <hierarchy name="End" locked="0" hidden="0" />
+      <point longitude="55.456174298" latitude="51.790874004" />
+    </object>
+    <object class="WED_ExclusionZone" id="99" parent_id="8">
+      <children>
+        <child id="100" />
+        <child id="101" />
+      </children>
+      <hierarchy name="Prop under new building" locked="0" hidden="0" />
+      <excluzions>
+        <exclusion value="Objects" />
+      </excluzions>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="100" parent_id="99">
+      <children />
+      <hierarchy name="Start" locked="0" hidden="0" />
+      <point longitude="55.456168344" latitude="51.790902433" />
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="101" parent_id="99">
+      <children />
+      <hierarchy name="End" locked="0" hidden="0" />
+      <point longitude="55.456185742" latitude="51.790891647" />
+    </object>
+    <object class="WED_ExclusionZone" id="102" parent_id="8">
+      <children>
+        <child id="103" />
+        <child id="104" />
+      </children>
+      <hierarchy name="Prop under new building" locked="0" hidden="0" />
+      <excluzions>
+        <exclusion value="Objects" />
+      </excluzions>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="103" parent_id="102">
+      <children />
+      <hierarchy name="Start" locked="0" hidden="0" />
+      <point longitude="55.456195524" latitude="51.790917692" />
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="104" parent_id="102">
+      <children />
+      <hierarchy name="End" locked="0" hidden="0" />
+      <point longitude="55.456212922" latitude="51.790906906" />
+    </object>
+    <object class="WED_ExclusionZone" id="105" parent_id="8">
+      <children>
+        <child id="106" />
+        <child id="107" />
+      </children>
+      <hierarchy name="Prop under new building" locked="0" hidden="0" />
+      <excluzions>
+        <exclusion value="Objects" />
+      </excluzions>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="106" parent_id="105">
+      <children />
+      <hierarchy name="Start" locked="0" hidden="0" />
+      <point longitude="55.456232241" latitude="51.790923891" />
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="107" parent_id="105">
+      <children />
+      <hierarchy name="End" locked="0" hidden="0" />
+      <point longitude="55.456249639" latitude="51.790913105" />
+    </object>
+    <object class="WED_ExclusionZone" id="108" parent_id="8">
+      <children>
+        <child id="109" />
+        <child id="110" />
+      </children>
+      <hierarchy name="Prop under new building" locked="0" hidden="0" />
+      <excluzions>
+        <exclusion value="Objects" />
+      </excluzions>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="109" parent_id="108">
+      <children />
+      <hierarchy name="Start" locked="0" hidden="0" />
+      <point longitude="55.456277064" latitude="51.790926275" />
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="110" parent_id="108">
+      <children />
+      <hierarchy name="End" locked="0" hidden="0" />
+      <point longitude="55.456294462" latitude="51.790915489" />
+    </object>
+    <object class="WED_ExclusionZone" id="111" parent_id="8">
+      <children>
+        <child id="112" />
+        <child id="113" />
+      </children>
+      <hierarchy name="Prop under new building" locked="0" hidden="0" />
+      <excluzions>
+        <exclusion value="Objects" />
+      </excluzions>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="112" parent_id="111">
+      <children />
+      <hierarchy name="Start" locked="0" hidden="0" />
+      <point longitude="55.456313305" latitude="51.790928182" />
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="113" parent_id="111">
+      <children />
+      <hierarchy name="End" locked="0" hidden="0" />
+      <point longitude="55.456330703" latitude="51.790917396" />
+    </object>
+    <object class="WED_ExclusionZone" id="114" parent_id="8">
+      <children>
+        <child id="115" />
+        <child id="116" />
+      </children>
+      <hierarchy name="Prop under new building" locked="0" hidden="0" />
+      <excluzions>
+        <exclusion value="Objects" />
+      </excluzions>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="115" parent_id="114">
+      <children />
+      <hierarchy name="Start" locked="0" hidden="0" />
+      <point longitude="55.456345253" latitude="51.790930090" />
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="116" parent_id="114">
+      <children />
+      <hierarchy name="End" locked="0" hidden="0" />
+      <point longitude="55.456362651" latitude="51.790919304" />
+    </object>
+    <object class="WED_Group" id="117" parent_id="4">
+      <children>
+        <child id="120" />
+        <child id="121" />
+        <child id="122" />
+        <child id="123" />
+        <child id="124" />
+        <child id="125" />
+        <child id="126" />
+        <child id="127" />
+        <child id="128" />
+        <child id="129" />
+        <child id="130" />
+        <child id="131" />
+        <child id="132" />
+        <child id="133" />
+        <child id="134" />
+        <child id="135" />
+        <child id="136" />
+      </children>
+      <hierarchy name="West tower and offices" locked="0" hidden="0" />
+    </object>
+    <object class="WED_Group" id="118" parent_id="4">
+      <children>
+        <child id="137" />
+        <child id="138" />
+        <child id="139" />
+        <child id="140" />
+        <child id="141" />
+        <child id="142" />
+        <child id="143" />
+        <child id="144" />
+        <child id="145" />
+        <child id="146" />
+        <child id="147" />
+        <child id="148" />
+        <child id="149" />
+        <child id="150" />
+        <child id="151" />
+        <child id="152" />
+        <child id="153" />
+        <child id="154" />
+        <child id="155" />
+        <child id="156" />
+        <child id="157" />
+        <child id="158" />
+        <child id="159" />
+        <child id="160" />
+        <child id="161" />
+        <child id="162" />
+      </children>
+      <hierarchy name="Old terminal connection" locked="0" hidden="0" />
+    </object>
+    <object class="WED_Group" id="119" parent_id="4">
+      <children>
+        <child id="163" />
+        <child id="164" />
+        <child id="165" />
+      </children>
+      <hierarchy name="East wing connection" locked="0" hidden="0" />
+    </object>
+    <object class="WED_ObjPlacement" id="120" parent_id="117">
+      <children />
+      <hierarchy name="Tower_Extension_windows" locked="0" hidden="0" />
+      <point latitude="51.791756731" longitude="55.454810883" heading="0.000000" />
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/UWOO/legacy_uw66/objects/Tower_Extension_windows.obj" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="121" parent_id="117">
+      <children />
+      <hierarchy name="Tower_Extension_specific" locked="0" hidden="0" />
+      <point latitude="51.791756731" longitude="55.454810883" heading="0.000000" />
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/UWOO/legacy_uw66/objects/Tower_Extension_specific.obj" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="122" parent_id="117">
+      <children />
+      <hierarchy name="Tower_Extension_tiles" locked="0" hidden="0" />
+      <point latitude="51.791756731" longitude="55.454810883" heading="0.000000" />
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/UWOO/legacy_uw66/objects/Tower_Extension_tiles.obj" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="123" parent_id="117">
+      <children />
+      <hierarchy name="Tower_Extension_roofmetal" locked="0" hidden="0" />
+      <point latitude="51.791756731" longitude="55.454810883" heading="0.000000" />
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/UWOO/legacy_uw66/objects/Tower_Extension_roofmetal.obj" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="124" parent_id="117">
+      <children />
+      <hierarchy name="Tower_Extension_glass" locked="0" hidden="0" />
+      <point latitude="51.791756731" longitude="55.454810883" heading="0.000000" />
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/UWOO/legacy_uw66/objects/Tower_Extension_glass.obj" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="125" parent_id="117">
+      <children />
+      <hierarchy name="Tower_Extension_roof" locked="0" hidden="0" />
+      <point latitude="51.791756731" longitude="55.454810883" heading="0.000000" />
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/UWOO/legacy_uw66/objects/Tower_Extension_roof.obj" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="126" parent_id="117">
+      <children />
+      <hierarchy name="Tower_transition_windows" locked="0" hidden="0" />
+      <point latitude="51.791756731" longitude="55.454810883" heading="0.000000" />
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/UWOO/legacy_uw66/objects/Tower_transition_windows.obj" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="127" parent_id="117">
+      <children />
+      <hierarchy name="Tower_transition_glass" locked="0" hidden="0" />
+      <point latitude="51.791756731" longitude="55.454810883" heading="0.000000" />
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/UWOO/legacy_uw66/objects/Tower_transition_glass.obj" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="128" parent_id="117">
+      <children />
+      <hierarchy name="Tower_transition" locked="0" hidden="0" />
+      <point latitude="51.791756731" longitude="55.454810883" heading="0.000000" />
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/UWOO/legacy_uw66/objects/Tower_transition.obj" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="129" parent_id="117">
+      <children />
+      <hierarchy name="Tower_main_down_w" locked="0" hidden="0" />
+      <point latitude="51.791756731" longitude="55.454810883" heading="0.000000" />
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/UWOO/legacy_uw66/objects/Tower_main_down_w.obj" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="130" parent_id="117">
+      <children />
+      <hierarchy name="Tower_main_down" locked="0" hidden="0" />
+      <point latitude="51.791756731" longitude="55.454810883" heading="0.000000" />
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/UWOO/legacy_uw66/objects/Tower_main_down.obj" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="131" parent_id="117">
+      <children />
+      <hierarchy name="Tower_roofup_locators" locked="0" hidden="0" />
+      <point latitude="51.791756731" longitude="55.454810883" heading="0.000000" />
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/UWOO/legacy_uw66/objects/Tower_roofup_locators.obj" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="132" parent_id="117">
+      <children />
+      <hierarchy name="Tower_roofup" locked="0" hidden="0" />
+      <point latitude="51.791756731" longitude="55.454810883" heading="0.000000" />
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/UWOO/legacy_uw66/objects/Tower_roofup.obj" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="133" parent_id="117">
+      <children />
+      <hierarchy name="Tower_perilaup" locked="0" hidden="0" />
+      <point latitude="51.791756731" longitude="55.454810883" heading="0.000000" />
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/UWOO/legacy_uw66/objects/Tower_perilaup.obj" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="134" parent_id="117">
+      <children />
+      <hierarchy name="Tower_metalup" locked="0" hidden="0" />
+      <point latitude="51.791756731" longitude="55.454810883" heading="0.000000" />
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/UWOO/legacy_uw66/objects/Tower_metalup.obj" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="135" parent_id="117">
+      <children />
+      <hierarchy name="Tower_atcr_w" locked="0" hidden="0" />
+      <point latitude="51.791756731" longitude="55.454810883" heading="0.000000" />
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/UWOO/legacy_uw66/objects/Tower_atcr_w.obj" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="136" parent_id="117">
+      <children />
+      <hierarchy name="Tower_atcr" locked="0" hidden="0" />
+      <point latitude="51.791756731" longitude="55.454810883" heading="0.000000" />
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/UWOO/legacy_uw66/objects/Tower_atcr.obj" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="137" parent_id="118">
+      <children />
+      <hierarchy name="Terminal" locked="0" hidden="0" />
+      <point latitude="51.791670366" longitude="55.457048714" heading="0.000000" />
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/UWOO/legacy_uw66/objects/Terminal.obj" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="138" parent_id="118">
+      <children />
+      <hierarchy name="TerminalW" locked="0" hidden="0" />
+      <point latitude="51.791670366" longitude="55.457048714" heading="0.000000" />
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/UWOO/legacy_uw66/Lights/TerminalW.obj" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="139" parent_id="118">
+      <children />
+      <hierarchy name="Terminallup" locked="0" hidden="0" />
+      <point latitude="51.791670366" longitude="55.457048714" heading="0.000000" />
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/UWOO/legacy_uw66/Lights/Terminallup.obj" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="140" parent_id="118">
+      <children />
+      <hierarchy name="Terminalldw" locked="0" hidden="0" />
+      <point latitude="51.791670366" longitude="55.457048714" heading="0.000000" />
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/UWOO/legacy_uw66/Lights/Terminalldw.obj" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="141" parent_id="118">
+      <children />
+      <hierarchy name="Lightbup" locked="0" hidden="0" />
+      <point latitude="51.791670366" longitude="55.457048714" heading="0.000000" />
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/UWOO/legacy_uw66/Lights/Lightbup.obj" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="142" parent_id="118">
+      <children />
+      <hierarchy name="Lightbdw" locked="0" hidden="0" />
+      <point latitude="51.791670366" longitude="55.457048714" heading="0.000000" />
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/UWOO/legacy_uw66/Lights/Lightbdw.obj" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="143" parent_id="118">
+      <children />
+      <hierarchy name="Orenburg" locked="0" hidden="0" />
+      <point latitude="51.791670366" longitude="55.457048714" heading="0.000000" />
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/UWOO/legacy_uw66/objects/Orenburg.obj" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="144" parent_id="118">
+      <children />
+      <hierarchy name="Terminal_windows" locked="0" hidden="0" />
+      <point latitude="51.791670366" longitude="55.457048714" heading="0.000000" />
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/UWOO/legacy_uw66/objects/Terminal_windows.obj" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="145" parent_id="118">
+      <children />
+      <hierarchy name="semicircle_term" locked="0" hidden="0" />
+      <point latitude="51.791670366" longitude="55.457048714" heading="0.000000" />
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/UWOO/legacy_uw66/objects/semicircle_term.obj" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="146" parent_id="118">
+      <children />
+      <hierarchy name="tolkan_doors_plastic" locked="0" hidden="0" />
+      <point latitude="51.791670366" longitude="55.457048714" heading="0.000000" />
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/UWOO/legacy_uw66/objects/tolkan_doors_plastic.obj" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="147" parent_id="118">
+      <children />
+      <hierarchy name="tolkan_doors" locked="0" hidden="0" />
+      <point latitude="51.791670366" longitude="55.457048714" heading="0.000000" />
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/UWOO/legacy_uw66/objects/tolkan_doors.obj" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="148" parent_id="118">
+      <children />
+      <hierarchy name="tolkan" locked="0" hidden="0" />
+      <point latitude="51.791670366" longitude="55.457048714" heading="0.000000" />
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/UWOO/legacy_uw66/objects/tolkan.obj" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="149" parent_id="118">
+      <children />
+      <hierarchy name="Door" locked="0" hidden="0" />
+      <point latitude="51.791670366" longitude="55.457048714" heading="0.000000" />
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/UWOO/legacy_uw66/objects/Door.obj" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="150" parent_id="118">
+      <children />
+      <hierarchy name="glass" locked="0" hidden="0" />
+      <point latitude="51.791670366" longitude="55.457048714" heading="0.000000" />
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/UWOO/legacy_uw66/objects/glass.obj" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="151" parent_id="118">
+      <children />
+      <hierarchy name="Extension" locked="0" hidden="0" />
+      <point latitude="51.791670366" longitude="55.457048714" heading="0.000000" />
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/UWOO/legacy_uw66/objects/Extension.obj" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="152" parent_id="118">
+      <children />
+      <hierarchy name="Business" locked="0" hidden="0" />
+      <point latitude="51.791670366" longitude="55.457048714" heading="0.000000" />
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/UWOO/legacy_uw66/objects/Business.obj" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="153" parent_id="118">
+      <children />
+      <hierarchy name="Base" locked="0" hidden="0" />
+      <point latitude="51.791670366" longitude="55.457048714" heading="0.000000" />
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/UWOO/legacy_uw66/objects/Base.obj" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="154" parent_id="118">
+      <children />
+      <hierarchy name="Ramp_Windows" locked="0" hidden="0" />
+      <point latitude="51.791670366" longitude="55.457048714" heading="0.000000" />
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/UWOO/legacy_uw66/objects/Ramp_Windows.obj" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="155" parent_id="118">
+      <children />
+      <hierarchy name="Business_Doors_Windows" locked="0" hidden="0" />
+      <point latitude="51.791670366" longitude="55.457048714" heading="0.000000" />
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/UWOO/legacy_uw66/objects/Business_Doors_Windows.obj" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="156" parent_id="118">
+      <children />
+      <hierarchy name="Business_Doors" locked="0" hidden="0" />
+      <point latitude="51.791670366" longitude="55.457048714" heading="0.000000" />
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/UWOO/legacy_uw66/objects/Business_Doors.obj" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="157" parent_id="118">
+      <children />
+      <hierarchy name="Ramp_metal" locked="0" hidden="0" />
+      <point latitude="51.791670366" longitude="55.457048714" heading="0.000000" />
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/UWOO/legacy_uw66/objects/Ramp_metal.obj" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="158" parent_id="118">
+      <children />
+      <hierarchy name="Ramp1_3" locked="0" hidden="0" />
+      <point latitude="51.791670366" longitude="55.457048714" heading="0.000000" />
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/UWOO/legacy_uw66/objects/Ramp1_3.obj" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="159" parent_id="118">
+      <children />
+      <hierarchy name="Ramp_Doors_glass" locked="0" hidden="0" />
+      <point latitude="51.791670366" longitude="55.457048714" heading="0.000000" />
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/UWOO/legacy_uw66/objects/Ramp_Doors_glass.obj" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="160" parent_id="118">
+      <children />
+      <hierarchy name="Ramp_Doors" locked="0" hidden="0" />
+      <point latitude="51.791670366" longitude="55.457048714" heading="0.000000" />
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/UWOO/legacy_uw66/objects/Ramp_Doors.obj" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="161" parent_id="118">
+      <children />
+      <hierarchy name="Terminal_windows1" locked="0" hidden="0" />
+      <point latitude="51.791670366" longitude="55.457048714" heading="0.000000" />
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/UWOO/legacy_uw66/objects/Terminal_windows1.obj" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="162" parent_id="118">
+      <children />
+      <hierarchy name="Monument" locked="0" hidden="0" />
+      <point latitude="51.791670366" longitude="55.457048714" heading="0.000000" />
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/UWOO/legacy_uw66/objects/Monument.obj" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="163" parent_id="119">
+      <children />
+      <hierarchy name="Hangar_Near_Terminal_Windows" locked="0" hidden="0" />
+      <point latitude="51.791565460" longitude="55.459338521" heading="179.997253" />
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/UWOO/legacy_uw66/objects/Hangar_Near_Terminal_Windows.obj" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="164" parent_id="119">
+      <children />
+      <hierarchy name="Hangar_Near_Terminal" locked="0" hidden="0" />
+      <point latitude="51.791565460" longitude="55.459338521" heading="179.997253" />
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/UWOO/legacy_uw66/objects/Hangar_Near_Terminal.obj" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="165" parent_id="119">
+      <children />
+      <hierarchy name="Hangar_Near_Terminal_Roof" locked="0" hidden="0" />
+      <point latitude="51.791565460" longitude="55.459338521" heading="179.997253" />
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/UWOO/legacy_uw66/objects/Hangar_Near_Terminal_Roof.obj" show_level="1 Default" />
+    </object>
+    <object class="WED_Group" id="166" parent_id="4">
+      <children>
+        <child id="167" />
+        <child id="170" />
+        <child id="173" />
+      </children>
+      <hierarchy name="Replaced base placements" locked="0" hidden="0" />
+    </object>
+    <object class="WED_ExclusionZone" id="167" parent_id="166">
+      <children>
+        <child id="168" />
+        <child id="169" />
+      </children>
+      <hierarchy name="West tower and offices" locked="0" hidden="0" />
+      <excluzions>
+        <exclusion value="Objects" />
+      </excluzions>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="168" parent_id="167">
+      <children />
+      <hierarchy name="Start" locked="0" hidden="0" />
+      <point longitude="55.454802184" latitude="51.791636296" />
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="169" parent_id="167">
+      <children />
+      <hierarchy name="End" locked="0" hidden="0" />
+      <point longitude="55.454819582" latitude="51.791625510" />
+    </object>
+    <object class="WED_ExclusionZone" id="170" parent_id="166">
+      <children>
+        <child id="171" />
+        <child id="172" />
+      </children>
+      <hierarchy name="Old terminal connection" locked="0" hidden="0" />
+      <excluzions>
+        <exclusion value="Objects" />
+      </excluzions>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="171" parent_id="170">
+      <children />
+      <hierarchy name="Start" locked="0" hidden="0" />
+      <point longitude="55.457040015" latitude="51.791720698" />
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="172" parent_id="170">
+      <children />
+      <hierarchy name="End" locked="0" hidden="0" />
+      <point longitude="55.457057413" latitude="51.791709912" />
+    </object>
+    <object class="WED_ExclusionZone" id="173" parent_id="166">
+      <children>
+        <child id="174" />
+        <child id="175" />
+      </children>
+      <hierarchy name="East wing connection" locked="0" hidden="0" />
+      <excluzions>
+        <exclusion value="Objects" />
+      </excluzions>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="174" parent_id="173">
+      <children />
+      <hierarchy name="Start" locked="0" hidden="0" />
+      <point longitude="55.459329822" latitude="51.791615792" />
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="175" parent_id="173">
+      <children />
+      <hierarchy name="End" locked="0" hidden="0" />
+      <point longitude="55.459347220" latitude="51.791605006" />
+    </object>
+  </objects>
+  <prefs>
+    <pref name="doc/export_target" value="4" />
+    <pref name="doc/xml_compatibility" value="107" />
+    <pref name="map/east" value="55.4597" />
+    <pref name="map/west" value="55.4533" />
+    <pref name="map/north" value="51.7925" />
+    <pref name="map/south" value="51.7903" />
+    <pref name="map/preview_vis" value="1" />
+  </prefs>
+</doc>

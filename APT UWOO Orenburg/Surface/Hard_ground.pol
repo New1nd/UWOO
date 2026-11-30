@@ -1,0 +1,8 @@
+I
+850	
+DRAPED_POLYGON
+
+TEXTURE	Hard_ground.png
+SCALE 512 512
+SURFACE Asphalt
+LAYER_GROUP airports -1

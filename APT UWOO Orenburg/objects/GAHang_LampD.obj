@@ -1,0 +1,24 @@
+I
+800
+OBJ
+
+TEXTURE	GAHang_LampD.png
+TEXTURE_LIT	GAHang_LampD_LIT.png
+POINT_COUNTS	4 0 0 6
+
+VT	  -5.3633    8.2442   -8.7767	 0.000 -0.785  0.620	 0.9372  0.0961
+VT	  -6.3719    8.8694   -7.9852	 0.000 -0.785  0.620	 0.0795  0.9538
+VT	  -6.3719    8.2442   -8.7767	 0.000 -0.785  0.620	 0.0795  0.0961
+VT	  -5.3633    8.8694   -7.9852	 0.000 -0.785  0.620	 0.9372  0.9538
+
+IDX	2
+IDX	1
+IDX	0
+IDX	3
+IDX	0
+IDX	1
+
+LIGHT_PARAM full_custom_halo_night 0.4650 4.8614 6.3304 255 255 180 0.07 20 0 90 0 0.7
+TRIS	0 6
+
+# Built with SketchUp 18.0.16975. Exported with SketchUp2XPlane 1.70.

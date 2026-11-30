@@ -1,0 +1,11 @@
+A
+850
+DRAPED_POLYGON
+
+TEXTURE Black_Asphalt_PE.png
+TEXTURE_NORMAL 1.0 Asphalt_BlackZones_NML.png
+SPECULAR 0.5
+BUMP_LEVEL 0.5
+SCALE 3 3
+LAYER_GROUP markings +7
+SURFACE Asphalt

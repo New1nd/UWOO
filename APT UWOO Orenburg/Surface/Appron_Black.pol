@@ -1,0 +1,12 @@
+A
+850
+DRAPED_POLYGON
+
+TEXTURE Asphalt_BlackZones.png
+TEXTURE_NORMAL 1.0 Asphalt_BlackZones_NML.png
+SPECULAR 0.5
+BUMP_LEVEL 0.5
+SCALE 6 6
+LAYER_GROUP runways +2
+SURFACE Asphalt
+
