@@ -3,7 +3,7 @@ I
 OBJ
 
 TEXTURE		CP_Plastic.png
-TEXTURE_NORMAL CP_Platic_NML.png
+TEXTURE_NORMAL CP_Plastic_NML.png
 GLOBAL_specular 1.0
 POINT_COUNTS	352 0 0 528
 

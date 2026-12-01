@@ -2,8 +2,8 @@ I
 800
 OBJ
 
-TEXTURE	Warehouse_Hangar.png
-TEXTURE_NORMAL Warehouse_Hangar_NML.png
+TEXTURE	FarHangar.png
+TEXTURE_NORMAL bh_NML.png
 POINT_COUNTS	2352 0 0 4146
 
 VT	  10.0282    1.0184   10.9136	 0.000  0.000  1.000	 0.9024  0.5513

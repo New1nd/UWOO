@@ -3,7 +3,7 @@ I
 OBJ
 
 TEXTURE	CP_Win.png
-TEXTURE_LIT CP_Win_LIT.png
+TEXTURE_LIT CP_Win_LIT.png.png
 GLOBAL_specular 1.0
 POINT_COUNTS	88 0 0 132
 
