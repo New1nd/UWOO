@@ -15,7 +15,7 @@ def export_group(group, destination):
     records, indices, blocks = [], [], []
     keys = {}
     graph = bpy.context.evaluated_depsgraph_get()
-    for obj in sorted((o for o in group.objects if o.type == "MESH"), key=lambda o: (o["blend"], o.name)):
+    for obj in sorted((o for o in group.objects if o.type == "MESH"), key=lambda o: (bool(o.get("draped")), o["blend"], o.name)):
         evaluated = obj.evaluated_get(graph)
         mesh = evaluated.to_mesh()
         mesh.calc_loop_triangles()
@@ -40,14 +40,17 @@ def export_group(group, destination):
                     keys[value] = len(records)
                     records.append(value)
                 indices.append(keys[value])
-        blend = int(obj["blend"])
-        if blocks and blocks[-1][0] == blend:
+        state = (bool(obj.get("draped")), int(obj["blend"]))
+        if blocks and blocks[-1][0] == state:
             previous_start = blocks[-1][1]
-            blocks[-1] = (blend, previous_start, len(indices)-previous_start)
+            blocks[-1] = (state, previous_start, len(indices)-previous_start)
         else:
-            blocks.append((blend, start, len(indices)-start))
+            blocks.append((state, start, len(indices)-start))
         evaluated.to_mesh_clear()
     lines = ["I", "800", "OBJ", "", "TEXTURE "+group["texture"]]
+    if group.get("draped_texture"):
+        lines.append("TEXTURE_DRAPED "+group["draped_texture"])
+        lines.append("ATTR_layer_group_draped taxiways 2")
     if group.get("lit"):
         lines.append("TEXTURE_LIT "+group["lit"])
     lines.append(f"POINT_COUNTS {len(records)} 0 0 {len(indices)}")
@@ -60,7 +63,11 @@ def export_group(group, destination):
             lines.extend(f"IDX {n}" for n in chunk)
     lines.extend(group["attrs"].splitlines())
     prior = 0
-    for blend, start, count in blocks:
+    is_draped = False
+    for (draped, blend), start, count in blocks:
+        if draped != is_draped:
+            lines.append("ATTR_draped" if draped else "ATTR_no_draped")
+            is_draped = draped
         if blend != prior:
             lines.append("ATTR_blend" if blend else "ATTR_no_blend")
         lines.append(f"TRIS {start} {count}")
