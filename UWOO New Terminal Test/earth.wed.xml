@@ -32,6 +32,7 @@
         <child id="5169" />
         <child id="5396" />
         <child id="7955" />
+        <child id="7988" />
       </children>
       <hierarchy name="world" locked="0" hidden="0" />
     </object>
@@ -2559,7 +2560,7 @@
         <child id="234" />
       </children>
       <hierarchy name="Central pedestrian route" locked="0" hidden="0" />
-      <polygon_placement heading="0.0" resource="landside/paver.pol" />
+      <polygon_placement heading="45.00" resource="landside/promenade.pol" />
     </object>
     <object class="WED_Ring" id="234" parent_id="233">
       <children>
@@ -28166,13 +28167,13 @@
     <object class="WED_ObjPlacement" id="4503" parent_id="180">
       <children />
       <hierarchy name="Walkway bollard" locked="0" hidden="0" />
-      <point latitude="51.790453064" longitude="55.455777801" heading="0.000000" />
+      <point latitude="51.790453064" longitude="55.455783856" heading="0.000000" />
       <obj_placement custom_msl="0" msl="0.0" resource="landside/bollard.obj" show_level="1 Default" />
     </object>
     <object class="WED_ObjPlacement" id="4504" parent_id="180">
       <children />
       <hierarchy name="Walkway bollard" locked="0" hidden="0" />
-      <point latitude="51.790453064" longitude="55.455867693" heading="0.000000" />
+      <point latitude="51.790453064" longitude="55.455861638" heading="0.000000" />
       <obj_placement custom_msl="0" msl="0.0" resource="landside/bollard.obj" show_level="1 Default" />
     </object>
     <object class="WED_ObjPlacement" id="4505" parent_id="180">
@@ -49475,6 +49476,187 @@
       <hierarchy name="New terminal domestic business lounge" locked="0" hidden="0" />
       <point longitude="55.455823000" latitude="51.791396852" heading="0.000000" />
       <obj_placement resource="uwoo_v6/domestic_lounge.obj" custom_msl="0" msl="0.0" show_level="1 Default" />
+    </object>
+    <object class="WED_Group" id="7988" parent_id="4">
+      <children>
+        <child id="7989" />
+        <child id="7995" />
+        <child id="8001" />
+        <child id="8002" />
+        <child id="8008" />
+        <child id="8014" />
+        <child id="8015" />
+        <child id="8016" />
+      </children>
+      <hierarchy name="Passenger approach signs and accessible parking islands" locked="0" hidden="0" />
+    </object>
+    <object class="WED_PolygonPlacement" id="7989" parent_id="7988">
+      <children>
+        <child id="7990" />
+      </children>
+      <hierarchy name="P1 accessible left verge kerb" locked="0" hidden="0" />
+      <polygon_placement heading="0.0" resource="landside/curb.pol" />
+    </object>
+    <object class="WED_Ring" id="7990" parent_id="7989">
+      <children>
+        <child id="7991" />
+        <child id="7992" />
+        <child id="7993" />
+        <child id="7994" />
+      </children>
+      <hierarchy name="Boundary" locked="0" hidden="0" />
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="7991" parent_id="7990">
+      <children />
+      <hierarchy name="Node 1" locked="0" hidden="0" />
+      <point longitude="55.455769779" latitude="51.790399357" />
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="7992" parent_id="7990">
+      <children />
+      <hierarchy name="Node 2" locked="0" hidden="0" />
+      <point longitude="55.455769779" latitude="51.790466317" />
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="7993" parent_id="7990">
+      <children />
+      <hierarchy name="Node 3" locked="0" hidden="0" />
+      <point longitude="55.455752365" latitude="51.790466317" />
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="7994" parent_id="7990">
+      <children />
+      <hierarchy name="Node 4" locked="0" hidden="0" />
+      <point longitude="55.455752365" latitude="51.790399357" />
+    </object>
+    <object class="WED_PolygonPlacement" id="7995" parent_id="7988">
+      <children>
+        <child id="7996" />
+      </children>
+      <hierarchy name="P1 accessible left verge grass" locked="0" hidden="0" />
+      <polygon_placement heading="0.0" resource="landside/planting.pol" />
+    </object>
+    <object class="WED_Ring" id="7996" parent_id="7995">
+      <children>
+        <child id="7997" />
+        <child id="7998" />
+        <child id="7999" />
+        <child id="8000" />
+      </children>
+      <hierarchy name="Boundary" locked="0" hidden="0" />
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="7997" parent_id="7996">
+      <children />
+      <hierarchy name="Node 1" locked="0" hidden="0" />
+      <point longitude="55.455767748" latitude="51.790400615" />
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="7998" parent_id="7996">
+      <children />
+      <hierarchy name="Node 2" locked="0" hidden="0" />
+      <point longitude="55.455767748" latitude="51.790465059" />
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="7999" parent_id="7996">
+      <children />
+      <hierarchy name="Node 3" locked="0" hidden="0" />
+      <point longitude="55.455754397" latitude="51.790465059" />
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="8000" parent_id="7996">
+      <children />
+      <hierarchy name="Node 4" locked="0" hidden="0" />
+      <point longitude="55.455754397" latitude="51.790400615" />
+    </object>
+    <object class="WED_ObjPlacement" id="8001" parent_id="7988">
+      <children />
+      <hierarchy name="P1 accessible parking left" locked="0" hidden="0" />
+      <point longitude="55.455761072" latitude="51.790460026" heading="0.00" />
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/UWOO/passenger_exterior/accessible_left.obj" show_level="1 Default" />
+    </object>
+    <object class="WED_PolygonPlacement" id="8002" parent_id="7988">
+      <children>
+        <child id="8003" />
+      </children>
+      <hierarchy name="P1 accessible right verge kerb" locked="0" hidden="0" />
+      <polygon_placement heading="0.0" resource="landside/curb.pol" />
+    </object>
+    <object class="WED_Ring" id="8003" parent_id="8002">
+      <children>
+        <child id="8004" />
+        <child id="8005" />
+        <child id="8006" />
+        <child id="8007" />
+      </children>
+      <hierarchy name="Boundary" locked="0" hidden="0" />
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="8004" parent_id="8003">
+      <children />
+      <hierarchy name="Node 1" locked="0" hidden="0" />
+      <point longitude="55.455893129" latitude="51.790399357" />
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="8005" parent_id="8003">
+      <children />
+      <hierarchy name="Node 2" locked="0" hidden="0" />
+      <point longitude="55.455893129" latitude="51.790466317" />
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="8006" parent_id="8003">
+      <children />
+      <hierarchy name="Node 3" locked="0" hidden="0" />
+      <point longitude="55.455875715" latitude="51.790466317" />
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="8007" parent_id="8003">
+      <children />
+      <hierarchy name="Node 4" locked="0" hidden="0" />
+      <point longitude="55.455875715" latitude="51.790399357" />
+    </object>
+    <object class="WED_PolygonPlacement" id="8008" parent_id="7988">
+      <children>
+        <child id="8009" />
+      </children>
+      <hierarchy name="P1 accessible right verge grass" locked="0" hidden="0" />
+      <polygon_placement heading="0.0" resource="landside/planting.pol" />
+    </object>
+    <object class="WED_Ring" id="8009" parent_id="8008">
+      <children>
+        <child id="8010" />
+        <child id="8011" />
+        <child id="8012" />
+        <child id="8013" />
+      </children>
+      <hierarchy name="Boundary" locked="0" hidden="0" />
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="8010" parent_id="8009">
+      <children />
+      <hierarchy name="Node 1" locked="0" hidden="0" />
+      <point longitude="55.455891097" latitude="51.790400615" />
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="8011" parent_id="8009">
+      <children />
+      <hierarchy name="Node 2" locked="0" hidden="0" />
+      <point longitude="55.455891097" latitude="51.790465059" />
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="8012" parent_id="8009">
+      <children />
+      <hierarchy name="Node 3" locked="0" hidden="0" />
+      <point longitude="55.455877746" latitude="51.790465059" />
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="8013" parent_id="8009">
+      <children />
+      <hierarchy name="Node 4" locked="0" hidden="0" />
+      <point longitude="55.455877746" latitude="51.790400615" />
+    </object>
+    <object class="WED_ObjPlacement" id="8014" parent_id="7988">
+      <children />
+      <hierarchy name="P1 accessible parking right" locked="0" hidden="0" />
+      <point longitude="55.455884422" latitude="51.790460026" heading="0.00" />
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/UWOO/passenger_exterior/accessible_right.obj" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="8015" parent_id="7988">
+      <children />
+      <hierarchy name="P1 pedestrian crossing at east accessible verge" locked="0" hidden="0" />
+      <point longitude="55.455885873" latitude="51.790404300" heading="75.00" />
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/UWOO/passenger_exterior/forecourt_crossing.obj" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="8016" parent_id="7988">
+      <children />
+      <hierarchy name="Central P1 walkway bollard" locked="0" hidden="0" />
+      <point longitude="55.455822747" latitude="51.790453105" heading="0.00" />
+      <obj_placement custom_msl="0" msl="0.0" resource="landside/bollard.obj" show_level="1 Default" />
     </object>
   </objects>
   <prefs>

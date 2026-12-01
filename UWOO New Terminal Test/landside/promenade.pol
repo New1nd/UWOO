@@ -1,0 +1,10 @@
+I
+850
+DRAPED_POLYGON
+
+TEXTURE promenade.png
+TEXTURE_NORMAL 1.0 promenade_NML.png
+SPECULAR 0.35
+SCALE 4 4
+LAYER_GROUP taxiways 5
+SURFACE concrete
