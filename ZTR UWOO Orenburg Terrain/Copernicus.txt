@@ -3,3 +3,8 @@ Source: Sentinel-2B MSI Level-2A, 29 August 2026 07:25:14 UTC, S2B_40UCC_2026082
 Catalogue: https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_40UCC_20260829_0_L2A
 Licence: https://cds.climate.copernicus.eu/licences/ec-sentinel
 The exterior landscape layer uses the 10 m true-colour composite, reprojected to geographic coordinates. Clouds and no-data are masked using the companion SCL raster. Outer edges blend into the underlying scenery. The central aperture preserves the original, higher-resolution airport imagery. A smooth alpha transition blends it into the new landscape.
+The Sentinel background draws below the 25 original RSD tiles. Its low-frequency colour near their feathered perimeter has been matched to the original imagery. The original tile pixels, coordinates and alpha masks are preserved.
+
+Late autumn and winter use a snow-free Sentinel-2C true-colour composite, 2 November 2026, S2C_40UCC_20261102_0_L2A. November imagery: https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_40UCC_20261102_0_L2A
+Across the 20 km image, every nearest-neighbour sample of the reprojected scene-classification layer is vegetation, bare land or water. The 25 finer dormant-season tiles retain the original tile geometry, alpha and local luminance detail. Their broad colour comes from the November composite; its native resolution is 10 m. Spring and summer retain the original package imagery.
+The seasonal variants do not contain snow. Both sets of orthophoto overlays use WEATHER_TRANSPARENT so X-Plane can take its precipitation response from the underlying ground. Displayed snow depends on the simulator weather and the installed base scenery.

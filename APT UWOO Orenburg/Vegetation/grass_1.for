@@ -2,25 +2,19 @@ A
 800
 FOREST
 
-TEXTURE grass_1.png
-
-LOD 5000
-
-SCALE_X 2048
-SCALE_Y 1024
-
+TEXTURE grass_1.dds
+LOD 400
+SCALE_X 512
+SCALE_Y 256
 NO_SHADOW
 SKIP_SURFACE water
 SKIP_SURFACE concrete
 SKIP_SURFACE asphalt
-
-SPACING 3 3
-
-RANDOM 1.5 1.5
-
-#tree  s 	t 	w 	   y 	offset occurrence    	min max  quads 	type 	name
-#---------------------------------------------------------------------------------------------------
-TREE   0    256	2048  768   1024	100	             1.8	2.2	 4	    1	    Tree_1	
-
+SPACING 3.2 3.2
+RANDOM 1.2 1.2
 
 GROUP 1 100
+TREE 6 132 244 120 122 34 0.11 0.18 2 1 Grass_1
+TREE 262 132 244 120 122 31 0.14 0.23 2 1 Grass_2
+TREE 6 4 244 120 122 23 0.16 0.26 2 1 Grass_3
+TREE 262 4 244 120 122 12 0.19 0.30 2 1 Grass_4

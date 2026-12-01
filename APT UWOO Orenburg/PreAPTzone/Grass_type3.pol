@@ -3,6 +3,6 @@ I
 DRAPED_POLYGON
 
 TEXTURE Grass_type3.png
-SCALE 8 8
+SCALE 6 6
 LAYER_GROUP taxiways +3
 SURFACE Grass
