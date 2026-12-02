@@ -32513,6 +32513,17 @@
         <child id="5315" />
         <child id="5335" />
         <child id="7987" />
+        <child id="8021" />
+        <child id="8022" />
+        <child id="8023" />
+        <child id="8024" />
+        <child id="8025" />
+        <child id="8026" />
+        <child id="8027" />
+        <child id="8028" />
+        <child id="8029" />
+        <child id="8030" />
+        <child id="8031" />
       </children>
       <hierarchy name="Glazing, interiors and apron" locked="0" hidden="0" />
     </object>
@@ -49685,6 +49696,72 @@
       <hierarchy name="3B - fan unit and cable carrier" locked="0" hidden="0" />
       <point latitude="51.792055468" longitude="55.456442603" heading="358.0" />
       <obj_placement custom_msl="0" msl="0.0" resource="objects/UWOO/bridge_equipment/bridge_equipment.obj" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="8021" parent_id="5169">
+      <children />
+      <hierarchy name="Passenger boarding gates and waiting areas" locked="0" hidden="0" />
+      <point longitude="55.455823000" latitude="51.791396852" heading="0.000000" />
+      <obj_placement resource="uwoo_v6/gate_halls.obj" custom_msl="0" msl="0.0" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="8022" parent_id="5169">
+      <children />
+      <hierarchy name="Restaurants and business lounge entrances" locked="0" hidden="0" />
+      <point longitude="55.455823000" latitude="51.791396852" heading="0.000000" />
+      <obj_placement resource="uwoo_v6/passenger_services.obj" custom_msl="0" msl="0.0" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="8023" parent_id="5169">
+      <children />
+      <hierarchy name="Passengers in the public terminal" locked="0" hidden="0" />
+      <point longitude="55.455823000" latitude="51.791396852" heading="0.000000" />
+      <obj_placement resource="uwoo_v6/passengers.obj" custom_msl="0" msl="0.0" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="8024" parent_id="5169">
+      <children />
+      <hierarchy name="Terminal planters" locked="0" hidden="0" />
+      <point longitude="55.455823000" latitude="51.791396852" heading="0.000000" />
+      <obj_placement resource="uwoo_v6/terminal_plants.obj" custom_msl="0" msl="0.0" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="8025" parent_id="5169">
+      <children />
+      <hierarchy name="Passenger wayfinding between levels" locked="0" hidden="0" />
+      <point longitude="55.455823000" latitude="51.791396852" heading="0.000000" />
+      <obj_placement resource="uwoo_v6/transfer_signs.obj" custom_msl="0" msl="0.0" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="8026" parent_id="5169">
+      <children />
+      <hierarchy name="Public flight information display" locked="0" hidden="0" />
+      <point longitude="55.455823000" latitude="51.791396852" heading="0.000000" />
+      <obj_placement resource="uwoo_v6/public_fids.obj" custom_msl="0" msl="0.0" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="8027" parent_id="5169">
+      <children />
+      <hierarchy name="Orenburg Traditions souvenir pavilion" locked="0" hidden="0" />
+      <point longitude="55.455823000" latitude="51.791396852" heading="0.000000" />
+      <obj_placement resource="uwoo_v6/traditions_shop.obj" custom_msl="0" msl="0.0" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="8028" parent_id="5169">
+      <children />
+      <hierarchy name="Baked interior lighting in Samovar cafe" locked="0" hidden="0" />
+      <point longitude="55.455823000" latitude="51.791396852" heading="0.000000" />
+      <obj_placement resource="uwoo_v6/samovar_light.obj" custom_msl="0" msl="0.0" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="8029" parent_id="5169">
+      <children />
+      <hierarchy name="Waiting area lighting" locked="0" hidden="0" />
+      <point longitude="55.455823000" latitude="51.791396852" heading="0.000000" />
+      <obj_placement resource="uwoo_v6/waiting_light.obj" custom_msl="0" msl="0.0" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="8030" parent_id="5169">
+      <children />
+      <hierarchy name="Baggage reclaim lighting" locked="0" hidden="0" />
+      <point longitude="55.455823000" latitude="51.791396852" heading="0.000000" />
+      <obj_placement resource="uwoo_v6/reclaim_light.obj" custom_msl="0" msl="0.0" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="8031" parent_id="5169">
+      <children />
+      <hierarchy name="Public flight information board in check-in hall" locked="0" hidden="0" />
+      <point longitude="55.455823000" latitude="51.791396852" heading="0.000000" />
+      <obj_placement resource="uwoo_v6/atrium_fids.obj" custom_msl="0" msl="0.0" show_level="1 Default" />
     </object>
   </objects>
   <prefs>
