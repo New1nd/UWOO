@@ -1788,7 +1788,6 @@
         <child id="30616"/>
         <child id="30615"/>
         <child id="30614"/>
-        <child id="30613"/>
         <child id="29190"/>
         <child id="29087"/>
         <child id="28867"/>
@@ -141770,19 +141769,19 @@
     </object>
     <object class="WED_ObjPlacement" id="29335" parent_id="29221">
       <children/>
-      <hierarchy name="orenburg_apron_bus_compact.obj" locked="0" hidden="0"/>
+      <hierarchy name="orenburg_apron_bus_compact.obj" locked="0" hidden="1"/>
       <point latitude="51.791772422" longitude="55.459937001" heading="90.00"/>
       <obj_placement custom_msl="0" msl="0.0" resource="objects/orenburg_apron_bus_compact.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29336" parent_id="29221">
       <children/>
-      <hierarchy name="orenburg_apron_bus_compact.obj" locked="0" hidden="0"/>
+      <hierarchy name="orenburg_apron_bus_compact.obj" locked="0" hidden="1"/>
       <point latitude="51.791732328" longitude="55.459935278" heading="90.00"/>
       <obj_placement custom_msl="0" msl="0.0" resource="objects/orenburg_apron_bus_compact.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29337" parent_id="29221">
       <children/>
-      <hierarchy name="orenburg_apron_bus_compact.obj" locked="0" hidden="0"/>
+      <hierarchy name="orenburg_apron_bus_compact.obj" locked="0" hidden="1"/>
       <point latitude="51.791474468" longitude="55.459916777" heading="90.00"/>
       <obj_placement custom_msl="0" msl="0.0" resource="objects/orenburg_apron_bus_compact.obj" show_level="1 Default"/>
     </object>
@@ -141890,8 +141889,8 @@
     </object>
     <object class="WED_ObjPlacement" id="29360" parent_id="29221">
       <children/>
-      <hierarchy name="Luggage_Truck.obj" locked="0" hidden="0"/>
-      <point latitude="51.791667461" longitude="55.459464678" heading="91.24"/>
+      <hierarchy name="Terminal apron - enclosed baggage tractor" locked="0" hidden="0"/>
+      <point latitude="51.791796603" longitude="55.456669302" heading="90.00"/>
       <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/Ramp_Equipment/Luggage_Truck.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29363" parent_id="29221">
@@ -144512,7 +144511,7 @@
     </object>
     <object class="WED_ObjPlacement" id="29848" parent_id="29221">
       <children/>
-      <hierarchy name="orenburg_apron_bus_compact.obj" locked="0" hidden="0"/>
+      <hierarchy name="orenburg_apron_bus_compact.obj" locked="0" hidden="1"/>
       <point latitude="51.791504368" longitude="55.459914804" heading="87.45"/>
       <obj_placement custom_msl="0" msl="0.0" resource="objects/orenburg_apron_bus_compact.obj" show_level="1 Default"/>
     </object>
@@ -146361,15 +146360,15 @@
     </object>
     <object class="WED_ObjPlacement" id="30606" parent_id="29221">
       <children/>
-      <hierarchy name="acf_stairs_big.obj" locked="0" hidden="0"/>
-      <point latitude="51.792261499" longitude="55.463377809" heading="-78.17"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="BS2001_Objects/acf_stairs_big.obj" show_level="1 Default"/>
+      <hierarchy name="Old terminal apron - mobile passenger stairs (yellow)" locked="0" hidden="0"/>
+      <point latitude="51.791889024" longitude="55.456921935" heading="270.00"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="ruscenery/tech/trap-3.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="30607" parent_id="29221">
       <children/>
-      <hierarchy name="acf_stairs_big.obj" locked="0" hidden="0"/>
-      <point latitude="51.791863820" longitude="55.463377741" heading="263.45"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="BS2001_Objects/acf_stairs_big.obj" show_level="1 Default"/>
+      <hierarchy name="East equipment apron - mobile passenger stairs (white)" locked="0" hidden="0"/>
+      <point latitude="51.791863820" longitude="55.463305159" heading="263.45"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/Ramp_Equipment/PAX_stairs_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="30608" parent_id="29221">
       <children/>
@@ -146397,15 +146396,9 @@
     </object>
     <object class="WED_ObjPlacement" id="30612" parent_id="5">
       <children/>
-      <hierarchy name="TRB_LIB_BarlessTug_01.obj" locked="0" hidden="0"/>
-      <point latitude="51.792309890" longitude="55.463165284" heading="-48.15"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="GSE_PBR/TRB_LIB_BarlessTug_01.obj" show_level="1 Default"/>
-    </object>
-    <object class="WED_ObjPlacement" id="30613" parent_id="5">
-      <children/>
-      <hierarchy name="TRB_LIB_BarlessTug_01_AO.obj" locked="0" hidden="0"/>
-      <point latitude="51.792309890" longitude="55.463165284" heading="-48.15"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="GSE_PBR/TRB_LIB_BarlessTug_01_AO.obj" show_level="1 Default"/>
+      <hierarchy name="Old terminal apron - conventional aircraft tractor" locked="0" hidden="0"/>
+      <point latitude="51.791796603" longitude="55.457206409" heading="90.00"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="CDB-Library/Airport/GSE/tug/GSE_pushbacktug1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="30614" parent_id="5">
       <children/>
@@ -146439,13 +146432,13 @@
     </object>
     <object class="WED_ObjPlacement" id="30619" parent_id="4">
       <children/>
-      <hierarchy name="liaz5256.obj" locked="0" hidden="0"/>
+      <hierarchy name="liaz5256.obj" locked="0" hidden="1"/>
       <point latitude="51.791949632" longitude="55.457049879" heading="90.46"/>
       <obj_placement custom_msl="0" msl="0.0" resource="ruscenery/tech/liaz5256.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="30620" parent_id="4">
       <children/>
-      <hierarchy name="maz103.obj" locked="0" hidden="0"/>
+      <hierarchy name="maz103.obj" locked="0" hidden="1"/>
       <point latitude="51.791980842" longitude="55.458750166" heading="-89.97"/>
       <obj_placement custom_msl="0" msl="0.0" resource="ruscenery/tech/maz103.obj" show_level="1 Default"/>
     </object>
@@ -146517,9 +146510,9 @@
     </object>
     <object class="WED_ObjPlacement" id="30638" parent_id="4">
       <children/>
-      <hierarchy name="Cobus_2700_Generic.obj" locked="0" hidden="0"/>
-      <point latitude="51.792284652" longitude="55.457910880" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="MisterX_Library/Airport/Vehicles/Busses/Active/Cobus_2700_Generic.obj" show_level="1 Default"/>
+      <hierarchy name="Apron shuttle - east gallery" locked="0" hidden="0"/>
+      <point latitude="51.791985552" longitude="55.456757822" heading="270.00"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="CDB-Library/Cars/bus/E/bus_cobus3000_2.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="30639" parent_id="4">
       <children/>
@@ -146535,15 +146528,15 @@
     </object>
     <object class="WED_ObjPlacement" id="30641" parent_id="4">
       <children/>
-      <hierarchy name="bus-2.obj" locked="0" hidden="0"/>
+      <hierarchy name="bus-2.obj" locked="0" hidden="1"/>
       <point latitude="51.793168990" longitude="55.453862729" heading="-179.38"/>
       <obj_placement custom_msl="0" msl="0.0" resource="ruscenery/tech/bus-2.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="30642" parent_id="4">
       <children/>
-      <hierarchy name="orenburg_apron_bus.obj" locked="0" hidden="0"/>
+      <hierarchy name="Apron shuttle - old terminal frontage" locked="0" hidden="0"/>
       <point latitude="51.791841318" longitude="55.457673115" heading="90.00"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="objects/orenburg_apron_bus.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="CDB-Library/Cars/bus/E/bus_cobus3000_2.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="30643" parent_id="4">
       <children/>
