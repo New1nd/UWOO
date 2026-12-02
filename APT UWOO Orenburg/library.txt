@@ -1,0 +1,23 @@
+A
+1200
+LIBRARY
+
+EXPORT_SEASON spr,sum UWOO/airfield/vegetation/Grass.pol Vegetation/Grass.pol
+EXPORT_SEASON fal,win UWOO/airfield/vegetation/Grass.pol Vegetation/dormant/Grass.pol
+EXPORT_SEASON spr,sum UWOO/airfield/vegetation/Grass60.pol Vegetation/Grass60.pol
+EXPORT_SEASON fal,win UWOO/airfield/vegetation/Grass60.pol Vegetation/dormant/Grass60.pol
+EXPORT_SEASON spr,sum UWOO/airfield/vegetation/grass_1.for Vegetation/grass_1.for
+EXPORT_SEASON fal,win UWOO/airfield/vegetation/grass_1.for Vegetation/dormant/grass_1.for
+
+EXPORT_SEASON spr UWOO/airfield/vegetation/Tree_1.obj Vegetation/seasonal-trees/spr/Tree_1.obj
+EXPORT_SEASON spr UWOO/airfield/vegetation/Small_Tree.obj Vegetation/seasonal-trees/spr/Small_Tree.obj
+EXPORT_SEASON spr UWOO/airfield/vegetation/Small_Tree.str Vegetation/seasonal-trees/spr/Small_Tree.str
+EXPORT_SEASON sum UWOO/airfield/vegetation/Tree_1.obj Vegetation/seasonal-trees/sum/Tree_1.obj
+EXPORT_SEASON sum UWOO/airfield/vegetation/Small_Tree.obj Vegetation/seasonal-trees/sum/Small_Tree.obj
+EXPORT_SEASON sum UWOO/airfield/vegetation/Small_Tree.str Vegetation/seasonal-trees/sum/Small_Tree.str
+EXPORT_SEASON fal UWOO/airfield/vegetation/Tree_1.obj Vegetation/seasonal-trees/fal/Tree_1.obj
+EXPORT_SEASON fal UWOO/airfield/vegetation/Small_Tree.obj Vegetation/seasonal-trees/fal/Small_Tree.obj
+EXPORT_SEASON fal UWOO/airfield/vegetation/Small_Tree.str Vegetation/seasonal-trees/fal/Small_Tree.str
+EXPORT_SEASON win UWOO/airfield/vegetation/Tree_1.obj Vegetation/seasonal-trees/win/Tree_1.obj
+EXPORT_SEASON win UWOO/airfield/vegetation/Small_Tree.obj Vegetation/seasonal-trees/win/Small_Tree.obj
+EXPORT_SEASON win UWOO/airfield/vegetation/Small_Tree.str Vegetation/seasonal-trees/win/Small_Tree.str

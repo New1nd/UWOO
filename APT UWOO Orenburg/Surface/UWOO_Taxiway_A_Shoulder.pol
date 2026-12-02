@@ -1,0 +1,10 @@
+I
+850
+DRAPED_POLYGON
+
+TEXTURE UWOO_Taxiway_Asphalt_Shoulder.png
+TEXTURE_NORMAL 0.6 UWOO_Asphalt_NML.png
+SPECULAR 0.25
+SCALE 12 12
+LAYER_GROUP taxiways +3
+SURFACE asphalt
