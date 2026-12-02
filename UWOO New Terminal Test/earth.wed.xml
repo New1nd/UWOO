@@ -33418,6 +33418,10 @@
         <child id="5389" />
         <child id="5391" />
         <child id="5395" />
+        <child id="8017" />
+        <child id="8018" />
+        <child id="8019" />
+        <child id="8020" />
       </children>
       <hierarchy name="openSAM passenger boarding bridges" locked="0" hidden="0" />
     </object>
@@ -49657,6 +49661,30 @@
       <hierarchy name="Central P1 walkway bollard" locked="0" hidden="0" />
       <point longitude="55.455822747" latitude="51.790453105" heading="0.00" />
       <obj_placement custom_msl="0" msl="0.0" resource="landside/bollard.obj" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="8017" parent_id="5385">
+      <children />
+      <hierarchy name="2A - fan unit and cable carrier" locked="0" hidden="0" />
+      <point latitude="51.792012505" longitude="55.454938889" heading="305.0" />
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/UWOO/bridge_equipment/bridge_equipment.obj" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="8018" parent_id="5385">
+      <children />
+      <hierarchy name="2B - fan unit and cable carrier" locked="0" hidden="0" />
+      <point latitude="51.792055648" longitude="55.455271517" heading="358.0" />
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/UWOO/bridge_equipment/bridge_equipment.obj" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="8019" parent_id="5385">
+      <children />
+      <hierarchy name="3A - fan unit and cable carrier" locked="0" hidden="0" />
+      <point latitude="51.792012508" longitude="55.456218676" heading="305.0" />
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/UWOO/bridge_equipment/bridge_equipment.obj" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="8020" parent_id="5385">
+      <children />
+      <hierarchy name="3B - fan unit and cable carrier" locked="0" hidden="0" />
+      <point latitude="51.792055468" longitude="55.456442603" heading="358.0" />
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/UWOO/bridge_equipment/bridge_equipment.obj" show_level="1 Default" />
     </object>
   </objects>
   <prefs>

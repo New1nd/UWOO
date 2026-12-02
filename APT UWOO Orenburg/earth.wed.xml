@@ -141769,21 +141769,21 @@
     </object>
     <object class="WED_ObjPlacement" id="29335" parent_id="29221">
       <children/>
-      <hierarchy name="Bus.obj" locked="0" hidden="0"/>
+      <hierarchy name="orenburg_apron_bus_compact.obj" locked="0" hidden="0"/>
       <point latitude="51.791772422" longitude="55.459937001" heading="90.00"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="objects/Bus.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/orenburg_apron_bus_compact.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29336" parent_id="29221">
       <children/>
-      <hierarchy name="Bus.obj" locked="0" hidden="0"/>
+      <hierarchy name="orenburg_apron_bus_compact.obj" locked="0" hidden="0"/>
       <point latitude="51.791732328" longitude="55.459935278" heading="90.00"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="objects/Bus.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/orenburg_apron_bus_compact.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29337" parent_id="29221">
       <children/>
-      <hierarchy name="Bus.obj" locked="0" hidden="0"/>
+      <hierarchy name="orenburg_apron_bus_compact.obj" locked="0" hidden="0"/>
       <point latitude="51.791474468" longitude="55.459916777" heading="90.00"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="objects/Bus.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/orenburg_apron_bus_compact.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29339" parent_id="29221">
       <children/>
@@ -144511,9 +144511,9 @@
     </object>
     <object class="WED_ObjPlacement" id="29848" parent_id="29221">
       <children/>
-      <hierarchy name="Bus.obj" locked="0" hidden="0"/>
+      <hierarchy name="orenburg_apron_bus_compact.obj" locked="0" hidden="0"/>
       <point latitude="51.791504368" longitude="55.459914804" heading="87.45"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="objects/Bus.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/orenburg_apron_bus_compact.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29850" parent_id="29221">
       <children/>
@@ -146540,9 +146540,9 @@
     </object>
     <object class="WED_ObjPlacement" id="30642" parent_id="4">
       <children/>
-      <hierarchy name="bus_cobus3000.obj" locked="0" hidden="0"/>
+      <hierarchy name="orenburg_apron_bus.obj" locked="0" hidden="0"/>
       <point latitude="51.791841318" longitude="55.457673115" heading="90.00"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="CDB-Library/Cars/bus/E/bus_cobus3000.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/orenburg_apron_bus.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="30643" parent_id="4">
       <children/>
