@@ -1,0 +1,26 @@
+I
+800
+OBJ
+
+TEXTURE samovar_light.png
+TEXTURE_LIT samovar_light_LIT.png
+GLOBAL_no_shadow
+POINT_COUNTS	4	0	0	6
+
+VT	-10	5.4699998	46	0	1	-0	0.4375	0.75
+VT	-10	5.4699998	56.799999	0	1	-0	0.4375	0.25
+VT	-28	5.4699998	56.799999	0	1	-0	0.0625	0.25
+VT	-28	5.4699998	46	-0	1	-0	0.0625	0.75
+
+IDX	0
+IDX	1
+IDX	2
+IDX	3
+IDX	0
+IDX	2
+
+	ATTR_shiny_rat	0.5
+	ATTR_no_blend	0.0099999998
+	TRIS	0 6
+
+# Build with Blender 3.6.23 (build b'e467db79ca8c'). Exported with XPlane2Blender 4.4.0-rc.1+121.20250701124556
