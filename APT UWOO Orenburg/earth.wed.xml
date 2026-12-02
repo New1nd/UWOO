@@ -33713,8 +33713,8 @@
     <object class="WED_LightFixture" id="10320" parent_id="10356">
       <children/>
       <hierarchy name="New Light Fixture 2" locked="0" hidden="0"/>
-      <point latitude="51.795334543" longitude="55.443348262" heading="270.00"/>
-      <light_fixture type="PAPI (Right Side)" angle="2.67"/>
+      <point latitude="51.796212104" longitude="55.444048679" heading="270.00"/>
+      <light_fixture type="PAPI (Left Side)" angle="2.67"/>
     </object>
     <object class="WED_TextureNode" id="13763" parent_id="13760">
       <children/>
@@ -33730,7 +33730,7 @@
     <object class="WED_LightFixture" id="10321" parent_id="10356">
       <children/>
       <hierarchy name="New Light Fixture 3" locked="0" hidden="0"/>
-      <point latitude="51.795359241" longitude="55.469477865" heading="90.00"/>
+      <point latitude="51.795358463" longitude="55.468732403" heading="90.00"/>
       <light_fixture type="PAPI (Left Side)" angle="2.67"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="11200" parent_id="11198">
