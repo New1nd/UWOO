@@ -7,5 +7,5 @@ TEXTURE_NORMAL 1.0 Road_Concrete_NML.png
 SPECULAR 0.5
 BUMP_LEVEL 1.0
 SCALE 6 6
-LAYER_GROUP taxiways -1
+LAYER_GROUP taxiways -2
 SURFACE Asphalt
