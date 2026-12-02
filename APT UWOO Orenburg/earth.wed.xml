@@ -620,7 +620,7 @@
     <object class="WED_SimpleBezierBoundaryNode" id="10760" parent_id="10754">
       <children/>
       <hierarchy name="Node 6" locked="0" hidden="0"/>
-      <point latitude="51.792109664" longitude="55.457269664" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <point latitude="51.792109665" longitude="55.457309456" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
     </object>
     <object class="WED_Ring" id="6146" parent_id="6145">
       <children>
@@ -3760,7 +3760,7 @@
     <object class="WED_SimpleBezierBoundaryNode" id="10762" parent_id="10754">
       <children/>
       <hierarchy name="Node 8" locked="0" hidden="0"/>
-      <point latitude="51.792520028" longitude="55.457175112" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <point latitude="51.792520029" longitude="55.457214904" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
     </object>
     <object class="WED_TextureNode" id="6101" parent_id="6098">
       <children/>
@@ -6095,7 +6095,7 @@
     <object class="WED_SimpleBezierBoundaryNode" id="11556" parent_id="11552">
       <children/>
       <hierarchy name="Node 4" locked="0" hidden="0"/>
-      <point latitude="51.793615093" longitude="55.457314369" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <point latitude="51.793615093" longitude="55.457311929" split="0" ctrl_latitude_lo="0.000000000" ctrl_longitude_lo="0.000000000" ctrl_latitude_hi="0.000000000" ctrl_longitude_hi="0.000000000"/>
     </object>
     <object class="WED_Ring" id="10182" parent_id="10181">
       <children>
@@ -6409,7 +6409,7 @@
     <object class="WED_SimpleBezierBoundaryNode" id="11555" parent_id="11552">
       <children/>
       <hierarchy name="Node 3" locked="0" hidden="0"/>
-      <point latitude="51.795295174" longitude="55.457318326" split="1" ctrl_latitude_lo="0.000053199" ctrl_longitude_lo="0.000001499" ctrl_latitude_hi="-0.000053199" ctrl_longitude_hi="-0.000001499"/>
+      <point latitude="51.795295174" longitude="55.457311929" split="1" ctrl_latitude_lo="0.000053199" ctrl_longitude_lo="-0.000000000" ctrl_latitude_hi="-0.000053199" ctrl_longitude_hi="0.000000000"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="10189" parent_id="10188">
       <children/>
@@ -7402,7 +7402,7 @@
     <object class="WED_SimpleBezierBoundaryNode" id="10872" parent_id="10867">
       <children/>
       <hierarchy name="Node 5" locked="0" hidden="0"/>
-      <point latitude="51.792073153" longitude="55.460500990" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <point latitude="51.792072318" longitude="55.460541544" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
     </object>
     <object class="WED_TextureNode" id="16259" parent_id="16256">
       <children/>
@@ -21622,7 +21622,7 @@
     <object class="WED_SimpleBezierBoundaryNode" id="11554" parent_id="11552">
       <children/>
       <hierarchy name="Node 2" locked="0" hidden="0"/>
-      <point latitude="51.795489863" longitude="55.457519592" split="0" ctrl_latitude_lo="0.000046030" ctrl_longitude_lo="0.000069824" ctrl_latitude_hi="-0.000046030" ctrl_longitude_hi="-0.000069824"/>
+      <point latitude="51.795489827" longitude="55.457516417" split="0" ctrl_latitude_lo="0.000046030" ctrl_longitude_lo="0.000069688" ctrl_latitude_hi="-0.000046030" ctrl_longitude_hi="-0.000069688"/>
     </object>
     <object class="WED_AirportNode" id="9164" parent_id="9127">
       <children/>
@@ -23052,7 +23052,7 @@
     <object class="WED_SimpleBezierBoundaryNode" id="11586" parent_id="11582">
       <children/>
       <hierarchy name="Node 4" locked="0" hidden="0"/>
-      <point latitude="51.793614697" longitude="55.457013996" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <point latitude="51.793614697" longitude="55.457014071" split="0" ctrl_latitude_lo="0.000000000" ctrl_longitude_lo="0.000000000" ctrl_latitude_hi="0.000000000" ctrl_longitude_hi="0.000000000"/>
     </object>
     <object class="WED_TextureNode" id="8447" parent_id="8444">
       <children/>
@@ -31192,7 +31192,7 @@
     <object class="WED_SimpleBezierBoundaryNode" id="10578" parent_id="10577">
       <children/>
       <hierarchy name="Node 1" locked="0" hidden="0"/>
-      <point latitude="51.793350681" longitude="55.457167283" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <point latitude="51.793352318" longitude="55.457167303" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
     </object>
     <object class="WED_Taxiway" id="9422" parent_id="10144">
       <children>
@@ -31461,7 +31461,7 @@
     <object class="WED_SimpleBezierBoundaryNode" id="10886" parent_id="10885">
       <children/>
       <hierarchy name="Node 1" locked="0" hidden="0"/>
-      <point latitude="51.792429874" longitude="55.461392088" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <point latitude="51.792430380" longitude="55.461441796" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="9496" parent_id="9495">
       <children/>
@@ -32057,7 +32057,7 @@
     <object class="WED_SimpleBezierBoundaryNode" id="10759" parent_id="10754">
       <children/>
       <hierarchy name="Node 5" locked="0" hidden="0"/>
-      <point latitude="51.792109664" longitude="55.457669951" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <point latitude="51.792109664" longitude="55.457709743" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="9737" parent_id="9735">
       <children/>
@@ -32365,7 +32365,7 @@
     <object class="WED_SimpleBezierBoundaryNode" id="10871" parent_id="10867">
       <children/>
       <hierarchy name="Node 4" locked="0" hidden="0"/>
-      <point latitude="51.792180311" longitude="55.460651547" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <point latitude="51.792178060" longitude="55.460694683" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="9849" parent_id="9848">
       <children/>
@@ -32596,7 +32596,7 @@
     <object class="WED_SimpleBezierBoundaryNode" id="10582" parent_id="10581">
       <children/>
       <hierarchy name="Node 1" locked="0" hidden="0"/>
-      <point latitude="51.793336345" longitude="55.457166931" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <point latitude="51.793352318" longitude="55.457167303" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="11466" parent_id="11464">
       <children/>
@@ -33493,7 +33493,7 @@
     <object class="WED_SimpleBezierBoundaryNode" id="10893" parent_id="10885">
       <children/>
       <hierarchy name="Node 8" locked="0" hidden="0"/>
-      <point latitude="51.792325004" longitude="55.461233295" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <point latitude="51.792326497" longitude="55.461281325" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="10007" parent_id="10004">
       <children/>
@@ -33513,7 +33513,7 @@
     <object class="WED_SimpleBezierBoundaryNode" id="10891" parent_id="10885">
       <children/>
       <hierarchy name="Node 6" locked="0" hidden="0"/>
-      <point latitude="51.792059338" longitude="55.461390556" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <point latitude="51.792059872" longitude="55.461434309" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
     </object>
     <object class="WED_Ring" id="10016" parent_id="10015">
       <children>
@@ -34278,7 +34278,7 @@
         <child id="11586"/>
       </children>
       <hierarchy name="2Lines_NT_1.1.lin" locked="0" hidden="0"/>
-      <line_placement resource="Surface/2Lines_NT_1.1.lin" closed="0"/>
+      <line_placement resource="Surface/UWOO_Taxiway_A_DoubleEdge.lin" closed="0"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="11224" parent_id="11223">
       <children/>
@@ -35048,7 +35048,7 @@
     <object class="WED_SimpleBezierBoundaryNode" id="10880" parent_id="10876">
       <children/>
       <hierarchy name="Node 4" locked="0" hidden="0"/>
-      <point latitude="51.792173810" longitude="55.461183809" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <point latitude="51.792172329" longitude="55.461229986" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="10515" parent_id="10503">
       <children/>
@@ -35079,7 +35079,7 @@
     <object class="WED_SimpleBezierBoundaryNode" id="10884" parent_id="10876">
       <children/>
       <hierarchy name="Node 8" locked="0" hidden="0"/>
-      <point latitude="51.792332318" longitude="55.460699261" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <point latitude="51.792333797" longitude="55.460747986" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="10521" parent_id="10520">
       <children/>
@@ -35089,7 +35089,7 @@
     <object class="WED_SimpleBezierBoundaryNode" id="10888" parent_id="10885">
       <children/>
       <hierarchy name="Node 3" locked="0" hidden="0"/>
-      <point latitude="51.792325011" longitude="55.461718054" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <point latitude="51.792323508" longitude="55.461766060" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="10522" parent_id="10520">
       <children/>
@@ -35131,7 +35131,7 @@
     <object class="WED_SimpleBezierBoundaryNode" id="10892" parent_id="10885">
       <children/>
       <hierarchy name="Node 7" locked="0" hidden="0"/>
-      <point latitude="51.792166477" longitude="55.461233272" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <point latitude="51.792167978" longitude="55.461278755" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
     </object>
     <object class="WED_Ring" id="10538" parent_id="10539">
       <children>
@@ -35828,7 +35828,7 @@
     <object class="WED_SimpleBezierBoundaryNode" id="10608" parent_id="10603">
       <children/>
       <hierarchy name="Node 5" locked="0" hidden="0"/>
-      <point latitude="51.793041765" longitude="55.455037060" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <point latitude="51.793011119" longitude="55.455037063" split="1" ctrl_latitude_lo="0.000000006" ctrl_longitude_lo="0.000173927" ctrl_latitude_hi="-0.000000002" ctrl_longitude_hi="-0.000057976"/>
     </object>
     <object class="WED_TextureNode" id="13539" parent_id="13538">
       <children/>
@@ -35850,7 +35850,7 @@
     <object class="WED_SimpleBezierBoundaryNode" id="10976" parent_id="10975">
       <children/>
       <hierarchy name="Node 1" locked="0" hidden="0"/>
-      <point latitude="51.793348413" longitude="55.464081709" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <point latitude="51.793348411" longitude="55.464118840" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="10611" parent_id="10609">
       <children/>
@@ -35881,7 +35881,7 @@
     <object class="WED_SimpleBezierBoundaryNode" id="10980" parent_id="10975">
       <children/>
       <hierarchy name="Node 5" locked="0" hidden="0"/>
-      <point latitude="51.792890471" longitude="55.464475464" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <point latitude="51.792890469" longitude="55.464512595" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="10617" parent_id="10615">
       <children/>
@@ -36007,7 +36007,7 @@
     <object class="WED_SimpleBezierBoundaryNode" id="10773" parent_id="10772">
       <children/>
       <hierarchy name="Node 1" locked="0" hidden="0"/>
-      <point latitude="51.793289241" longitude="55.454303233" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <point latitude="51.793258343" longitude="55.454303236" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
     </object>
     <object class="WED_LinePlacement" id="10629" parent_id="10561">
       <children>
@@ -36036,12 +36036,12 @@
     <object class="WED_SimpleBezierBoundaryNode" id="10632" parent_id="10629">
       <children/>
       <hierarchy name="Node 3" locked="0" hidden="0"/>
-      <point latitude="51.792495158" longitude="55.459035900" split="1" ctrl_latitude_lo="0.000114248" ctrl_longitude_lo="-0.000012297" ctrl_latitude_hi="0.000000033" ctrl_longitude_hi="0.000000249"/>
+      <point latitude="51.792544284" longitude="55.459036111" split="1" ctrl_latitude_lo="0.000098864" ctrl_longitude_lo="-0.000000000" ctrl_latitude_hi="-0.000011235" ctrl_longitude_hi="-0.000000000"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="10777" parent_id="10772">
       <children/>
       <hierarchy name="Node 5" locked="0" hidden="0"/>
-      <point latitude="51.792794828" longitude="55.454827643" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <point latitude="51.792763930" longitude="55.454827646" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="10633" parent_id="10629">
       <children/>
@@ -36159,7 +36159,7 @@
     <object class="WED_SimpleBezierBoundaryNode" id="10640" parent_id="10638">
       <children/>
       <hierarchy name="Node 2" locked="0" hidden="0"/>
-      <point latitude="51.792488153" longitude="55.459675085" split="1" ctrl_latitude_lo="0.000161303" ctrl_longitude_lo="-0.000017386" ctrl_latitude_hi="-0.000022941" ctrl_longitude_hi="0.0"/>
+      <point latitude="51.792544279" longitude="55.459674066" split="1" ctrl_latitude_lo="0.000107838" ctrl_longitude_lo="-0.000002801" ctrl_latitude_hi="-0.000011233" ctrl_longitude_hi="0.000000292"/>
     </object>
     <object class="WED_LinePlacement" id="10849" parent_id="10781">
       <children>
@@ -36551,7 +36551,7 @@
     <object class="WED_SimpleBezierBoundaryNode" id="10757" parent_id="10754">
       <children/>
       <hierarchy name="Node 3" locked="0" hidden="0"/>
-      <point latitude="51.792518354" longitude="55.457772750" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <point latitude="51.792518354" longitude="55.457812542" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="10677" parent_id="10675">
       <children/>
@@ -36652,7 +36652,7 @@
     <object class="WED_SimpleBezierBoundaryNode" id="10761" parent_id="10754">
       <children/>
       <hierarchy name="Node 7" locked="0" hidden="0"/>
-      <point latitude="51.792169001" longitude="55.457175664" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <point latitude="51.792169002" longitude="55.457215456" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="10681" parent_id="10679">
       <children/>
@@ -37021,7 +37021,7 @@
     <object class="WED_SimpleBezierBoundaryNode" id="10869" parent_id="10867">
       <children/>
       <hierarchy name="Node 2" locked="0" hidden="0"/>
-      <point latitude="51.792443757" longitude="55.460501618" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <point latitude="51.792442874" longitude="55.460551162" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
     </object>
     <object class="WED_TextureNode" id="21610" parent_id="21608">
       <children/>
@@ -37061,7 +37061,7 @@
     <object class="WED_SimpleBezierBoundaryNode" id="10873" parent_id="10867">
       <children/>
       <hierarchy name="Node 6" locked="0" hidden="0"/>
-      <point latitude="51.792073153" longitude="55.460324260" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <point latitude="51.792073967" longitude="55.460364834" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="10729" parent_id="10727">
       <children/>
@@ -37092,7 +37092,7 @@
     <object class="WED_SimpleBezierBoundaryNode" id="10877" parent_id="10876">
       <children/>
       <hierarchy name="Node 1" locked="0" hidden="0"/>
-      <point latitude="51.792437188" longitude="55.460858053" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <point latitude="51.792437690" longitude="55.460908441" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="10734" parent_id="10727">
       <children/>
@@ -37261,7 +37261,7 @@
     <object class="WED_SimpleBezierBoundaryNode" id="10755" parent_id="10754">
       <children/>
       <hierarchy name="Node 1" locked="0" hidden="0"/>
-      <point latitude="51.792579804" longitude="55.457269339" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <point latitude="51.792579805" longitude="55.457309131" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="11698" parent_id="11682">
       <children/>
@@ -37271,7 +37271,7 @@
     <object class="WED_SimpleBezierBoundaryNode" id="10756" parent_id="10754">
       <children/>
       <hierarchy name="Node 2" locked="0" hidden="0"/>
-      <point latitude="51.792579687" longitude="55.457675067" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <point latitude="51.792579687" longitude="55.457714859" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
     </object>
     <object class="WED_TextureNode" id="12215" parent_id="12212">
       <children/>
@@ -37282,7 +37282,7 @@
     <object class="WED_SimpleBezierBoundaryNode" id="10758" parent_id="10754">
       <children/>
       <hierarchy name="Node 4" locked="0" hidden="0"/>
-      <point latitude="51.792169379" longitude="55.457772833" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <point latitude="51.792169379" longitude="55.457812625" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
     </object>
     <object class="WED_TextureNode" id="12209" parent_id="12206">
       <children/>
@@ -37377,7 +37377,7 @@
     <object class="WED_SimpleBezierBoundaryNode" id="10774" parent_id="10772">
       <children/>
       <hierarchy name="Node 2" locked="0" hidden="0"/>
-      <point latitude="51.793289118" longitude="55.454825569" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <point latitude="51.793258220" longitude="55.454825572" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
     </object>
     <object class="WED_TextureNode" id="12161" parent_id="12158">
       <children/>
@@ -37388,17 +37388,17 @@
     <object class="WED_SimpleBezierBoundaryNode" id="10775" parent_id="10772">
       <children/>
       <hierarchy name="Node 3" locked="0" hidden="0"/>
-      <point latitude="51.793200691" longitude="55.455022734" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <point latitude="51.793169793" longitude="55.455022737" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="10776" parent_id="10772">
       <children/>
       <hierarchy name="Node 4" locked="0" hidden="0"/>
-      <point latitude="51.792885267" longitude="55.455022827" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <point latitude="51.792854369" longitude="55.455022830" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="10778" parent_id="10772">
       <children/>
       <hierarchy name="Node 6" locked="0" hidden="0"/>
-      <point latitude="51.792794828" longitude="55.454303320" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <point latitude="51.792763930" longitude="55.454303323" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
     </object>
     <object class="WED_TextureNode" id="14229" parent_id="14228">
       <children/>
@@ -37409,12 +37409,12 @@
     <object class="WED_SimpleBezierBoundaryNode" id="10779" parent_id="10772">
       <children/>
       <hierarchy name="Node 7" locked="0" hidden="0"/>
-      <point latitude="51.792890654" longitude="55.454159950" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <point latitude="51.792859756" longitude="55.454159953" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="10780" parent_id="10772">
       <children/>
       <hierarchy name="Node 8" locked="0" hidden="0"/>
-      <point latitude="51.793204444" longitude="55.454160014" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <point latitude="51.793173546" longitude="55.454160017" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
     </object>
     <object class="WED_OverlayImage" id="12175" parent_id="12006">
       <children>
@@ -37739,7 +37739,7 @@
     <object class="WED_SimpleBezierBoundaryNode" id="10868" parent_id="10867">
       <children/>
       <hierarchy name="Node 1" locked="0" hidden="0"/>
-      <point latitude="51.792443689" longitude="55.460325791" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <point latitude="51.792444447" longitude="55.460375353" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
     </object>
     <object class="WED_TextureNode" id="12263" parent_id="12260">
       <children/>
@@ -37750,7 +37750,7 @@
     <object class="WED_SimpleBezierBoundaryNode" id="10870" parent_id="10867">
       <children/>
       <hierarchy name="Node 3" locked="0" hidden="0"/>
-      <point latitude="51.792338826" longitude="55.460651757" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <point latitude="51.792336555" longitude="55.460698739" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
     </object>
     <object class="WED_TextureNode" id="12257" parent_id="12254">
       <children/>
@@ -37761,7 +37761,7 @@
     <object class="WED_SimpleBezierBoundaryNode" id="10874" parent_id="10867">
       <children/>
       <hierarchy name="Node 7" locked="0" hidden="0"/>
-      <point latitude="51.792180292" longitude="55.460166975" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <point latitude="51.792182561" longitude="55.460210166" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
     </object>
     <object class="WED_TextureNode" id="14325" parent_id="14324">
       <children/>
@@ -37772,7 +37772,7 @@
     <object class="WED_SimpleBezierBoundaryNode" id="10875" parent_id="10867">
       <children/>
       <hierarchy name="Node 8" locked="0" hidden="0"/>
-      <point latitude="51.792338819" longitude="55.460166999" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <point latitude="51.792341070" longitude="55.460214035" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
     </object>
     <object class="WED_LinePlacement" id="10876" parent_id="10781">
       <children>
@@ -37798,7 +37798,7 @@
     <object class="WED_SimpleBezierBoundaryNode" id="10878" parent_id="10876">
       <children/>
       <hierarchy name="Node 2" locked="0" hidden="0"/>
-      <point latitude="51.792437256" longitude="55.461033880" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <point latitude="51.792436681" longitude="55.461084260" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
     </object>
     <object class="WED_OverlayImage" id="12265" parent_id="12006">
       <children>
@@ -37810,7 +37810,7 @@
     <object class="WED_SimpleBezierBoundaryNode" id="10879" parent_id="10876">
       <children/>
       <hierarchy name="Node 3" locked="0" hidden="0"/>
-      <point latitude="51.792332325" longitude="55.461184019" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <point latitude="51.792330835" longitude="55.461232721" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
     </object>
     <object class="WED_TextureNode" id="13806" parent_id="13802">
       <children/>
@@ -37821,7 +37821,7 @@
     <object class="WED_SimpleBezierBoundaryNode" id="10881" parent_id="10876">
       <children/>
       <hierarchy name="Node 5" locked="0" hidden="0"/>
-      <point latitude="51.792066652" longitude="55.461033252" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <point latitude="51.792066099" longitude="55.461077729" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
     </object>
     <object class="WED_TextureNode" id="12054" parent_id="12050">
       <children/>
@@ -37832,7 +37832,7 @@
     <object class="WED_SimpleBezierBoundaryNode" id="10882" parent_id="10876">
       <children/>
       <hierarchy name="Node 6" locked="0" hidden="0"/>
-      <point latitude="51.792066652" longitude="55.460856521" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <point latitude="51.792067181" longitude="55.460901007" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
     </object>
     <object class="WED_ObjPlacement" id="11539" parent_id="11537">
       <children/>
@@ -37843,7 +37843,7 @@
     <object class="WED_SimpleBezierBoundaryNode" id="10883" parent_id="10876">
       <children/>
       <hierarchy name="Node 7" locked="0" hidden="0"/>
-      <point latitude="51.792173791" longitude="55.460699237" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <point latitude="51.792175278" longitude="55.460745437" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
     </object>
     <object class="WED_Ring" id="14096" parent_id="14095">
       <children>
@@ -37871,7 +37871,7 @@
     <object class="WED_SimpleBezierBoundaryNode" id="10887" parent_id="10885">
       <children/>
       <hierarchy name="Node 2" locked="0" hidden="0"/>
-      <point latitude="51.792429942" longitude="55.461567915" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <point latitude="51.792429361" longitude="55.461617615" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
     </object>
     <object class="WED_TextureNode" id="12052" parent_id="12050">
       <children/>
@@ -37882,7 +37882,7 @@
     <object class="WED_SimpleBezierBoundaryNode" id="10889" parent_id="10885">
       <children/>
       <hierarchy name="Node 4" locked="0" hidden="0"/>
-      <point latitude="51.792166496" longitude="55.461717844" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <point latitude="51.792165002" longitude="55.461763303" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
     </object>
     <object class="WED_Ring" id="12062" parent_id="12061">
       <children>
@@ -37896,7 +37896,7 @@
     <object class="WED_SimpleBezierBoundaryNode" id="10890" parent_id="10885">
       <children/>
       <hierarchy name="Node 5" locked="0" hidden="0"/>
-      <point latitude="51.792059338" longitude="55.461567287" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <point latitude="51.792058780" longitude="55.461611031" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
     </object>
     <object class="WED_ObjPlacement" id="11547" parent_id="11589">
       <children/>
@@ -38463,7 +38463,7 @@
     <object class="WED_SimpleBezierBoundaryNode" id="10977" parent_id="10975">
       <children/>
       <hierarchy name="Node 2" locked="0" hidden="0"/>
-      <point latitude="51.793348299" longitude="55.464480080" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <point latitude="51.793348297" longitude="55.464517211" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
     </object>
     <object class="WED_TextureNode" id="12150" parent_id="12146">
       <children/>
@@ -38474,12 +38474,12 @@
     <object class="WED_SimpleBezierBoundaryNode" id="10978" parent_id="10975">
       <children/>
       <hierarchy name="Node 3" locked="0" hidden="0"/>
-      <point latitude="51.793288558" longitude="55.464576252" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <point latitude="51.793288556" longitude="55.464613383" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="10979" parent_id="10975">
       <children/>
       <hierarchy name="Node 4" locked="0" hidden="0"/>
-      <point latitude="51.792953923" longitude="55.464577417" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <point latitude="51.792953921" longitude="55.464614548" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
     </object>
     <object class="WED_Ring" id="14192" parent_id="14191">
       <children>
@@ -38499,17 +38499,17 @@
     <object class="WED_SimpleBezierBoundaryNode" id="10981" parent_id="10975">
       <children/>
       <hierarchy name="Node 6" locked="0" hidden="0"/>
-      <point latitude="51.792890471" longitude="55.464085342" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <point latitude="51.792890469" longitude="55.464122473" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="10982" parent_id="10975">
       <children/>
       <hierarchy name="Node 7" locked="0" hidden="0"/>
-      <point latitude="51.792950755" longitude="55.463987828" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <point latitude="51.792950753" longitude="55.464024959" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="10983" parent_id="10975">
       <children/>
       <hierarchy name="Node 8" locked="0" hidden="0"/>
-      <point latitude="51.793290188" longitude="55.463987856" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <point latitude="51.793290186" longitude="55.464024987" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
     </object>
     <object class="WED_TextureNode" id="12148" parent_id="12146">
       <children/>
@@ -41699,7 +41699,7 @@
         <child id="11556"/>
       </children>
       <hierarchy name="2Lines_NT_1.1.lin" locked="0" hidden="0"/>
-      <line_placement resource="Surface/2Lines_NT_1.1.lin" closed="0"/>
+      <line_placement resource="Surface/UWOO_Taxiway_A_DoubleEdge.lin" closed="0"/>
     </object>
     <object class="WED_TextureNode" id="13251" parent_id="13250">
       <children/>
@@ -41710,7 +41710,7 @@
     <object class="WED_SimpleBezierBoundaryNode" id="11553" parent_id="11552">
       <children/>
       <hierarchy name="Node 1" locked="0" hidden="0"/>
-      <point latitude="51.795590760" longitude="55.457760952" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <point latitude="51.795591952" longitude="55.457759603" split="0" ctrl_latitude_lo="0.000000000" ctrl_longitude_lo="0.000000000" ctrl_latitude_hi="0.000000000" ctrl_longitude_hi="0.000000000"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="11856" parent_id="11838">
       <children/>
@@ -41724,7 +41724,7 @@
         <child id="11565"/>
         <child id="11566"/>
       </children>
-      <hierarchy name="2Lines_NT_1.1.lin" locked="0" hidden="0"/>
+      <hierarchy name="2Lines_NT_1.1.lin" locked="0" hidden="1"/>
       <line_placement resource="Surface/2Lines_NT_1.1.lin" closed="0"/>
     </object>
     <object class="WED_TextureNode" id="14286" parent_id="14282">
@@ -41745,7 +41745,7 @@
         <child id="11580"/>
         <child id="11581"/>
       </children>
-      <hierarchy name="2Lines_NT_1.1.lin" locked="0" hidden="0"/>
+      <hierarchy name="2Lines_NT_1.1.lin" locked="0" hidden="1"/>
       <line_placement resource="Surface/2Lines_NT_1.1.lin" closed="0"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="11944" parent_id="11939">
@@ -41774,7 +41774,7 @@
     <object class="WED_SimpleBezierBoundaryNode" id="11583" parent_id="11582">
       <children/>
       <hierarchy name="Node 1" locked="0" hidden="0"/>
-      <point latitude="51.795592964" longitude="55.456539631" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <point latitude="51.795591854" longitude="55.456538696" split="0" ctrl_latitude_lo="0.000000000" ctrl_longitude_lo="0.000000000" ctrl_latitude_hi="0.000000000" ctrl_longitude_hi="0.000000000"/>
     </object>
     <object class="WED_Ring" id="12974" parent_id="12973">
       <children>
@@ -41788,12 +41788,12 @@
     <object class="WED_SimpleBezierBoundaryNode" id="11584" parent_id="11582">
       <children/>
       <hierarchy name="Node 2" locked="0" hidden="0"/>
-      <point latitude="51.795466122" longitude="55.456827415" split="0" ctrl_latitude_lo="0.000079756" ctrl_longitude_lo="-0.000106529" ctrl_latitude_hi="-0.000079756" ctrl_longitude_hi="0.000106529"/>
+      <point latitude="51.795465312" longitude="55.456825666" split="0" ctrl_latitude_lo="0.000079756" ctrl_longitude_lo="-0.000106529" ctrl_latitude_hi="-0.000079756" ctrl_longitude_hi="0.000106529"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="11585" parent_id="11582">
       <children/>
       <hierarchy name="Node 3" locked="0" hidden="0"/>
-      <point latitude="51.795279329" longitude="55.457007951" split="0" ctrl_latitude_lo="0.000041612" ctrl_longitude_lo="0.0" ctrl_latitude_hi="-0.000041612" ctrl_longitude_hi="0.0"/>
+      <point latitude="51.795279329" longitude="55.457014071" split="0" ctrl_latitude_lo="0.000041612" ctrl_longitude_lo="0.000000000" ctrl_latitude_hi="-0.000041612" ctrl_longitude_hi="-0.000000000"/>
     </object>
     <object class="WED_TextureNode" id="12016" parent_id="12014">
       <children/>
