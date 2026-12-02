@@ -32507,6 +32507,7 @@
     <object class="WED_Group" id="5169" parent_id="4">
       <children>
         <child id="5170" />
+        <child id="8033" />
         <child id="8032" />
         <child id="5171" />
         <child id="5212" />
@@ -32533,6 +32534,12 @@
       <hierarchy name="Terminal interior" locked="0" hidden="0" />
       <point longitude="55.455823000" latitude="51.791396852" heading="0.000000" />
       <obj_placement resource="uwoo_v6/terminal_interior.obj" custom_msl="0" msl="0.0" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="8033" parent_id="5169">
+      <children />
+      <hierarchy name="Samovar west gallery floor" locked="0" hidden="0" />
+      <point longitude="55.455823000" latitude="51.791396852" heading="0.000000" />
+      <obj_placement resource="uwoo_v6/samovar_light_west.obj" custom_msl="0" msl="0.0" show_level="1 Default" />
     </object>
     <object class="WED_ObjPlacement" id="8032" parent_id="5169">
       <children />
