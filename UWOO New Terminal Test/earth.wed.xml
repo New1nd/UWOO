@@ -32521,6 +32521,9 @@
         <child id="8026" />
         <child id="8027" />
         <child id="8028" />
+        <child id="8029" />
+        <child id="8030" />
+        <child id="8031" />
       </children>
       <hierarchy name="Glazing, interiors and apron" locked="0" hidden="0" />
     </object>
@@ -49741,6 +49744,24 @@
       <hierarchy name="Baked interior lighting in Samovar cafe" locked="0" hidden="0" />
       <point longitude="55.455823000" latitude="51.791396852" heading="0.000000" />
       <obj_placement resource="uwoo_v6/samovar_light.obj" custom_msl="0" msl="0.0" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="8029" parent_id="5169">
+      <children />
+      <hierarchy name="Waiting area lighting" locked="0" hidden="0" />
+      <point longitude="55.455823000" latitude="51.791396852" heading="0.000000" />
+      <obj_placement resource="uwoo_v6/waiting_light.obj" custom_msl="0" msl="0.0" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="8030" parent_id="5169">
+      <children />
+      <hierarchy name="Baggage reclaim lighting" locked="0" hidden="0" />
+      <point longitude="55.455823000" latitude="51.791396852" heading="0.000000" />
+      <obj_placement resource="uwoo_v6/reclaim_light.obj" custom_msl="0" msl="0.0" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="8031" parent_id="5169">
+      <children />
+      <hierarchy name="Public flight information board in check-in hall" locked="0" hidden="0" />
+      <point longitude="55.455823000" latitude="51.791396852" heading="0.000000" />
+      <obj_placement resource="uwoo_v6/atrium_fids.obj" custom_msl="0" msl="0.0" show_level="1 Default" />
     </object>
   </objects>
   <prefs>

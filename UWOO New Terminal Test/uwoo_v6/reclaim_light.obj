@@ -1,0 +1,26 @@
+I
+800
+OBJ
+
+TEXTURE reclaim_light.png
+TEXTURE_LIT reclaim_light_LIT.png
+GLOBAL_no_shadow
+POINT_COUNTS	4	0	0	6
+
+VT	20	0.24949999	-37.450001	0	1	-0	1	1
+VT	20	0.24949999	-20	0	1	-0	1	0
+VT	-25.5	0.24949999	-20	0	1	-0	0	0
+VT	-25.5	0.24949999	-37.450001	-0	1	-0	0	1
+
+IDX	0
+IDX	1
+IDX	2
+IDX	3
+IDX	0
+IDX	2
+
+ATTR_LOD	0	110
+	ATTR_shiny_rat	0.5
+	TRIS	0 6
+
+# Build with Blender 3.6.23 (build b'e467db79ca8c'). Exported with XPlane2Blender 4.4.0-rc.1+121.20250701124556
