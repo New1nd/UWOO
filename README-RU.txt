@@ -50,3 +50,5 @@ https://ar-ren.ru/services/businesshall/
 https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_40UCC_20261102_0_L2A
 https://archi.ru/russia/102739/inzhenery-pukhovogo-platka
 https://orenburg.media/?p=563898
+
+Пакет экстерьера от 2 декабря. Под четырьмя телетрапами добавлены бетонные плиты, исправлены края асфальта ВПП и РД А, стыки покрытий перрона и порядок отрисовки следов резины. Лесополосы и отдельные деревья получили сезонные объёмные модели, поле — текстуры сухой травы, парковка P1 — низкие посадки. В служебном дворе используется штатная статическая машина Follow Me из библиотеки X-Plane 12.4.4. Сравнения и источники приведены в docs/exterior-pavement-vegetation.md.

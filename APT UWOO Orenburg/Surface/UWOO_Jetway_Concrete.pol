@@ -1,0 +1,10 @@
+I
+850
+DRAPED_POLYGON
+
+TEXTURE UWOO_Jetway_Concrete.png
+TEXTURE_NORMAL 0.6 UWOO_Jetway_Concrete_NML.png
+SPECULAR 0.18
+SCALE 12 12
+LAYER_GROUP taxiways +3
+SURFACE concrete

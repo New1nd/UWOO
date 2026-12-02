@@ -289,7 +289,7 @@
         <child id="10248"/>
       </children>
       <hierarchy name="Razvorot RWY08" locked="1" hidden="0"/>
-      <polygon_placement heading="270.0" resource="Surface/AsphaltConcrete_UWOO_0.7b5.pol"/>
+      <polygon_placement heading="270.0" resource="Surface/UWOO_Runway_Asphalt.pol"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="11192" parent_id="11188">
       <children/>
@@ -1912,6 +1912,7 @@
         <child id="420066"/>
         <child id="420069"/>
         <child id="901374"/>
+        <child id="930000"/>
       </children>
       <hierarchy name="X-Orenburg (X-AERO.RU) v.1.1" locked="0" hidden="0"/>
       <airport kind="Airport" elevation="118.0" has_atc="1" icao="UWOO" always_flatten="0" drive_on_left="0" scenery_id="-1"/>
@@ -2583,7 +2584,7 @@
         <child id="10296"/>
       </children>
       <hierarchy name="Razvorot RWY26" locked="0" hidden="0"/>
-      <polygon_placement heading="270.0" resource="Surface/AsphaltConcrete_UWOO_0.7b5.pol"/>
+      <polygon_placement heading="270.0" resource="Surface/UWOO_Runway_Asphalt.pol"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="9947" parent_id="9944">
       <children/>
@@ -16852,7 +16853,7 @@
         <child id="9617"/>
       </children>
       <hierarchy name="AsphaltConcrete_UWOO_0.7b5.pol" locked="1" hidden="0"/>
-      <polygon_placement heading="270.0" resource="Surface/AsphaltConcrete_UWOO_0.7b5.pol"/>
+      <polygon_placement heading="270.0" resource="Surface/UWOO_Runway_Asphalt.pol"/>
     </object>
     <object class="WED_OverlayImage" id="8803" parent_id="12">
       <children>
@@ -31089,7 +31090,7 @@
         <child id="25759"/>
       </children>
       <hierarchy name="APPR MAIN" locked="0" hidden="0"/>
-      <polygon_placement heading="0.0" resource="Surface/Concrete_Appron_0.1b1.pol"/>
+      <polygon_placement heading="0.0" resource="Surface/UWOO_Apron_Asphalt.pol"/>
     </object>
     <object class="WED_PolygonPlacement" id="9997" parent_id="10063">
       <children>
@@ -31877,7 +31878,7 @@
     <object class="WED_SimpleBezierBoundaryNode" id="9619" parent_id="9617">
       <children/>
       <hierarchy name="Node 1" locked="0" hidden="0"/>
-      <point latitude="51.795569718" longitude="55.438506293" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <point latitude="51.795577926" longitude="55.438506196" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
     </object>
     <object class="WED_PolygonPlacement" id="9829" parent_id="10063">
       <children>
@@ -31889,12 +31890,12 @@
     <object class="WED_SimpleBezierBoundaryNode" id="9620" parent_id="9617">
       <children/>
       <hierarchy name="Node 2" locked="0" hidden="0"/>
-      <point latitude="51.795611388" longitude="55.474753539" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <point latitude="51.795619592" longitude="55.474753267" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="9621" parent_id="9617">
       <children/>
       <hierarchy name="Node 3" locked="0" hidden="0"/>
-      <point latitude="51.795996866" longitude="55.474752260" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <point latitude="51.795997074" longitude="55.474752289" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
     </object>
     <object class="WED_TextureNode" id="14362" parent_id="14360">
       <children/>
@@ -31905,7 +31906,7 @@
     <object class="WED_SimpleBezierBoundaryNode" id="9622" parent_id="9617">
       <children/>
       <hierarchy name="Node 4" locked="0" hidden="0"/>
-      <point latitude="51.795955198" longitude="55.438505032" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <point latitude="51.795955408" longitude="55.438504916" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="10855" parent_id="10849">
       <children/>
@@ -33152,7 +33153,7 @@
     <object class="WED_TextureBezierNode" id="11010" parent_id="11007">
       <children/>
       <hierarchy name="Node 2" locked="0" hidden="0"/>
-      <point latitude="51.795581231" longitude="55.439515361" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <point latitude="51.795581934" longitude="55.439515359" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
       <texture_node s="1.0000" t="0.0" sc_lo="0.0" tc_lo="0.0" sc_hi="0.0" tc_hi="0.0"/>
     </object>
     <object class="WED_TextureNode" id="15184" parent_id="15182">
@@ -34336,7 +34337,7 @@
     <object class="WED_TextureBezierNode" id="11009" parent_id="11007">
       <children/>
       <hierarchy name="Node 1" locked="0" hidden="0"/>
-      <point latitude="51.795966002" longitude="55.439515801" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <point latitude="51.795954025" longitude="55.439515841" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
       <texture_node s="0.0" t="0.0" sc_lo="0.0" tc_lo="0.0" sc_hi="0.0" tc_hi="0.0"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="10417" parent_id="10394">
@@ -34851,7 +34852,7 @@
       <children>
         <child id="10472"/>
       </children>
-      <hierarchy name="Concrete_Appron_0.1b1.pol" locked="1" hidden="0"/>
+      <hierarchy name="Concrete_Appron_0.1b1.pol" locked="1" hidden="1"/>
       <polygon_placement heading="0.0" resource="Surface/TWY_A_shoulder.pol"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="10474" parent_id="10472">
@@ -38637,12 +38638,12 @@
         <child id="11007"/>
       </children>
       <hierarchy name="Sledi.pol" locked="0" hidden="0"/>
-      <draped_orthophoto heading="89.9" resource="Surface/Sledi.pol" tex_top="1.0000" tex_bottom="0.0" tex_left="0.0" tex_right="1.0000"/>
+      <draped_orthophoto heading="89.9" resource="Surface/UWOO_Runway_Rubber.pol" tex_top="1.0000" tex_bottom="0.0" tex_left="0.0" tex_right="1.0000"/>
     </object>
     <object class="WED_TextureBezierNode" id="11011" parent_id="11007">
       <children/>
       <hierarchy name="Node 3" locked="0" hidden="0"/>
-      <point latitude="51.795586388" longitude="55.448528902" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <point latitude="51.795593261" longitude="55.448528880" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
       <texture_node s="1.0000" t="1.0000" sc_lo="0.0" tc_lo="0.0" sc_hi="0.0" tc_hi="0.0"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="11442" parent_id="11440">
@@ -38653,7 +38654,7 @@
     <object class="WED_TextureBezierNode" id="11012" parent_id="11007">
       <children/>
       <hierarchy name="Node 4" locked="0" hidden="0"/>
-      <point latitude="51.795973356" longitude="55.448527807" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <point latitude="51.795965350" longitude="55.448527832" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
       <texture_node s="0.0" t="1.0000" sc_lo="0.0" tc_lo="0.0" sc_hi="0.0" tc_hi="0.0"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="11959" parent_id="11958">
@@ -38665,7 +38666,7 @@
       <children>
         <child id="11015"/>
       </children>
-      <hierarchy name="Sledi.pol" locked="0" hidden="0"/>
+      <hierarchy name="Sledi.pol" locked="0" hidden="1"/>
       <draped_orthophoto heading="89.9" resource="Surface/Sledi.pol" tex_top="1.0000" tex_bottom="0.0" tex_left="0.0" tex_right="1.0000"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="11953" parent_id="11949">
@@ -122768,7 +122769,7 @@
         <child id="28634"/>
       </children>
       <hierarchy name="Forest_dense_high.for" locked="0" hidden="0"/>
-      <forest_placement density="1.0" resource="Vegetation/Forest_dense_high.for" closed="Area"/>
+      <forest_placement density="1.0" resource="lib/vegetation/trees/deciduous/black_locust_medium.for" closed="Area"/>
     </object>
     <object class="WED_PolygonPlacement" id="24889" parent_id="24671">
       <children>
@@ -126893,7 +126894,7 @@
         <child id="25632"/>
       </children>
       <hierarchy name="APPR_Brown.pol" locked="1" hidden="0"/>
-      <polygon_placement heading="0.0" resource="Surface/Concrete_Appron_Brown.pol"/>
+      <polygon_placement heading="0.0" resource="Surface/UWOO_Apron_Asphalt_Patched.pol"/>
     </object>
     <object class="WED_ObjPlacement" id="27340" parent_id="27219">
       <children/>
@@ -129335,7 +129336,7 @@
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.790353113" longitude="55.461690048" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="26667" parent_id="25805">
       <children/>
@@ -130437,7 +130438,7 @@
         <child id="28615"/>
       </children>
       <hierarchy name="Forest_dense_high.for" locked="0" hidden="0"/>
-      <forest_placement density="1.0" resource="Vegetation/Forest_dense_high.for" closed="Area"/>
+      <forest_placement density="1.0" resource="lib/vegetation/trees/deciduous/black_locust_medium.for" closed="Area"/>
     </object>
     <object class="WED_ObjPlacement" id="26926" parent_id="26934">
       <children/>
@@ -131044,7 +131045,7 @@
         <child id="900001"/>
       </children>
       <hierarchy name="grass_1.for" locked="0" hidden="0"/>
-      <forest_placement density="1.0" resource="Vegetation/grass_1.for" closed="Area"/>
+      <forest_placement density="1.0" resource="UWOO/airfield/vegetation/grass_1.for" closed="Area"/>
     </object>
     <object class="WED_Group" id="27075" parent_id="5">
       <children>
@@ -131193,7 +131194,7 @@
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.788642997" longitude="55.461032016" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="27086" parent_id="27085">
       <children/>
@@ -131206,7 +131207,7 @@
         <child id="28460"/>
       </children>
       <hierarchy name="Forest_dense_high.for" locked="0" hidden="0"/>
-      <forest_placement density="1.0" resource="Vegetation/Forest_dense_high.for" closed="Area"/>
+      <forest_placement density="1.0" resource="lib/vegetation/trees/deciduous/black_locust_medium.for" closed="Area"/>
     </object>
     <object class="WED_ObjPlacement" id="27087" parent_id="27085">
       <children/>
@@ -131247,7 +131248,7 @@
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.788655357" longitude="55.460734486" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="27093" parent_id="27085">
       <children/>
@@ -131271,7 +131272,7 @@
         <child id="28477"/>
       </children>
       <hierarchy name="Forest_dense_high.for" locked="0" hidden="0"/>
-      <forest_placement density="1.0" resource="Vegetation/Forest_dense_high.for" closed="Area"/>
+      <forest_placement density="1.0" resource="lib/vegetation/trees/deciduous/black_locust_medium.for" closed="Area"/>
     </object>
     <object class="WED_ObjPlacement" id="27096" parent_id="27085">
       <children/>
@@ -134973,7 +134974,7 @@
         <child id="900783"/>
       </children>
       <hierarchy name="grass_1.for" locked="0" hidden="0"/>
-      <forest_placement density="1.0" resource="Vegetation/grass_1.for" closed="Area"/>
+      <forest_placement density="1.0" resource="UWOO/airfield/vegetation/grass_1.for" closed="Area"/>
     </object>
     <object class="WED_ObjPlacement" id="27854" parent_id="27936">
       <children/>
@@ -135511,7 +135512,7 @@
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.789973907" longitude="55.457942383" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="27937" parent_id="10503">
       <children/>
@@ -136411,7 +136412,7 @@
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.787673172" longitude="55.461488738" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_LinePlacement" id="28099" parent_id="5">
       <children>
@@ -136682,7 +136683,7 @@
         <child id="28156"/>
       </children>
       <hierarchy name="Sledi.pol" locked="0" hidden="0"/>
-      <draped_orthophoto heading="89.9" resource="Surface/Sledi.pol" tex_top="1.0000" tex_bottom="0.0" tex_left="0.0" tex_right="1.0000"/>
+      <draped_orthophoto heading="89.9" resource="Surface/UWOO_Runway_Rubber.pol" tex_top="1.0000" tex_bottom="0.0" tex_left="0.0" tex_right="1.0000"/>
     </object>
     <object class="WED_Ring" id="28156" parent_id="28155">
       <children>
@@ -136696,32 +136697,32 @@
     <object class="WED_TextureBezierNode" id="28157" parent_id="28156">
       <children/>
       <hierarchy name="Node 1" locked="0" hidden="0"/>
-      <point latitude="51.795993413" longitude="55.464560090" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
-      <texture_node s="0.0" t="0.0" sc_lo="0.0" tc_lo="0.0" sc_hi="0.0" tc_hi="0.0"/>
+      <point latitude="51.795983791" longitude="55.464560117" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <texture_node s="0.0" t="1.0000" sc_lo="0.0" tc_lo="0.0" sc_hi="0.0" tc_hi="0.0"/>
     </object>
     <object class="WED_TextureBezierNode" id="28158" parent_id="28156">
       <children/>
       <hierarchy name="Node 2" locked="0" hidden="0"/>
-      <point latitude="51.795608642" longitude="55.464559650" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
-      <texture_node s="1.0000" t="0.0" sc_lo="0.0" tc_lo="0.0" sc_hi="0.0" tc_hi="0.0"/>
+      <point latitude="51.795611700" longitude="55.464559641" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <texture_node s="1.0000" t="1.0000" sc_lo="0.0" tc_lo="0.0" sc_hi="0.0" tc_hi="0.0"/>
     </object>
     <object class="WED_TextureBezierNode" id="28159" parent_id="28156">
       <children/>
       <hierarchy name="Node 3" locked="0" hidden="0"/>
-      <point latitude="51.795613799" longitude="55.473573191" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
-      <texture_node s="1.0000" t="1.0000" sc_lo="0.0" tc_lo="0.0" sc_hi="0.0" tc_hi="0.0"/>
+      <point latitude="51.795621108" longitude="55.473573172" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <texture_node s="1.0000" t="0.0000" sc_lo="0.0" tc_lo="0.0" sc_hi="0.0" tc_hi="0.0"/>
     </object>
     <object class="WED_TextureBezierNode" id="28160" parent_id="28156">
       <children/>
       <hierarchy name="Node 4" locked="0" hidden="0"/>
-      <point latitude="51.796000767" longitude="55.473572096" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
-      <texture_node s="0.0" t="1.0000" sc_lo="0.0" tc_lo="0.0" sc_hi="0.0" tc_hi="0.0"/>
+      <point latitude="51.795993197" longitude="55.473572116" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <texture_node s="0.0" t="0.0000" sc_lo="0.0" tc_lo="0.0" sc_hi="0.0" tc_hi="0.0"/>
     </object>
     <object class="WED_DrapedOrthophoto" id="28161" parent_id="5">
       <children>
         <child id="28162"/>
       </children>
-      <hierarchy name="Sledi.pol" locked="0" hidden="0"/>
+      <hierarchy name="Sledi.pol" locked="0" hidden="1"/>
       <draped_orthophoto heading="89.9" resource="Surface/Sledi.pol" tex_top="1.0000" tex_bottom="0.0" tex_left="0.0" tex_right="1.0000"/>
     </object>
     <object class="WED_Ring" id="28162" parent_id="28161">
@@ -137132,115 +137133,115 @@
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.789646765" longitude="55.458082164" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="28298" parent_id="28333">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.789646765" longitude="55.458265256" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="28299" parent_id="28333">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.789591083" longitude="55.458353420" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="28300" parent_id="28333">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.789648306" longitude="55.458429665" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="28301" parent_id="28333">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.789596805" longitude="55.458514716" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="28302" parent_id="28333">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.789649076" longitude="55.458610265" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="28303" parent_id="28333">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.789574183" longitude="55.458254367" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="28304" parent_id="28333">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.789537530" longitude="55.458623874" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="28305" parent_id="28333">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.789488057" longitude="55.458516420" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="28306" parent_id="28333">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.789411097" longitude="55.458563195" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="28307" parent_id="28333">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.789525763" longitude="55.458436603" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="28312" parent_id="28333">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.789561033" longitude="55.458102432" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="28313" parent_id="28333">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.789540446" longitude="55.457990263" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="28322" parent_id="28333">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.789399459" longitude="55.458075937" heading="270.00"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="28323" parent_id="28333">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.789482602" longitude="55.458106615" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="28326" parent_id="28333">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.789397410" longitude="55.458247640" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="28327" parent_id="28333">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.789457067" longitude="55.458380904" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="28331" parent_id="28333">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.789386144" longitude="55.458423526" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="28332" parent_id="28333">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.789470278" longitude="55.458256487" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_Group" id="28333" parent_id="5">
       <children>
@@ -137334,7 +137335,7 @@
         <child id="28336"/>
       </children>
       <hierarchy name="Small_Tree.str" locked="0" hidden="0"/>
-      <string_placement resource="Vegetation/Small_Tree.str" spacing="10.0" closed="0"/>
+      <string_placement resource="UWOO/airfield/vegetation/Small_Tree.str" spacing="10.0" closed="0"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="28335" parent_id="28334">
       <children/>
@@ -137352,7 +137353,7 @@
         <child id="28339"/>
       </children>
       <hierarchy name="Small_Tree.str" locked="0" hidden="0"/>
-      <string_placement resource="Vegetation/Small_Tree.str" spacing="10.0" closed="0"/>
+      <string_placement resource="UWOO/airfield/vegetation/Small_Tree.str" spacing="10.0" closed="0"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="28338" parent_id="28337">
       <children/>
@@ -137370,7 +137371,7 @@
         <child id="28342"/>
       </children>
       <hierarchy name="Small_Tree.str" locked="0" hidden="0"/>
-      <string_placement resource="Vegetation/Small_Tree.str" spacing="10.0" closed="0"/>
+      <string_placement resource="UWOO/airfield/vegetation/Small_Tree.str" spacing="10.0" closed="0"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="28341" parent_id="28340">
       <children/>
@@ -137467,7 +137468,7 @@
         <child id="28392"/>
       </children>
       <hierarchy name="Forest_dense_high.for" locked="0" hidden="0"/>
-      <forest_placement density="1.0" resource="Vegetation/Forest_dense_high.for" closed="Area"/>
+      <forest_placement density="1.0" resource="lib/vegetation/trees/deciduous/black_locust_medium.for" closed="Area"/>
     </object>
     <object class="WED_SimpleBoundaryNode" id="28394" parent_id="28392">
       <children/>
@@ -137598,7 +137599,7 @@
         <child id="28413"/>
       </children>
       <hierarchy name="Forest_dense_high.for" locked="0" hidden="0"/>
-      <forest_placement density="1.0" resource="Vegetation/Forest_dense_high.for" closed="Area"/>
+      <forest_placement density="1.0" resource="lib/vegetation/trees/deciduous/black_locust_medium.for" closed="Area"/>
     </object>
     <object class="WED_SimpleBoundaryNode" id="28415" parent_id="28413">
       <children/>
@@ -137743,7 +137744,7 @@
         <child id="28439"/>
       </children>
       <hierarchy name="Forest_dense_high.for" locked="0" hidden="0"/>
-      <forest_placement density="1.0" resource="Vegetation/Forest_dense_high.for" closed="Area"/>
+      <forest_placement density="1.0" resource="lib/vegetation/trees/deciduous/black_locust_medium.for" closed="Area"/>
     </object>
     <object class="WED_SimpleBoundaryNode" id="28441" parent_id="28439">
       <children/>
@@ -137789,7 +137790,7 @@
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.791791941" longitude="55.451740990" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_SimpleBoundaryNode" id="28449" parent_id="28439">
       <children/>
@@ -137820,7 +137821,7 @@
         <child id="28454"/>
       </children>
       <hierarchy name="Forest_dense_high.for" locked="0" hidden="0"/>
-      <forest_placement density="1.0" resource="Vegetation/Forest_dense_high.for" closed="Area"/>
+      <forest_placement density="1.0" resource="lib/vegetation/trees/deciduous/black_locust_medium.for" closed="Area"/>
     </object>
     <object class="WED_SimpleBoundaryNode" id="28456" parent_id="28454">
       <children/>
@@ -137858,7 +137859,7 @@
         <child id="900924"/>
       </children>
       <hierarchy name="grass_1.for" locked="0" hidden="0"/>
-      <forest_placement density="1.0" resource="Vegetation/grass_1.for" closed="Area"/>
+      <forest_placement density="1.0" resource="UWOO/airfield/vegetation/grass_1.for" closed="Area"/>
     </object>
     <object class="WED_SimpleBoundaryNode" id="28464" parent_id="28460">
       <children/>
@@ -137875,7 +137876,7 @@
         <child id="28466"/>
       </children>
       <hierarchy name="Forest_dense_high.for" locked="0" hidden="0"/>
-      <forest_placement density="1.0" resource="Vegetation/Forest_dense_high.for" closed="Area"/>
+      <forest_placement density="1.0" resource="lib/vegetation/trees/deciduous/black_locust_medium.for" closed="Area"/>
     </object>
     <object class="WED_SimpleBoundaryNode" id="28468" parent_id="28466">
       <children/>
@@ -137972,7 +137973,7 @@
         <child id="28487"/>
       </children>
       <hierarchy name="Forest_dense_high.for" locked="0" hidden="0"/>
-      <forest_placement density="1.0" resource="Vegetation/Forest_dense_high.for" closed="Area"/>
+      <forest_placement density="1.0" resource="lib/vegetation/trees/deciduous/black_locust_medium.for" closed="Area"/>
     </object>
     <object class="WED_SimpleBoundaryNode" id="28489" parent_id="28487">
       <children/>
@@ -138063,7 +138064,7 @@
         <child id="28504"/>
       </children>
       <hierarchy name="Forest_dense_high.for" locked="0" hidden="0"/>
-      <forest_placement density="1.0" resource="Vegetation/Forest_dense_high.for" closed="Area"/>
+      <forest_placement density="1.0" resource="lib/vegetation/trees/deciduous/black_locust_medium.for" closed="Area"/>
     </object>
     <object class="WED_SimpleBoundaryNode" id="28506" parent_id="28504">
       <children/>
@@ -138117,7 +138118,7 @@
         <child id="28510"/>
       </children>
       <hierarchy name="Forest_dense_high.for" locked="0" hidden="0"/>
-      <forest_placement density="1.0" resource="Vegetation/Forest_dense_high.for" closed="Area"/>
+      <forest_placement density="1.0" resource="lib/vegetation/trees/deciduous/black_locust_medium.for" closed="Area"/>
     </object>
     <object class="WED_SimpleBoundaryNode" id="28512" parent_id="28510">
       <children/>
@@ -138247,7 +138248,7 @@
         <child id="28534"/>
       </children>
       <hierarchy name="Forest_dense_high.for" locked="0" hidden="0"/>
-      <forest_placement density="1.0" resource="Vegetation/Forest_dense_high.for" closed="Area"/>
+      <forest_placement density="1.0" resource="lib/vegetation/trees/deciduous/black_locust_medium.for" closed="Area"/>
     </object>
     <object class="WED_SimpleBoundaryNode" id="28536" parent_id="28534">
       <children/>
@@ -138304,7 +138305,7 @@
         <child id="28544"/>
       </children>
       <hierarchy name="Forest_dense_high.for" locked="0" hidden="0"/>
-      <forest_placement density="1.0" resource="Vegetation/Forest_dense_high.for" closed="Area"/>
+      <forest_placement density="1.0" resource="lib/vegetation/trees/deciduous/black_locust_medium.for" closed="Area"/>
     </object>
     <object class="WED_SimpleBoundaryNode" id="28546" parent_id="28544">
       <children/>
@@ -138347,7 +138348,7 @@
         <child id="28551"/>
       </children>
       <hierarchy name="Forest_dense_high.for" locked="0" hidden="0"/>
-      <forest_placement density="1.0" resource="Vegetation/Forest_dense_high.for" closed="Area"/>
+      <forest_placement density="1.0" resource="lib/vegetation/trees/deciduous/black_locust_medium.for" closed="Area"/>
     </object>
     <object class="WED_SimpleBoundaryNode" id="28553" parent_id="28551">
       <children/>
@@ -138393,7 +138394,7 @@
         <child id="28559"/>
       </children>
       <hierarchy name="Forest_dense_high.for" locked="0" hidden="0"/>
-      <forest_placement density="1.0" resource="Vegetation/Forest_dense_high.for" closed="Area"/>
+      <forest_placement density="1.0" resource="lib/vegetation/trees/deciduous/black_locust_medium.for" closed="Area"/>
     </object>
     <object class="WED_SimpleBoundaryNode" id="28561" parent_id="28559">
       <children/>
@@ -138429,7 +138430,7 @@
         <child id="28565"/>
       </children>
       <hierarchy name="Forest_dense_high.for" locked="0" hidden="0"/>
-      <forest_placement density="1.0" resource="Vegetation/Forest_dense_high.for" closed="Area"/>
+      <forest_placement density="1.0" resource="lib/vegetation/trees/deciduous/black_locust_medium.for" closed="Area"/>
     </object>
     <object class="WED_SimpleBoundaryNode" id="28567" parent_id="28565">
       <children/>
@@ -138465,7 +138466,7 @@
         <child id="28571"/>
       </children>
       <hierarchy name="Forest_dense_high.for" locked="0" hidden="0"/>
-      <forest_placement density="1.0" resource="Vegetation/Forest_dense_high.for" closed="Area"/>
+      <forest_placement density="1.0" resource="lib/vegetation/trees/deciduous/black_locust_medium.for" closed="Area"/>
     </object>
     <object class="WED_SimpleBoundaryNode" id="28573" parent_id="28571">
       <children/>
@@ -138504,7 +138505,7 @@
         <child id="28577"/>
       </children>
       <hierarchy name="Forest_dense_high.for" locked="0" hidden="0"/>
-      <forest_placement density="1.0" resource="Vegetation/Forest_dense_high.for" closed="Area"/>
+      <forest_placement density="1.0" resource="lib/vegetation/trees/deciduous/black_locust_medium.for" closed="Area"/>
     </object>
     <object class="WED_SimpleBoundaryNode" id="28579" parent_id="28577">
       <children/>
@@ -138557,7 +138558,7 @@
         <child id="28586"/>
       </children>
       <hierarchy name="Forest_dense_high.for" locked="0" hidden="0"/>
-      <forest_placement density="1.0" resource="Vegetation/Forest_dense_high.for" closed="Area"/>
+      <forest_placement density="1.0" resource="lib/vegetation/trees/deciduous/black_locust_medium.for" closed="Area"/>
     </object>
     <object class="WED_SimpleBoundaryNode" id="28588" parent_id="28586">
       <children/>
@@ -138606,7 +138607,7 @@
         <child id="28594"/>
       </children>
       <hierarchy name="Forest_dense_high.for" locked="0" hidden="0"/>
-      <forest_placement density="1.0" resource="Vegetation/Forest_dense_high.for" closed="Area"/>
+      <forest_placement density="1.0" resource="lib/vegetation/trees/deciduous/black_locust_medium.for" closed="Area"/>
     </object>
     <object class="WED_SimpleBoundaryNode" id="28596" parent_id="28594">
       <children/>
@@ -138657,7 +138658,7 @@
         <child id="28603"/>
       </children>
       <hierarchy name="Forest_dense_high.for" locked="0" hidden="0"/>
-      <forest_placement density="1.0" resource="Vegetation/Forest_dense_high.for" closed="Area"/>
+      <forest_placement density="1.0" resource="lib/vegetation/trees/deciduous/black_locust_medium.for" closed="Area"/>
     </object>
     <object class="WED_SimpleBoundaryNode" id="28605" parent_id="28603">
       <children/>
@@ -138679,7 +138680,7 @@
         <child id="28609"/>
       </children>
       <hierarchy name="Forest_dense_high.for" locked="0" hidden="0"/>
-      <forest_placement density="1.0" resource="Vegetation/Forest_dense_high.for" closed="Area"/>
+      <forest_placement density="1.0" resource="lib/vegetation/trees/deciduous/black_locust_medium.for" closed="Area"/>
     </object>
     <object class="WED_SimpleBoundaryNode" id="28611" parent_id="28609">
       <children/>
@@ -138711,7 +138712,7 @@
         <child id="28621"/>
       </children>
       <hierarchy name="Forest_dense_high.for" locked="0" hidden="0"/>
-      <forest_placement density="1.0" resource="Vegetation/Forest_dense_high.for" closed="Area"/>
+      <forest_placement density="1.0" resource="lib/vegetation/trees/deciduous/black_locust_medium.for" closed="Area"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="30000" parent_id="29988">
       <children/>
@@ -138810,7 +138811,7 @@
         <child id="28646"/>
       </children>
       <hierarchy name="Forest_dense_high.for" locked="0" hidden="0"/>
-      <forest_placement density="1.0" resource="Vegetation/Forest_dense_high.for" closed="Area"/>
+      <forest_placement density="1.0" resource="lib/vegetation/trees/deciduous/black_locust_medium.for" closed="Area"/>
     </object>
     <object class="WED_SimpleBoundaryNode" id="28648" parent_id="28646">
       <children/>
@@ -138900,7 +138901,7 @@
         <child id="28655"/>
       </children>
       <hierarchy name="Forest_dense_high.for" locked="0" hidden="0"/>
-      <forest_placement density="1.0" resource="Vegetation/Forest_dense_high.for" closed="Area"/>
+      <forest_placement density="1.0" resource="lib/vegetation/trees/deciduous/black_locust_medium.for" closed="Area"/>
     </object>
     <object class="WED_SimpleBoundaryNode" id="28657" parent_id="28655">
       <children/>
@@ -139131,7 +139132,7 @@
         <child id="28700"/>
       </children>
       <hierarchy name="Forest_dense_high.for" locked="0" hidden="0"/>
-      <forest_placement density="1.0" resource="Vegetation/Forest_dense_high.for" closed="Area"/>
+      <forest_placement density="1.0" resource="lib/vegetation/trees/deciduous/black_locust_medium.for" closed="Area"/>
     </object>
     <object class="WED_SimpleBoundaryNode" id="28702" parent_id="28700">
       <children/>
@@ -139290,7 +139291,7 @@
         <child id="28706"/>
       </children>
       <hierarchy name="Forest_dense_high.for" locked="0" hidden="0"/>
-      <forest_placement density="1.0" resource="Vegetation/Forest_dense_high.for" closed="Area"/>
+      <forest_placement density="1.0" resource="lib/vegetation/trees/deciduous/black_locust_medium.for" closed="Area"/>
     </object>
     <object class="WED_SimpleBoundaryNode" id="28708" parent_id="28706">
       <children/>
@@ -139930,7 +139931,7 @@
         <child id="28836"/>
       </children>
       <hierarchy name="Forest_dense_high.for" locked="0" hidden="0"/>
-      <forest_placement density="1.0" resource="Vegetation/Forest_dense_high.for" closed="Area"/>
+      <forest_placement density="1.0" resource="lib/vegetation/trees/deciduous/black_locust_medium.for" closed="Area"/>
     </object>
     <object class="WED_SimpleBoundaryNode" id="28838" parent_id="28836">
       <children/>
@@ -140021,7 +140022,7 @@
         <child id="28851"/>
       </children>
       <hierarchy name="Forest_dense_high.for" locked="0" hidden="0"/>
-      <forest_placement density="1.0" resource="Vegetation/Forest_dense_high.for" closed="Area"/>
+      <forest_placement density="1.0" resource="lib/vegetation/trees/deciduous/black_locust_medium.for" closed="Area"/>
     </object>
     <object class="WED_SimpleBoundaryNode" id="28853" parent_id="28851">
       <children/>
@@ -140226,211 +140227,211 @@
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.791364724" longitude="55.455886042" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29089" parent_id="29130">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.791437454" longitude="55.455789144" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29090" parent_id="29130">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.791413343" longitude="55.455861689" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29091" parent_id="29130">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.791439569" longitude="55.455934120" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29092" parent_id="29130">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.791396898" longitude="55.455950245" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29093" parent_id="29130">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.791398687" longitude="55.456026821" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29094" parent_id="29130">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.791359385" longitude="55.455987833" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29095" parent_id="29130">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.791306568" longitude="55.456009985" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29096" parent_id="29130">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.791323845" longitude="55.455948863" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29097" parent_id="29130">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.791305953" longitude="55.455875041" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29098" parent_id="29130">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.791340473" longitude="55.455815831" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29099" parent_id="29130">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.791321951" longitude="55.455736358" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29100" parent_id="29130">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.791380257" longitude="55.455782861" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29101" parent_id="29130">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.791405766" longitude="55.455731995" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29108" parent_id="29130">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.791196832" longitude="55.455108891" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29109" parent_id="29130">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.791083161" longitude="55.455081938" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29110" parent_id="29130">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.790969490" longitude="55.455069686" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29111" parent_id="29130">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.790839148" longitude="55.455130943" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29112" parent_id="29130">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.790719415" longitude="55.455106441" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29113" parent_id="29130">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.791142270" longitude="55.454650688" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29114" parent_id="29130">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.791084677" longitude="55.454680091" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29115" parent_id="29130">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.789962969" longitude="55.455274374" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29116" parent_id="29130">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.789799545" longitude="55.455269294" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29117" parent_id="29130">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.789412985" longitude="55.455990753" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29118" parent_id="29130">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.789541838" longitude="55.455960269" heading="90.00"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29119" parent_id="29130">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.791741947" longitude="55.451074519" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29120" parent_id="29130">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.791781416" longitude="55.451206395" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29121" parent_id="29130">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.791795449" longitude="55.451363796" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29122" parent_id="29130">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.791798957" longitude="55.451565155" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29124" parent_id="29130">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.791789309" longitude="55.451879956" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29125" parent_id="29130">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.791514076" longitude="55.454255454" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29126" parent_id="29130">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.791517269" longitude="55.454387249" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29127" parent_id="29130">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.791523277" longitude="55.454504951" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29128" parent_id="29130">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.791522654" longitude="55.454633983" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29129" parent_id="29130">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.791520385" longitude="55.454764561" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_Group" id="29130" parent_id="28867">
       <children>
@@ -140521,7 +140522,7 @@
         <child id="29131"/>
       </children>
       <hierarchy name="Grass.pol" locked="0" hidden="0"/>
-      <polygon_placement heading="0.0" resource="Vegetation/Grass.pol"/>
+      <polygon_placement heading="0.0" resource="UWOO/airfield/vegetation/Grass.pol"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="29133" parent_id="29131">
       <children/>
@@ -140558,7 +140559,7 @@
         <child id="29141"/>
       </children>
       <hierarchy name="Grass.pol" locked="0" hidden="0"/>
-      <polygon_placement heading="0.0" resource="Vegetation/Grass.pol"/>
+      <polygon_placement heading="0.0" resource="UWOO/airfield/vegetation/Grass.pol"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="29143" parent_id="29141">
       <children/>
@@ -140666,7 +140667,7 @@
         <child id="29161"/>
       </children>
       <hierarchy name="Grass60.pol" locked="0" hidden="0"/>
-      <polygon_placement heading="0.0" resource="Vegetation/Grass60.pol"/>
+      <polygon_placement heading="0.0" resource="UWOO/airfield/vegetation/Grass60.pol"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="29163" parent_id="29161">
       <children/>
@@ -142083,19 +142084,19 @@
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.790529246" longitude="55.461681723" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29396" parent_id="28333">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.790447874" longitude="55.461686718" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29398" parent_id="28333">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.790270712" longitude="55.461685053" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29749" parent_id="29759">
       <children/>
@@ -142107,7 +142108,7 @@
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.790190370" longitude="55.461681722" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29758" parent_id="29759">
       <children/>
@@ -142119,43 +142120,43 @@
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.790098699" longitude="55.461676727" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29401" parent_id="28333">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.789993637" longitude="55.461676726" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29402" parent_id="28333">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.789885486" longitude="55.461675061" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29403" parent_id="28333">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.789786604" longitude="55.461673396" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29404" parent_id="28333">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.789721384" longitude="55.461670266" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29405" parent_id="28333">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.789657605" longitude="55.461675062" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29406" parent_id="28333">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.789539572" longitude="55.461573407" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29757" parent_id="29759">
       <children/>
@@ -142167,121 +142168,121 @@
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.789541735" longitude="55.461465947" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29408" parent_id="28333">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.789541838" longitude="55.461349938" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29409" parent_id="28333">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.789539016" longitude="55.461253480" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29410" parent_id="28333">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.789540499" longitude="55.461150372" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29411" parent_id="28333">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.789537796" longitude="55.461043455" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29412" parent_id="28333">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.789537186" longitude="55.460933646" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29413" parent_id="28333">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.789535703" longitude="55.460817607" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29414" parent_id="28333">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.789535398" longitude="55.460710599" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29415" parent_id="28333">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.789535689" longitude="55.460613250" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29416" parent_id="28333">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.789534233" longitude="55.460492188" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29417" parent_id="28333">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.789530041" longitude="55.460397782" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29418" parent_id="28333">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.789591455" longitude="55.460314166" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29419" parent_id="28333">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.789766510" longitude="55.460123815" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29420" parent_id="28333">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.789868852" longitude="55.460123815" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29421" parent_id="28333">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.789968228" longitude="55.460119019" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29422" parent_id="28333">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.790057221" longitude="55.460111825" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29423" parent_id="28333">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.790135832" longitude="55.460114223" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29424" parent_id="28333">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.790202577" longitude="55.460121417" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29425" parent_id="28333">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.790273772" longitude="55.460131008" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29426" parent_id="28333">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.790343483" longitude="55.460133406" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ForestRing" id="29427" parent_id="29428">
       <children>
@@ -142310,7 +142311,7 @@
         <child id="29427"/>
       </children>
       <hierarchy name="Forest_dense_high.for" locked="0" hidden="0"/>
-      <forest_placement density="1.0" resource="Vegetation/Forest_dense_high.for" closed="Area"/>
+      <forest_placement density="1.0" resource="lib/vegetation/trees/deciduous/black_locust_medium.for" closed="Area"/>
     </object>
     <object class="WED_SimpleBoundaryNode" id="29429" parent_id="29427">
       <children/>
@@ -142418,7 +142419,7 @@
         <child id="29446"/>
       </children>
       <hierarchy name="Forest_dense_high.for" locked="0" hidden="0"/>
-      <forest_placement density="1.0" resource="Vegetation/Forest_dense_high.for" closed="Area"/>
+      <forest_placement density="1.0" resource="lib/vegetation/trees/deciduous/black_locust_medium.for" closed="Area"/>
     </object>
     <object class="WED_SimpleBoundaryNode" id="29448" parent_id="29446">
       <children/>
@@ -142479,49 +142480,49 @@
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.789230398" longitude="55.461492546" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29460" parent_id="28333">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.789276749" longitude="55.461602448" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29461" parent_id="28333">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.789228338" longitude="55.461712349" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29462" parent_id="28333">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.789110917" longitude="55.461697362" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29463" parent_id="28333">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.789117836" longitude="55.461524514" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29464" parent_id="28333">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.789016551" longitude="55.461545329" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29465" parent_id="28333">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.788982217" longitude="55.461661891" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29466" parent_id="28333">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.788926425" longitude="55.461492599" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29467" parent_id="28019">
       <children/>
@@ -142545,85 +142546,85 @@
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.787647216" longitude="55.461214993" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29472" parent_id="28333">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.787648452" longitude="55.461334882" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29474" parent_id="28333">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.787731265" longitude="55.461514714" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29475" parent_id="28333">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.787844669" longitude="55.461604203" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29476" parent_id="28333">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.788376416" longitude="55.461283825" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29477" parent_id="28333">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.788402166" longitude="55.461014072" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29478" parent_id="28333">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.788877841" longitude="55.460199773" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29479" parent_id="28333">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.788846693" longitude="55.460310073" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29480" parent_id="28333">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.788653874" longitude="55.460322062" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29481" parent_id="28333">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.788652391" longitude="55.460453942" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29482" parent_id="28333">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.788649424" longitude="55.460588220" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29485" parent_id="28333">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.788579136" longitude="55.461061989" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29486" parent_id="28333">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.788587376" longitude="55.461205192" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29487" parent_id="28333">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.788657417" longitude="55.461261807" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29491" parent_id="29221">
       <children/>
@@ -142672,7 +142673,7 @@
         <child id="29503"/>
       </children>
       <hierarchy name="Grass60.pol" locked="0" hidden="0"/>
-      <polygon_placement heading="0.0" resource="Vegetation/Grass60.pol"/>
+      <polygon_placement heading="0.0" resource="UWOO/airfield/vegetation/Grass60.pol"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="29505" parent_id="29503">
       <children/>
@@ -142732,7 +142733,7 @@
         <child id="29513"/>
       </children>
       <hierarchy name="Grass60.pol" locked="0" hidden="0"/>
-      <polygon_placement heading="0.0" resource="Vegetation/Grass60.pol"/>
+      <polygon_placement heading="0.0" resource="UWOO/airfield/vegetation/Grass60.pol"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="29515" parent_id="29513">
       <children/>
@@ -142788,7 +142789,7 @@
         <child id="29523"/>
       </children>
       <hierarchy name="Grass60.pol" locked="0" hidden="0"/>
-      <polygon_placement heading="0.0" resource="Vegetation/Grass60.pol"/>
+      <polygon_placement heading="0.0" resource="UWOO/airfield/vegetation/Grass60.pol"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="29525" parent_id="29523">
       <children/>
@@ -142814,61 +142815,61 @@
       <children/>
       <hierarchy name="Small_Tree.obj" locked="0" hidden="0"/>
       <point latitude="51.791269118" longitude="55.458237955" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Small_Tree.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Small_Tree.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29530" parent_id="29130">
       <children/>
       <hierarchy name="Small_Tree.obj" locked="0" hidden="0"/>
       <point latitude="51.791221929" longitude="55.458238758" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Small_Tree.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Small_Tree.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29531" parent_id="29130">
       <children/>
       <hierarchy name="Small_Tree.obj" locked="0" hidden="0"/>
       <point latitude="51.791173747" longitude="55.458237955" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Small_Tree.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Small_Tree.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29532" parent_id="29130">
       <children/>
       <hierarchy name="Small_Tree.obj" locked="0" hidden="0"/>
       <point latitude="51.791132021" longitude="55.458234742" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Small_Tree.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Small_Tree.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29533" parent_id="29130">
       <children/>
       <hierarchy name="Small_Tree.obj" locked="0" hidden="0"/>
       <point latitude="51.791084336" longitude="55.458235545" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Small_Tree.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Small_Tree.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29534" parent_id="29130">
       <children/>
       <hierarchy name="Small_Tree.obj" locked="0" hidden="0"/>
       <point latitude="51.791039133" longitude="55.458234742" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Small_Tree.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Small_Tree.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29535" parent_id="29130">
       <children/>
       <hierarchy name="Small_Tree.obj" locked="0" hidden="0"/>
       <point latitude="51.790987970" longitude="55.458249198" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Small_Tree.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Small_Tree.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29536" parent_id="29130">
       <children/>
       <hierarchy name="Small_Tree.obj" locked="0" hidden="0"/>
       <point latitude="51.790945252" longitude="55.458293367" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Small_Tree.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Small_Tree.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29537" parent_id="29130">
       <children/>
       <hierarchy name="Small_Tree.obj" locked="0" hidden="0"/>
       <point latitude="51.790925382" longitude="55.458347173" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Small_Tree.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Small_Tree.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29538" parent_id="29130">
       <children/>
       <hierarchy name="Small_Tree.obj" locked="0" hidden="0"/>
       <point latitude="51.791311562" longitude="55.458202375" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Small_Tree.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Small_Tree.obj" show_level="1 Default"/>
     </object>
     <object class="WED_Ring" id="29539" parent_id="29540">
       <children>
@@ -142890,7 +142891,7 @@
         <child id="29539"/>
       </children>
       <hierarchy name="Grass60.pol" locked="0" hidden="0"/>
-      <polygon_placement heading="0.0" resource="Vegetation/Grass60.pol"/>
+      <polygon_placement heading="0.0" resource="UWOO/airfield/vegetation/Grass60.pol"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="29541" parent_id="29539">
       <children/>
@@ -143121,7 +143122,7 @@
         <child id="29580"/>
       </children>
       <hierarchy name="Grass60.pol" locked="0" hidden="0"/>
-      <polygon_placement heading="0.0" resource="Vegetation/Grass60.pol"/>
+      <polygon_placement heading="0.0" resource="UWOO/airfield/vegetation/Grass60.pol"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="29582" parent_id="29580">
       <children/>
@@ -143152,103 +143153,103 @@
       <children/>
       <hierarchy name="Small_Tree.obj" locked="0" hidden="0"/>
       <point latitude="51.791265527" longitude="55.458687856" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Small_Tree.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Small_Tree.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29588" parent_id="29130">
       <children/>
       <hierarchy name="Small_Tree.obj" locked="0" hidden="0"/>
       <point latitude="51.791209397" longitude="55.458687856" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Small_Tree.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Small_Tree.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29589" parent_id="29130">
       <children/>
       <hierarchy name="Small_Tree.obj" locked="0" hidden="0"/>
       <point latitude="51.791159724" longitude="55.458687053" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Small_Tree.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Small_Tree.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29590" parent_id="29130">
       <children/>
       <hierarchy name="Small_Tree.obj" locked="0" hidden="0"/>
       <point latitude="51.791113528" longitude="55.458683038" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Small_Tree.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Small_Tree.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29591" parent_id="29130">
       <children/>
       <hierarchy name="Small_Tree.obj" locked="0" hidden="0"/>
       <point latitude="51.791068227" longitude="55.458681111" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Small_Tree.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Small_Tree.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29592" parent_id="29130">
       <children/>
       <hierarchy name="Small_Tree.obj" locked="0" hidden="0"/>
       <point latitude="51.791016964" longitude="55.458682074" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Small_Tree.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Small_Tree.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29593" parent_id="29130">
       <children/>
       <hierarchy name="Small_Tree.obj" locked="0" hidden="0"/>
       <point latitude="51.790958947" longitude="55.458681432" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Small_Tree.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Small_Tree.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29594" parent_id="29130">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.790737807" longitude="55.458114461" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29595" parent_id="29130">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.790737807" longitude="55.458272658" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29596" parent_id="29130">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.790804334" longitude="55.458543120" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29597" parent_id="29130">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.790613788" longitude="55.457961612" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29598" parent_id="29130">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.790536536" longitude="55.457961612" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29599" parent_id="29130">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.790452418" longitude="55.457960224" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29600" parent_id="29130">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.789974950" longitude="55.459570159" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29601" parent_id="29130">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.789884473" longitude="55.459562966" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29602" parent_id="29130">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.789866675" longitude="55.459723623" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29603" parent_id="29130">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.789857775" longitude="55.459901066" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="29604" parent_id="25805">
       <children/>
@@ -143344,7 +143345,7 @@
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.790068669" longitude="55.457945714" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_Ring" id="29636" parent_id="29637">
       <children>
@@ -143365,7 +143366,7 @@
         <child id="29636"/>
       </children>
       <hierarchy name="Grass60.pol" locked="0" hidden="0"/>
-      <polygon_placement heading="90.0" resource="Vegetation/Grass60.pol"/>
+      <polygon_placement heading="90.0" resource="UWOO/airfield/vegetation/Grass60.pol"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="29638" parent_id="29636">
       <children/>
@@ -143377,7 +143378,7 @@
         <child id="29988"/>
       </children>
       <hierarchy name="Grass60.pol" locked="0" hidden="0"/>
-      <polygon_placement heading="0.0" resource="Vegetation/Grass60.pol"/>
+      <polygon_placement heading="0.0" resource="UWOO/airfield/vegetation/Grass60.pol"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="29639" parent_id="29636">
       <children/>
@@ -143543,7 +143544,7 @@
         <child id="29667"/>
       </children>
       <hierarchy name="Grass60.pol" locked="0" hidden="0"/>
-      <polygon_placement heading="90.0" resource="Vegetation/Grass60.pol"/>
+      <polygon_placement heading="90.0" resource="UWOO/airfield/vegetation/Grass60.pol"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="29669" parent_id="29667">
       <children/>
@@ -143632,7 +143633,7 @@
         <child id="29683"/>
       </children>
       <hierarchy name="Grass60.pol" locked="0" hidden="0"/>
-      <polygon_placement heading="0.0" resource="Vegetation/Grass60.pol"/>
+      <polygon_placement heading="0.0" resource="UWOO/airfield/vegetation/Grass60.pol"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="29685" parent_id="29683">
       <children/>
@@ -143688,7 +143689,7 @@
         <child id="29692"/>
       </children>
       <hierarchy name="Grass60.pol" locked="0" hidden="0"/>
-      <polygon_placement heading="0.0" resource="Vegetation/Grass60.pol"/>
+      <polygon_placement heading="0.0" resource="UWOO/airfield/vegetation/Grass60.pol"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="29694" parent_id="29692">
       <children/>
@@ -143753,7 +143754,7 @@
         <child id="29703"/>
       </children>
       <hierarchy name="Grass60.pol" locked="0" hidden="0"/>
-      <polygon_placement heading="0.0" resource="Vegetation/Grass60.pol"/>
+      <polygon_placement heading="0.0" resource="UWOO/airfield/vegetation/Grass60.pol"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="29705" parent_id="29703">
       <children/>
@@ -143809,7 +143810,7 @@
         <child id="29713"/>
       </children>
       <hierarchy name="Grass60.pol" locked="0" hidden="0"/>
-      <polygon_placement heading="0.0" resource="Vegetation/Grass60.pol"/>
+      <polygon_placement heading="0.0" resource="UWOO/airfield/vegetation/Grass60.pol"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="29715" parent_id="29713">
       <children/>
@@ -143845,7 +143846,7 @@
         <child id="29719"/>
       </children>
       <hierarchy name="Grass60.pol" locked="0" hidden="0"/>
-      <polygon_placement heading="0.0" resource="Vegetation/Grass60.pol"/>
+      <polygon_placement heading="0.0" resource="UWOO/airfield/vegetation/Grass60.pol"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="29721" parent_id="29719">
       <children/>
@@ -143871,19 +143872,19 @@
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.791513351" longitude="55.455864781" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29726" parent_id="29130">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.791423291" longitude="55.455560539" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_ObjPlacement" id="29727" parent_id="29130">
       <children/>
       <hierarchy name="Tree_1.obj" locked="0" hidden="0"/>
       <point latitude="51.791349130" longitude="55.455562204" heading="0.0"/>
-      <obj_placement custom_msl="0" msl="0.0" resource="Vegetation/Tree_1.obj" show_level="1 Default"/>
+      <obj_placement custom_msl="0" msl="0.0" resource="UWOO/airfield/vegetation/Tree_1.obj" show_level="1 Default"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="29728" parent_id="25805">
       <children/>
@@ -145173,7 +145174,7 @@
         <child id="29974"/>
       </children>
       <hierarchy name="Grass60.pol" locked="0" hidden="0"/>
-      <polygon_placement heading="0.0" resource="Vegetation/Grass60.pol"/>
+      <polygon_placement heading="0.0" resource="UWOO/airfield/vegetation/Grass60.pol"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="29976" parent_id="29974">
       <children/>
@@ -145304,7 +145305,7 @@
         <child id="30002"/>
       </children>
       <hierarchy name="Grass60.pol" locked="0" hidden="0"/>
-      <polygon_placement heading="0.0" resource="Vegetation/Grass60.pol"/>
+      <polygon_placement heading="0.0" resource="UWOO/airfield/vegetation/Grass60.pol"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="30004" parent_id="30002">
       <children/>
@@ -145362,7 +145363,7 @@
         <child id="30016"/>
       </children>
       <hierarchy name="Grass60.pol" locked="0" hidden="0"/>
-      <polygon_placement heading="0.0" resource="Vegetation/Grass60.pol"/>
+      <polygon_placement heading="0.0" resource="UWOO/airfield/vegetation/Grass60.pol"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="30018" parent_id="30016">
       <children/>
@@ -145453,7 +145454,7 @@
         <child id="30034"/>
       </children>
       <hierarchy name="Grass60.pol" locked="0" hidden="0"/>
-      <polygon_placement heading="0.0" resource="Vegetation/Grass60.pol"/>
+      <polygon_placement heading="0.0" resource="UWOO/airfield/vegetation/Grass60.pol"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="30036" parent_id="30034">
       <children/>
@@ -145651,7 +145652,7 @@
         <child id="30060"/>
       </children>
       <hierarchy name="Grass60.pol" locked="0" hidden="0"/>
-      <polygon_placement heading="0.0" resource="Vegetation/Grass60.pol"/>
+      <polygon_placement heading="0.0" resource="UWOO/airfield/vegetation/Grass60.pol"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="30062" parent_id="30060">
       <children/>
@@ -145991,28 +145992,28 @@
         <child id="901103"/>
       </children>
       <hierarchy name="grass_1.for" locked="0" hidden="0"/>
-      <forest_placement density="1.0" resource="Vegetation/grass_1.for" closed="Area"/>
+      <forest_placement density="1.0" resource="UWOO/airfield/vegetation/grass_1.for" closed="Area"/>
     </object>
     <object class="WED_ForestPlacement" id="30192" parent_id="29087">
       <children>
         <child id="901116"/>
       </children>
       <hierarchy name="grass_1.for" locked="0" hidden="0"/>
-      <forest_placement density="1.0" resource="Vegetation/grass_1.for" closed="Area"/>
+      <forest_placement density="1.0" resource="UWOO/airfield/vegetation/grass_1.for" closed="Area"/>
     </object>
     <object class="WED_ForestPlacement" id="30212" parent_id="29087">
       <children>
         <child id="901143"/>
       </children>
       <hierarchy name="grass_1.for" locked="0" hidden="0"/>
-      <forest_placement density="1.0" resource="Vegetation/grass_1.for" closed="Area"/>
+      <forest_placement density="1.0" resource="UWOO/airfield/vegetation/grass_1.for" closed="Area"/>
     </object>
     <object class="WED_ForestPlacement" id="30227" parent_id="29087">
       <children>
         <child id="901224"/>
       </children>
       <hierarchy name="grass_1.for" locked="0" hidden="0"/>
-      <forest_placement density="1.0" resource="Vegetation/grass_1.for" closed="Area"/>
+      <forest_placement density="1.0" resource="UWOO/airfield/vegetation/grass_1.for" closed="Area"/>
     </object>
     <object class="WED_Ring" id="30351" parent_id="30352">
       <children>
@@ -146059,7 +146060,7 @@
         <child id="30351"/>
       </children>
       <hierarchy name="Grass60.pol" locked="0" hidden="0"/>
-      <polygon_placement heading="0.0" resource="Vegetation/Grass60.pol"/>
+      <polygon_placement heading="0.0" resource="UWOO/airfield/vegetation/Grass60.pol"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="30353" parent_id="30351">
       <children/>
@@ -146241,7 +146242,7 @@
         <child id="901255"/>
       </children>
       <hierarchy name="grass_1.for" locked="0" hidden="0"/>
-      <forest_placement density="1.0" resource="Vegetation/grass_1.for" closed="Area"/>
+      <forest_placement density="1.0" resource="UWOO/airfield/vegetation/grass_1.for" closed="Area"/>
     </object>
     <object class="WED_Ring" id="30471" parent_id="30472">
       <children>
@@ -146263,7 +146264,7 @@
         <child id="30471"/>
       </children>
       <hierarchy name="Grass60.pol" locked="0" hidden="0"/>
-      <polygon_placement heading="0.0" resource="Vegetation/Grass60.pol"/>
+      <polygon_placement heading="0.0" resource="UWOO/airfield/vegetation/Grass60.pol"/>
     </object>
     <object class="WED_SimpleBezierBoundaryNode" id="30473" parent_id="30471">
       <children/>
@@ -146320,7 +146321,7 @@
         <child id="901357"/>
       </children>
       <hierarchy name="grass_1.for" locked="0" hidden="0"/>
-      <forest_placement density="1.0" resource="Vegetation/grass_1.for" closed="Area"/>
+      <forest_placement density="1.0" resource="UWOO/airfield/vegetation/grass_1.for" closed="Area"/>
     </object>
     <object class="WED_RampPosition" id="30600" parent_id="25477">
       <children/>
@@ -151325,7 +151326,7 @@
       <children>
         <child id="420002"/>
       </children>
-      <hierarchy name="TWY A - 21 m running surface" locked="0" hidden="0"/>
+      <hierarchy name="TWY A - 21 m running surface" locked="0" hidden="1"/>
       <polygon_placement heading="0.0" resource="Surface/TWY_A_running.pol"/>
     </object>
     <object class="WED_Ring" id="420002" parent_id="420001">
@@ -160264,7 +160265,7 @@
         <child id="901293"/>
       </children>
       <hierarchy name="grass_1.for" locked="0" hidden="0"/>
-      <forest_placement density="1.0" resource="Vegetation/grass_1.for" closed="Area"/>
+      <forest_placement density="1.0" resource="UWOO/airfield/vegetation/grass_1.for" closed="Area"/>
     </object>
     <object class="WED_ForestRing" id="901293" parent_id="901292">
       <children>
@@ -160918,6 +160919,739 @@
       <hierarchy name="Corner" locked="0" hidden="0"/>
       <point latitude="51.792228010" longitude="55.456450456" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
       <texture_node s="0.0" t="1.0" sc_lo="0.0" tc_lo="0.0" sc_hi="0.0" tc_hi="0.0"/>
+    </object>
+    <object class="WED_Group" id="930000" parent_id="5">
+      <children>
+        <child id="930001"/>
+        <child id="930049"/>
+        <child id="930084"/>
+        <child id="930090"/>
+        <child id="930097"/>
+        <child id="930103"/>
+        <child id="930109"/>
+        <child id="930115"/>
+      </children>
+      <hierarchy name="UWOO 2026 pavement finishes" locked="0" hidden="0"/>
+    </object>
+    <object class="WED_PolygonPlacement" id="930001" parent_id="930000">
+      <children>
+        <child id="930002"/>
+      </children>
+      <hierarchy name="Taxiway A asphalt shoulders, fitted to the pavement edge" locked="0" hidden="0"/>
+      <polygon_placement heading="0.0" resource="Surface/UWOO_Taxiway_A_Shoulder.pol"/>
+    </object>
+    <object class="WED_Ring" id="930002" parent_id="930001">
+      <children>
+        <child id="930003"/>
+        <child id="930004"/>
+        <child id="930005"/>
+        <child id="930006"/>
+        <child id="930007"/>
+        <child id="930008"/>
+        <child id="930009"/>
+        <child id="930010"/>
+        <child id="930011"/>
+        <child id="930012"/>
+        <child id="930013"/>
+        <child id="930014"/>
+        <child id="930015"/>
+        <child id="930016"/>
+        <child id="930017"/>
+        <child id="930018"/>
+        <child id="930019"/>
+        <child id="930020"/>
+        <child id="930021"/>
+        <child id="930022"/>
+        <child id="930023"/>
+        <child id="930024"/>
+        <child id="930025"/>
+        <child id="930026"/>
+        <child id="930027"/>
+        <child id="930028"/>
+        <child id="930029"/>
+        <child id="930030"/>
+        <child id="930031"/>
+        <child id="930032"/>
+        <child id="930033"/>
+        <child id="930034"/>
+        <child id="930035"/>
+        <child id="930036"/>
+        <child id="930037"/>
+        <child id="930038"/>
+        <child id="930039"/>
+        <child id="930040"/>
+        <child id="930041"/>
+        <child id="930042"/>
+        <child id="930043"/>
+        <child id="930044"/>
+        <child id="930045"/>
+        <child id="930046"/>
+        <child id="930047"/>
+        <child id="930048"/>
+      </children>
+      <hierarchy name="Boundary" locked="0" hidden="0"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930003" parent_id="930002">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.795605212" longitude="55.456391684"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930004" parent_id="930002">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.795576894" longitude="55.456505788"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930005" parent_id="930002">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.795541834" longitude="55.456626434"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930006" parent_id="930002">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.795514415" longitude="55.456706380"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930007" parent_id="930002">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.795490142" longitude="55.456757981"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930008" parent_id="930002">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.795457329" longitude="55.456811763"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930009" parent_id="930002">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.795422440" longitude="55.456857843"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930010" parent_id="930002">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.795381056" longitude="55.456897628"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930011" parent_id="930002">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.795336317" longitude="55.456928372"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930012" parent_id="930002">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.795313947" longitude="55.456942839"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930013" parent_id="930002">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.795299407" longitude="55.456931091"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930014" parent_id="930002">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.793631511" longitude="55.456931091"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930015" parent_id="930002">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.793589220" longitude="55.456950421"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930016" parent_id="930002">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.793568993" longitude="55.456940125"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930017" parent_id="930002">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.793541949" longitude="55.456917983"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930018" parent_id="930002">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.793510229" longitude="55.456881379"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930019" parent_id="930002">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.793471933" longitude="55.456826437"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930020" parent_id="930002">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.793415836" longitude="55.456733123"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930021" parent_id="930002">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.793358121" longitude="55.456638065"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930022" parent_id="930002">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.793329375" longitude="55.456592610"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930023" parent_id="930002">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.793322952" longitude="55.456580961"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930024" parent_id="930002">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.793319660" longitude="55.456571886"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930025" parent_id="930002">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.793317373" longitude="55.456560210"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930026" parent_id="930002">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.793315665" longitude="55.456545718"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930027" parent_id="930002">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.793321622" longitude="55.457840764"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930028" parent_id="930002">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.793352675" longitude="55.457724266"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930029" parent_id="930002">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.793400346" longitude="55.457614543"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930030" parent_id="930002">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.793454033" longitude="55.457529550"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930031" parent_id="930002">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.793506602" longitude="55.457457216"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930032" parent_id="930002">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.793577067" longitude="55.457393923"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930033" parent_id="930002">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.793647531" longitude="55.457394909"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930034" parent_id="930002">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.795301203" longitude="55.457394909"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930035" parent_id="930002">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.795329805" longitude="55.457390522"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930036" parent_id="930002">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.795354136" longitude="55.457407666"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930037" parent_id="930002">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.795376408" longitude="55.457427357"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930038" parent_id="930002">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.795397380" longitude="55.457447866"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930039" parent_id="930002">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.795416281" longitude="55.457468380"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930040" parent_id="930002">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.795430786" longitude="55.457487200"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930041" parent_id="930002">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.795453062" longitude="55.457517347"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930042" parent_id="930002">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.795471986" longitude="55.457547795"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930043" parent_id="930002">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.795492610" longitude="55.457587038"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930044" parent_id="930002">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.795514935" longitude="55.457631800"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930045" parent_id="930002">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.795535416" longitude="55.457682136"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930046" parent_id="930002">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.795552137" longitude="55.457727269"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930047" parent_id="930002">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.795578910" longitude="55.457794377"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930048" parent_id="930002">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.795607461" longitude="55.457875851"/>
+    </object>
+    <object class="WED_PolygonPlacement" id="930049" parent_id="930000">
+      <children>
+        <child id="930050"/>
+      </children>
+      <hierarchy name="Taxiway A 21 m running surface" locked="0" hidden="0"/>
+      <polygon_placement heading="0.0" resource="Surface/UWOO_Taxiway_A_Running.pol"/>
+    </object>
+    <object class="WED_Ring" id="930050" parent_id="930049">
+      <children>
+        <child id="930051"/>
+        <child id="930052"/>
+        <child id="930053"/>
+        <child id="930054"/>
+        <child id="930055"/>
+        <child id="930056"/>
+        <child id="930057"/>
+        <child id="930058"/>
+        <child id="930059"/>
+        <child id="930060"/>
+        <child id="930061"/>
+        <child id="930062"/>
+        <child id="930063"/>
+        <child id="930064"/>
+        <child id="930065"/>
+        <child id="930066"/>
+        <child id="930067"/>
+        <child id="930068"/>
+        <child id="930069"/>
+        <child id="930070"/>
+        <child id="930071"/>
+        <child id="930072"/>
+        <child id="930073"/>
+        <child id="930074"/>
+        <child id="930075"/>
+        <child id="930076"/>
+        <child id="930077"/>
+        <child id="930078"/>
+        <child id="930079"/>
+        <child id="930080"/>
+        <child id="930081"/>
+        <child id="930082"/>
+        <child id="930083"/>
+      </children>
+      <hierarchy name="Boundary" locked="0" hidden="0"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930051" parent_id="930050">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.795605248" longitude="55.456415257"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930052" parent_id="930050">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.795585242" longitude="55.456472151"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930053" parent_id="930050">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.795576894" longitude="55.456505788"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930054" parent_id="930050">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.795541834" longitude="55.456626434"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930055" parent_id="930050">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.795514415" longitude="55.456706380"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930056" parent_id="930050">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.795490142" longitude="55.456757981"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930057" parent_id="930050">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.795477377" longitude="55.456778903"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930058" parent_id="930050">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.795454183" longitude="55.456844864"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930059" parent_id="930050">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.795297727" longitude="55.457010810"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930060" parent_id="930050">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.793631676" longitude="55.457010810"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930061" parent_id="930050">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.793518667" longitude="55.456943033"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930062" parent_id="930050">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.793395440" longitude="55.456722044"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930063" parent_id="930050">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.793355748" longitude="55.456634312"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930064" parent_id="930050">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.793329375" longitude="55.456592610"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930065" parent_id="930050">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.793322952" longitude="55.456580961"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930066" parent_id="930050">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.793319660" longitude="55.456571886"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930067" parent_id="930050">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.793317373" longitude="55.456560210"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930068" parent_id="930050">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.793315665" longitude="55.456545718"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930069" parent_id="930050">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.793321622" longitude="55.457839318"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930070" parent_id="930050">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.793323407" longitude="55.457834068"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930071" parent_id="930050">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.793352675" longitude="55.457724266"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930072" parent_id="930050">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.793389739" longitude="55.457638958"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930073" parent_id="930050">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.793396456" longitude="55.457619199"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930074" parent_id="930050">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.793518631" longitude="55.457378549"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930075" parent_id="930050">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.793638315" longitude="55.457315190"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930076" parent_id="930050">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.795297505" longitude="55.457315190"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930077" parent_id="930050">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.795473692" longitude="55.457497630"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930078" parent_id="930050">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.795523848" longitude="55.457653706"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930079" parent_id="930050">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.795535416" longitude="55.457682136"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930080" parent_id="930050">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.795552137" longitude="55.457727269"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930081" parent_id="930050">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.795578910" longitude="55.457794377"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930082" parent_id="930050">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.795600866" longitude="55.457857031"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930083" parent_id="930050">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.795605886" longitude="55.456834902"/>
+    </object>
+    <object class="WED_PolygonPlacement" id="930084" parent_id="930000">
+      <children>
+        <child id="930085"/>
+      </children>
+      <hierarchy name="Apron asphalt edge continuation" locked="0" hidden="0"/>
+      <polygon_placement heading="0.0" resource="Surface/UWOO_Apron_Asphalt.pol"/>
+    </object>
+    <object class="WED_Ring" id="930085" parent_id="930084">
+      <children>
+        <child id="930086"/>
+        <child id="930087"/>
+        <child id="930088"/>
+        <child id="930089"/>
+      </children>
+      <hierarchy name="Boundary" locked="0" hidden="0"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930086" parent_id="930085">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.791970801" longitude="55.453786265"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930087" parent_id="930085">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.791970777" longitude="55.453810001"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930088" parent_id="930085">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.793316504" longitude="55.453809982"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930089" parent_id="930085">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.793316510" longitude="55.453788741"/>
+    </object>
+    <object class="WED_PolygonPlacement" id="930090" parent_id="930000">
+      <children>
+        <child id="930091"/>
+      </children>
+      <hierarchy name="Apron asphalt edge continuation" locked="0" hidden="0"/>
+      <polygon_placement heading="0.0" resource="Surface/UWOO_Apron_Asphalt.pol"/>
+    </object>
+    <object class="WED_Ring" id="930091" parent_id="930090">
+      <children>
+        <child id="930092"/>
+        <child id="930093"/>
+        <child id="930094"/>
+        <child id="930095"/>
+        <child id="930096"/>
+      </children>
+      <hierarchy name="Boundary" locked="0" hidden="0"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930092" parent_id="930091">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.793362456" longitude="55.464618848"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930093" parent_id="930091">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.793357607" longitude="55.463810537"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930094" parent_id="930091">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.793358327" longitude="55.464616962"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930095" parent_id="930091">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.791128751" longitude="55.464612205"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930096" parent_id="930091">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.791128766" longitude="55.464617586"/>
+    </object>
+    <object class="WED_PolygonPlacement" id="930097" parent_id="930000">
+      <children>
+        <child id="930098"/>
+      </children>
+      <hierarchy name="Concrete under parked boarding bridge 2A" locked="0" hidden="0"/>
+      <polygon_placement heading="0.0" resource="Surface/UWOO_Jetway_Concrete.pol"/>
+    </object>
+    <object class="WED_Ring" id="930098" parent_id="930097">
+      <children>
+        <child id="930099"/>
+        <child id="930100"/>
+        <child id="930101"/>
+        <child id="930102"/>
+      </children>
+      <hierarchy name="Boundary" locked="0" hidden="0"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930099" parent_id="930098">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.792119417" longitude="55.454752097"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930100" parent_id="930098">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.792084785" longitude="55.454712992"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930101" parent_id="930098">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.792008696" longitude="55.454888231"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930102" parent_id="930098">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.792043327" longitude="55.454927335"/>
+    </object>
+    <object class="WED_PolygonPlacement" id="930103" parent_id="930000">
+      <children>
+        <child id="930104"/>
+      </children>
+      <hierarchy name="Concrete under parked boarding bridge 2B" locked="0" hidden="0"/>
+      <polygon_placement heading="0.0" resource="Surface/UWOO_Jetway_Concrete.pol"/>
+    </object>
+    <object class="WED_Ring" id="930104" parent_id="930103">
+      <children>
+        <child id="930105"/>
+        <child id="930106"/>
+        <child id="930107"/>
+        <child id="930108"/>
+      </children>
+      <hierarchy name="Boundary" locked="0" hidden="0"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930105" parent_id="930104">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.792212496" longitude="55.455296794"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930106" parent_id="930104">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.792211021" longitude="55.455228658"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930107" parent_id="930104">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.792078444" longitude="55.455236124"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930108" parent_id="930104">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.792079919" longitude="55.455304260"/>
+    </object>
+    <object class="WED_PolygonPlacement" id="930109" parent_id="930000">
+      <children>
+        <child id="930110"/>
+      </children>
+      <hierarchy name="Concrete under parked boarding bridge 3A" locked="0" hidden="0"/>
+      <polygon_placement heading="0.0" resource="Surface/UWOO_Jetway_Concrete.pol"/>
+    </object>
+    <object class="WED_Ring" id="930110" parent_id="930109">
+      <children>
+        <child id="930111"/>
+        <child id="930112"/>
+        <child id="930113"/>
+        <child id="930114"/>
+      </children>
+      <hierarchy name="Boundary" locked="0" hidden="0"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930111" parent_id="930110">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.792119420" longitude="55.456031884"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930112" parent_id="930110">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.792084788" longitude="55.455992779"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930113" parent_id="930110">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.792008699" longitude="55.456168018"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930114" parent_id="930110">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.792043330" longitude="55.456207122"/>
+    </object>
+    <object class="WED_PolygonPlacement" id="930115" parent_id="930000">
+      <children>
+        <child id="930116"/>
+      </children>
+      <hierarchy name="Concrete under parked boarding bridge 3B" locked="0" hidden="0"/>
+      <polygon_placement heading="0.0" resource="Surface/UWOO_Jetway_Concrete.pol"/>
+    </object>
+    <object class="WED_Ring" id="930116" parent_id="930115">
+      <children>
+        <child id="930117"/>
+        <child id="930118"/>
+        <child id="930119"/>
+        <child id="930120"/>
+      </children>
+      <hierarchy name="Boundary" locked="0" hidden="0"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930117" parent_id="930116">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.792205630" longitude="55.456519916"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930118" parent_id="930116">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.792212972" longitude="55.456452773"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930119" parent_id="930116">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.792082329" longitude="55.456415626"/>
+    </object>
+    <object class="WED_SimpleBoundaryNode" id="930120" parent_id="930116">
+      <children/>
+      <hierarchy name="Corner" locked="0" hidden="0"/>
+      <point latitude="51.792074987" longitude="55.456482768"/>
     </object>
   </objects>
   <prefs>
