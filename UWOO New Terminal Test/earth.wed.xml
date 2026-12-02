@@ -43,6 +43,7 @@
         <child id="6" />
         <child id="7" />
         <child id="5390" />
+        <child id="8403" />
       </children>
       <hierarchy name="UWOO buildings" locked="0" hidden="0" />
     </object>
@@ -57,6 +58,12 @@
       <hierarchy name="New terminal - facade night lighting" locked="0" hidden="0" />
       <point latitude="51.791396852" longitude="55.455823000" heading="0.0" />
       <obj_placement custom_msl="0" msl="0.0" resource="objects/UWOO/terminal_night.obj" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="8403" parent_id="5">
+      <children />
+      <hierarchy name="New terminal - apron gallery lettering" locked="0" hidden="0" />
+      <point latitude="51.791396852" longitude="55.455823000" heading="0.0" />
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/UWOO/gallery_lettering/gallery_lettering.obj" show_level="1 Default" />
     </object>
     <object class="WED_ObjPlacement" id="7" parent_id="5">
       <children />
@@ -4325,7 +4332,7 @@
         <child id="528" />
       </children>
       <hierarchy name="Square planting bed" locked="0" hidden="0" />
-      <polygon_placement heading="0.0" resource="landside/planting.pol" />
+      <polygon_placement heading="0.0" resource="landside/garden_soil.pol" />
     </object>
     <object class="WED_Ring" id="528" parent_id="527">
       <children>
@@ -49504,6 +49511,8 @@
         <child id="8014" />
         <child id="8015" />
         <child id="8016" />
+        <child id="8401" />
+        <child id="8402" />
       </children>
       <hierarchy name="Passenger approach signs and accessible parking islands" locked="0" hidden="0" />
     </object>
@@ -51978,6 +51987,18 @@
       <hierarchy name="Apron yard - Orenburg follow-me vehicle" locked="0" hidden="0" />
       <point latitude="51.791778627" longitude="55.459383868" heading="0.00" />
       <obj_placement custom_msl="0" msl="0.0" resource="lib/airport/Common_Elements/Vehicles/airside_operations/followme_car_02.obj" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="8401" parent_id="7988">
+      <children />
+      <hierarchy name="P1 family parking - west row" locked="0" hidden="0" />
+      <point longitude="55.455718810" latitude="51.790300467" heading="0.00" />
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/UWOO/passenger_exterior/p1_family_right.obj" show_level="1 Default" />
+    </object>
+    <object class="WED_ObjPlacement" id="8402" parent_id="7988">
+      <children />
+      <hierarchy name="P1 family parking - east row" locked="0" hidden="0" />
+      <point longitude="55.455932926" latitude="51.790300467" heading="0.00" />
+      <obj_placement custom_msl="0" msl="0.0" resource="objects/UWOO/passenger_exterior/p1_family_left.obj" show_level="1 Default" />
     </object>
   </objects>
   <prefs>

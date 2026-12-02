@@ -1874,6 +1874,7 @@
         <child id="10466"/>
         <child id="10384"/>
         <child id="10372"/>
+        <child id="940400"/>
         <child id="11044"/>
         <child id="10245"/>
         <child id="10145"/>
@@ -161645,6 +161646,46 @@
       <children/>
       <hierarchy name="Corner" locked="0" hidden="0"/>
       <point latitude="51.792074987" longitude="55.456482768"/>
+    </object>
+    <object class="WED_DrapedOrthophoto" id="940400" parent_id="5">
+      <children>
+        <child id="940401"/>
+      </children>
+      <hierarchy name="RWY 08 blast pad - concrete and sealed joints" locked="0" hidden="0"/>
+      <draped_orthophoto heading="0.0" resource="Surface/UWOO_RWY08_Blastpad.pol" tex_top="1.0" tex_bottom="0.0" tex_left="0.0" tex_right="1.0"/>
+    </object>
+    <object class="WED_Ring" id="940401" parent_id="940400">
+      <children>
+        <child id="940402"/>
+        <child id="940403"/>
+        <child id="940404"/>
+        <child id="940405"/>
+      </children>
+      <hierarchy name="Blast pad outline" locked="0" hidden="0"/>
+    </object>
+    <object class="WED_TextureBezierNode" id="940402" parent_id="940401">
+      <children/>
+      <hierarchy name="Corner 1" locked="0" hidden="0"/>
+      <point latitude="51.795954369" longitude="55.438503875" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <texture_node s="0.99828165" t="1.00000000" sc_lo="0.0" tc_lo="0.0" sc_hi="0.0" tc_hi="0.0"/>
+    </object>
+    <object class="WED_TextureBezierNode" id="940403" parent_id="940401">
+      <children/>
+      <hierarchy name="Corner 2" locked="0" hidden="0"/>
+      <point latitude="51.795898000" longitude="55.437866491" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <texture_node s="0.00000000" t="0.85338907" sc_lo="0.0" tc_lo="0.0" sc_hi="0.0" tc_hi="0.0"/>
+    </object>
+    <object class="WED_TextureBezierNode" id="940404" parent_id="940401">
+      <children/>
+      <hierarchy name="Corner 3" locked="0" hidden="0"/>
+      <point latitude="51.795647618" longitude="55.437867371" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <texture_node s="0.00121053" t="0.20097430" sc_lo="0.0" tc_lo="0.0" sc_hi="0.0" tc_hi="0.0"/>
+    </object>
+    <object class="WED_TextureBezierNode" id="940405" parent_id="940401">
+      <children/>
+      <hierarchy name="Corner 4" locked="0" hidden="0"/>
+      <point latitude="51.795570591" longitude="55.438505131" split="0" ctrl_latitude_lo="0.0" ctrl_longitude_lo="0.0" ctrl_latitude_hi="0.0" ctrl_longitude_hi="0.0"/>
+      <texture_node s="1.00000000" t="0.00000000" sc_lo="0.0" tc_lo="0.0" sc_hi="0.0" tc_hi="0.0"/>
     </object>
   </objects>
   <prefs>
